@@ -267,7 +267,7 @@ const translations = {
       phone: "+972-523-252920",
       whatsappNumber: "972523252920",
       email: "ofergrunfeld@gmail.com",
-      address: "1 HaNevel St, Kadima, Israel",
+      address: "1 HaNevel St., Kadima-Tzoran, Israel",
       mapQuery: "1 Hanevel St, Kadima, Israel"
     }
   },
@@ -512,7 +512,7 @@ const translations = {
       phone: "+972-523-252920",
       whatsappNumber: "972523252920",
       email: "ofergrunfeld@gmail.com",
-      address: "רח׳ הנבל 1, קדימה",
+      address: "רח׳ הנבל 1, קדימה-צורן, ישראל",
       mapQuery: "רחוב הנבל 1 קדימה"
     }
   }

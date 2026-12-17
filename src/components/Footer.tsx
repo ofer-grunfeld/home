@@ -8,6 +8,10 @@ export default function Footer() {
   return (
     <footer className="footer surface">
       <div className="footer-brand serif">{t.nav.brand}</div>
+      <p>{t.contactData.address}</p>
+      <div className="footer-links">
+        <a href="/privacy">{t.footer.privacy}</a>
+      </div>
       <p>{copyrightYears} {t.nav.brand}. {t.footer.rights}</p>
     </footer>
   );
