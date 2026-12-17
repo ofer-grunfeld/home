@@ -26,10 +26,10 @@ function jsonLd(lang: "he" | "en") {
       {
         "@type": "LegalService",
         "@id": office,
-        name: he ? 'עו"ד עופר גרינפלד' : "Ofer Grunfeld, Adv.",
+        name: he ? 'עו"ד עופר גרינפלד' : "Ofer Grunfeld Law Firm",
         alternateName: he
-          ? ["Ofer Grunfeld, Adv.", "משרד עו\"ד עופר גרינפלד"]
-          : ['עו"ד עופר גרינפלד', "Ofer Grunfeld Law Office"],
+          ? ["Ofer Grunfeld Law Firm", "Ofer Grunfeld, Adv.", "משרד עו\"ד עופר גרינפלד"]
+          : ['עו"ד עופר גרינפלד', "Ofer Grunfeld, Adv."],
         description: t.meta.description,
         url: `${SITE}/`,
         telephone: "+972-52-325-2920",
@@ -67,7 +67,7 @@ function jsonLd(lang: "he" | "en") {
         "@id": website,
         url: `${SITE}/`,
         name: 'עו"ד עופר גרינפלד',
-        alternateName: "Ofer Grunfeld, Adv.",
+        alternateName: "Ofer Grunfeld Law Firm",
         inLanguage: ["he", "en"],
         publisher: { "@id": office }
       },
@@ -105,7 +105,7 @@ export function headTags(lang: "he" | "en") {
     `<link rel="alternate" hreflang="en" href="${pageUrl.en}" />`,
     `<link rel="alternate" hreflang="x-default" href="${pageUrl.he}" />`,
     `<meta property="og:type" content="website" />`,
-    `<meta property="og:site_name" content="${lang === "he" ? "עו&quot;ד עופר גרינפלד" : "Ofer Grunfeld, Adv."}" />`,
+    `<meta property="og:site_name" content="${lang === "he" ? "עו&quot;ד עופר גרינפלד" : "Ofer Grunfeld Law Firm"}" />`,
     `<meta property="og:locale" content="${ogLocale[lang]}" />`,
     `<meta property="og:locale:alternate" content="${ogLocale[other]}" />`,
     `<meta property="og:url" content="${url}" />`,
