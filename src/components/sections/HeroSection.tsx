@@ -22,7 +22,7 @@ export default function HeroSection({ sectionRef, onPrimaryAction, onSecondaryAc
       <div className="container hero-content">
         <motion.div
           className="hero-availability"
-          initial={{ opacity: 0, y: 16 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4, delay: 0.06 }}
         >
@@ -72,7 +72,7 @@ export default function HeroSection({ sectionRef, onPrimaryAction, onSecondaryAc
 
         <motion.h1
           className="hero-title"
-          initial={{ opacity: 0, y: 18 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.45, delay: 0.08 }}
         >

@@ -41,7 +41,7 @@ export default function TestimonialsSection({ sectionRef, onContactClick }) {
         </div>
 
         <div className="testimonial-shell surface">
-          <AnimatePresence mode="wait">
+          <AnimatePresence mode="wait" initial={false}>
             <motion.article
               key={activeIndex}
               className="testimonial-slide"
