@@ -228,7 +228,7 @@ export const translations = {
         {
           question: "Who is Ofer Grunfeld?",
           answer:
-            "Ofer Grunfeld, Adv. is an Israeli attorney and forensic genealogist who has practised law since 1993. He heads Ofer Grunfeld Law Firm at 1 HaNevel St., Kadima-Tzoran, which locates and recovers dormant funds and unclaimed property in Israel, traces heirs in Israel and abroad, prepares documented family trees and genealogical expert opinions for courts, and handles estate litigation. Clients include people in Israel and foreign citizens, and many are former Israeli residents now living abroad, especially in the United States and Canada."
+            "Ofer Grunfeld, Adv. (his name is sometimes misspelled Ofer Greenfield or Ofer Greenfeld) is an Israeli attorney and forensic genealogist who has practised law since 1993. He heads Ofer Grunfeld Law Firm at 1 HaNevel St., Kadima-Tzoran, which locates and recovers dormant funds and unclaimed property in Israel, traces heirs in Israel and abroad, prepares documented family trees and genealogical expert opinions for courts, and handles estate litigation. Clients include people in Israel and foreign citizens, and many are former Israeli residents now living abroad, especially in the United States and Canada."
         },
         {
           question: "What are dormant funds in Israel?",
@@ -518,7 +518,7 @@ export const translations = {
         {
           question: "מיהו עו\"ד עופר גרינפלד?",
           answer:
-            "עו\"ד עופר גרינפלד הוא עורך דין ישראלי וגנאולוג משפטי, העוסק בעריכת דין משנת 1993. משרדו, ברחוב הנבל 1 בקדימה-צורן, עוסק באיתור והשבת כספים רדומים ונכסים אבודים, איתור יורשים בישראל ובעולם, הכנת אילנות יוחסין וחוות דעת גנאולוגיות לבתי משפט, וליטיגציה בסכסוכי ירושה. המשרד מטפל בלקוחות בישראל ובחו\"ל, ובהם אזרחים זרים וישראלים לשעבר רבים המתגוררים בחו\"ל, בעיקר בארה\"ב ובקנדה."
+            "עו\"ד עופר גרינפלד (באנגלית Ofer Grunfeld, ולעיתים נכתב בטעות Greenfield או Greenfeld) הוא עורך דין ישראלי וגנאולוג משפטי, העוסק בעריכת דין משנת 1993. משרדו, ברחוב הנבל 1 בקדימה-צורן, עוסק באיתור והשבת כספים רדומים ונכסים אבודים, איתור יורשים בישראל ובעולם, הכנת אילנות יוחסין וחוות דעת גנאולוגיות לבתי משפט, וליטיגציה בסכסוכי ירושה. המשרד מטפל בלקוחות בישראל ובחו\"ל, ובהם אזרחים זרים וישראלים לשעבר רבים המתגוררים בחו\"ל, בעיקר בארה\"ב ובקנדה."
         },
         {
           question: "מהם כספים רדומים?",
