@@ -224,7 +224,7 @@ export const translations = {
         {
           question: "Who is Ofer Grunfeld?",
           answer:
-            "Ofer Grunfeld, Adv. is an Israeli attorney and forensic genealogist who has practised law since 1993. His firm, Ofer Grunfeld Law Firm, at 1 HaNevel St., Kadima-Tzoran, locates and recovers dormant funds and unclaimed property in Israel, traces heirs in Israel and abroad, prepares documented family trees and genealogical expert opinions for courts, and handles estate litigation. Clients include people in Israel, former Israeli residents and foreign citizens."
+            "Ofer Grunfeld, Adv. is an Israeli attorney and forensic genealogist who has practised law since 1993. He heads Ofer Grunfeld Law Firm at 1 HaNevel St., Kadima-Tzoran, which locates and recovers dormant funds and unclaimed property in Israel, traces heirs in Israel and abroad, prepares documented family trees and genealogical expert opinions for courts, and handles estate litigation. Clients include people in Israel, former Israeli residents and foreign citizens."
         },
         {
           question: "What are dormant funds in Israel?",

@@ -14,10 +14,13 @@ export default function FaqSection() {
 
         <div className="faq-list">
           {t.faq.items.map((item) => (
-            <article key={item.question} className="faq-item surface">
-              <h3>{item.question}</h3>
+            <details key={item.question} className="faq-item">
+              <summary>
+                <h3>{item.question}</h3>
+                <span className="faq-icon" aria-hidden="true" />
+              </summary>
               <p>{item.answer}</p>
-            </article>
+            </details>
           ))}
         </div>
       </div>
