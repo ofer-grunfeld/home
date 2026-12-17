@@ -79,7 +79,9 @@ function jsonLd(lang: "he" | "en") {
         worksFor: { "@id": office },
         image: `${SITE}/ofer.jpg`,
         url: `${SITE}/`,
-        knowsLanguage: ["he", "en"],
+        knowsLanguage: ["he", "en", "de"],
+        alumniOf: { "@type": "CollegeOrUniversity", name: he ? "אוניברסיטת תל אביב" : "Tel Aviv University" },
+        sameAs: ["https://www.linkedin.com/in/ofergrunfeld"],
         memberOf: { "@type": "Organization", name: he ? "לשכת עורכי הדין בישראל" : "Israel Bar Association" }
       },
       {
