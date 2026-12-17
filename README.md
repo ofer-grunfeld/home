@@ -34,6 +34,11 @@ bun run build
 bun run preview
 ```
 
+## Hosting
+
+- Live site: https://ofergrunfeld.com, on Cloudflare Pages (project `ofergrunfeld` in Ofer's Cloudflare account). Every push to `main` deploys automatically. Build: `npm run build`, output `dist`.
+- The old GitHub Pages URL (ofer-grunfeld.github.io/home) only serves `redirect/` until 2027-06-17, then gets turned off.
+
 ## Notes
 
 - Contact details are currently placeholders and can be edited in:
