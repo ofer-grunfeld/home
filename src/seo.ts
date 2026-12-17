@@ -79,6 +79,7 @@ function jsonLd(lang: "he" | "en") {
           ? ["Ofer Grunfeld", "Ofer Greenfield", "Ofer Greenfeld"]
           : ["עופר גרינפלד", "Ofer Greenfield", "Ofer Greenfeld"],
         jobTitle: he ? "עורך דין וגנאולוג משפטי" : "Attorney and forensic genealogist",
+        email: [t.contactData.email, "ofergrin@netvision.net.il"],
         worksFor: { "@id": office },
         image: `${SITE}/ofer.jpg`,
         url: `${SITE}/`,
