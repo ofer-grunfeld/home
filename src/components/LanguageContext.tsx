@@ -10,7 +10,6 @@ export const translations = {
       forensic: "Forensic Genealogy",
       testimonials: "Testimonials",
       contact: "Contact",
-      searchPlaceholder: "Search",
       consultation: "Schedule Consultation",
       openMenu: "Open menu",
       closeMenu: "Close menu"
@@ -283,11 +282,6 @@ export const translations = {
       ctaText: "Tell me what you know and I will guide you.",
       ctaButton: "Open Contact Options"
     },
-    search: {
-      title: "Search Results",
-      placeholder: "Type to search...",
-      noResults: "No matching results found."
-    },
     footer: {
       privacy: "Privacy Policy",
       terms: "Terms of Service",
@@ -308,9 +302,6 @@ export const translations = {
       openWaze: "Open in Waze"
     },
     common: {
-      light: "Light",
-      dark: "Dark",
-      languageToggle: "עב",
       next: "Next",
       previous: "Previous"
     },
@@ -329,7 +320,6 @@ export const translations = {
       forensic: "גנאלוגיה פורנזית",
       testimonials: "המלצות",
       contact: "יצירת קשר",
-      searchPlaceholder: "חיפוש",
       consultation: "קביעת פגישת ייעוץ",
       openMenu: "פתח תפריט",
       closeMenu: "סגור תפריט"
@@ -579,11 +569,6 @@ export const translations = {
       ctaText: "ספרו לי מה ידוע לכם, ואכוון אתכם לשלב הבא בצורה ברורה ומעשית.",
       ctaButton: "פתח אפשרויות יצירת קשר"
     },
-    search: {
-      title: "תוצאות חיפוש",
-      placeholder: "הקלידו לחיפוש...",
-      noResults: "לא נמצאו תוצאות מתאימות."
-    },
     footer: {
       privacy: "מדיניות פרטיות",
       terms: "תנאי שימוש",
@@ -604,9 +589,6 @@ export const translations = {
       openWaze: "פתיחה ב-Waze"
     },
     common: {
-      light: "בהיר",
-      dark: "כהה",
-      languageToggle: "EN",
       next: "הבא",
       previous: "הקודם"
     },

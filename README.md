@@ -5,12 +5,10 @@ Single-page, front-end only React application for a landing page website.
 ## Features
 
 - Single-page layout with synchronized top nav + sticky tab navigation
-- English/Hebrew language toggle with full RTL/LTR layout switching
-- Light/Dark mode toggle with `localStorage` persistence
+- Hebrew at `/` (RTL) and English at `/en/` (LTR), linked by the EN/עב switch
 - Hero, About, Forensic Services, Testimonials, Contact, and Footer sections
 - Contact modal with WhatsApp / Email / SMS / Phone actions
 - Mini popups for phone options and maps (Google Maps / Waze)
-- Keyword-based bilingual search overlay with weighted matching
 - Responsive design for mobile, tablet, and desktop
 
 ## Stack
