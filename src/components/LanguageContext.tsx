@@ -2,7 +2,7 @@ import React, { createContext, useContext, useEffect, useMemo } from "react";
 
 const LanguageContext = createContext(null);
 
-// Date the page text last changed. Bump it with any content edit, together with <lastmod> in public/sitemap.xml and "Last updated" in public/llms.txt.
+// Date the page text last changed. Bump it with any content edit; the build copies it into <lastmod> in sitemap.xml and "Last updated" in llms.txt.
 export const CONTENT_UPDATED = "2026-12-17";
 
 export const translations = {
@@ -63,7 +63,7 @@ export const translations = {
         {
           title: "Institutional Locating Services",
           description:
-            "Locating missing persons, peers, insured persons and locating beneficiaries"
+            "Locating out-of-contact persons, fund members, insured persons and beneficiaries"
         },
         {
           title: "Family Trees",
@@ -353,7 +353,7 @@ export const translations = {
         "המשרד עוסק גם בגנאלוגיה, לרבות חקר אילנות יוחסין, הוכחת יורשים, איתור אנשים, יורשים, מוטבים, מנותקי קשר, וכן איתור רכוש במסגרת הליכי עיזבון בינלאומיים. עו\"ד עופר גרינפלד מייעץ לעורכי דין, מנהלי עיזבונות, יזמים, חוקרים פרטיים ומתווכים, ועורך חוות דעת גנאלוגיות לבתי המשפט. תחומי עיסוקו כוללים סכסוכי ירושה, עיזבונות מורכבים, תכנון משפטי-כלכלי בהליכי קדם-עיזבון והעברה בין-דורית.",
       profile: {
         name: "עופר גרינפלד",
-        role: "גנאלוג, עו״ד",
+        role: "עו״ד וגנאלוג משפטי",
         bio: "אני משלב אסטרטגיה משפטית עם ניתוח גנאלוגי כדי לקדם תביעות מורכבות ולהוביל תוצאות בפועל בתיקי כספים רדומים."
       }
     },

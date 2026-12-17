@@ -3,7 +3,7 @@
 // Uses Vite's SSR build (dist-ssr) + react-dom/server. No extra dependencies.
 import fs from "node:fs";
 
-const { render, headTags } = await import("../dist-ssr/entry-server.js");
+const { render, headTags, CONTENT_UPDATED } = await import("../dist-ssr/entry-server.js");
 const template = fs.readFileSync("dist/index.html", "utf8");
 
 const pages = [
@@ -24,6 +24,16 @@ for (const { lang, dir, file } of pages) {
   fs.mkdirSync(file.replace(/\/[^/]+$/, ""), { recursive: true });
   fs.writeFileSync(file, html);
   console.log(`prerendered ${file} (${lang})`);
+}
+
+// Keep the sitemap and llms.txt dates in step with the page's dateModified.
+for (const [file, re, value] of [
+  ["dist/sitemap.xml", /<lastmod>[^<]*<\/lastmod>/g, `<lastmod>${CONTENT_UPDATED}</lastmod>`],
+  ["dist/llms.txt", /^- Last updated: .*$/m, `- Last updated: ${CONTENT_UPDATED}`]
+]) {
+  const text = fs.readFileSync(file, "utf8");
+  if (!re.test(text)) throw new Error(`prerender: no date to update in ${file}`);
+  fs.writeFileSync(file, text.replace(re, value));
 }
 
 fs.rmSync("dist-ssr", { recursive: true, force: true });

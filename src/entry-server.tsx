@@ -3,6 +3,7 @@ import React from "react";
 import { renderToString } from "react-dom/server";
 import App from "./App";
 import { LanguageProvider } from "./components/LanguageContext";
+export { CONTENT_UPDATED } from "./components/LanguageContext";
 export { headTags } from "./seo";
 
 export function render(lang: "he" | "en") {
