@@ -1,0 +1,5 @@
+# All search engines and AI search/answer crawlers are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://ofergrunfeld.com/sitemap.xml
