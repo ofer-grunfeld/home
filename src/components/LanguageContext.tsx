@@ -18,7 +18,7 @@ export const translations = {
       badge: "Ofer Grunfeld, Genealogist, Advocate",
       title: "Finding and Recovering Dormant Funds, Unclaimed Property and Estate Rights",
       subtitle:
-        "Our firm specializes in locating dormant funds and unclaimed property and recovering them for their rightful owners, including bank accounts, insurance policies, provident funds, training funds, and real estate assets. These services are available to former Israeli residents and foreign citizens.",
+        "Our firm focuses on locating dormant funds and unclaimed property and recovering them for their rightful owners, including bank accounts, insurance policies, provident funds, training funds, compulsory state loans (milveh hova) and real estate assets. These services are available to former Israeli residents and foreign citizens.",
       whatsappLabel: "WhatsApp/Mobile",
       primaryCta: "Schedule Consultation",
       scrollHint: "Explore services"
@@ -34,10 +34,10 @@ export const translations = {
       description:
         "My work combines legal representation and forensic genealogy to locate heirs, prove ownership, and recover dormant assets in Israel and abroad.",
       extra:
-        "Our firm specializes in forensic genealogy, locating living and deceased individuals, tracing heirs, and identifying assets in multi-state estate matters. Attorney Ofer Grunfeld advises lawyers, executors, private investigators, and real-estate agents, and provides genealogical expert opinions to the courts. His practice also includes estate litigation, complex estate administration, estate planning, and intergenerational asset transfer.",
+        "The firm also works in forensic genealogy: locating living and deceased individuals, tracing heirs, and identifying assets in multi-state estate matters. Attorney Ofer Grunfeld advises lawyers, executors, private investigators, and real-estate agents, and provides genealogical expert opinions to the courts. His practice also includes estate litigation, complex estate administration, estate planning, and intergenerational asset transfer.",
       profile: {
         name: "Ofer Grunfeld",
-        role: "Genealogist, Advocate",
+        role: "Attorney and forensic genealogist",
         bio: "I personally handle sensitive inheritance and dormant-fund cases with clear updates, practical strategy, and direct accountability. I combine legal strategy with genealogical analysis to resolve complex claims and move dormant-fund cases to real outcomes."
       }
     },
@@ -48,7 +48,7 @@ export const translations = {
         "Focused legal and genealogical services for dormant funds, missing heirs, and complex inheritance claims.",
       services: [
         {
-          title: "Heir Search",
+          title: "Heir Tracing",
           description:
             "Identifying and locating heirs all around the globe using official records and historical research"
         },
@@ -224,7 +224,7 @@ export const translations = {
         {
           question: "Who is Ofer Grunfeld?",
           answer:
-            "Ofer Grunfeld, Adv. is an Israeli attorney and forensic genealogist who has practised law since 1993. He heads Ofer Grunfeld Law Firm at 1 HaNevel St., Kadima-Tzoran, which locates and recovers dormant funds and unclaimed property in Israel, traces heirs in Israel and abroad, prepares documented family trees and genealogical expert opinions for courts, and handles estate litigation. Clients include people in Israel, former Israeli residents and foreign citizens."
+            "Ofer Grunfeld, Adv. is an Israeli attorney and forensic genealogist who has practised law since 1993. He heads Ofer Grunfeld Law Firm at 1 HaNevel St., Kadima-Tzoran, which locates and recovers dormant funds and unclaimed property in Israel, traces heirs in Israel and abroad, prepares documented family trees and genealogical expert opinions for courts, and handles estate litigation. Clients include people in Israel and foreign citizens, and many are former Israeli residents now living abroad, especially in the United States and Canada."
         },
         {
           question: "What are dormant funds in Israel?",
@@ -328,7 +328,7 @@ export const translations = {
       badge: "עופר גרינפלד, עו״ד, גנאלוג",
       title: "איתור והשבת כספים רדומים,\nנכסים אבודים וזכויות ירושה",
       subtitle:
-        "משרדנו מתמחה באיתור כספים רדומים ורכוש אבוד ובהשבתם לבעליהם, לרבות זכויות בנכסים פיננסיים ומקרקעין כגון חשבונות בנק, פוליסות ביטוח, קופות גמל, קרנות השתלמות ונכסי נדל״ן. השירות ניתן גם לתושבי ישראל לשעבר ולאזרחים זרים.",
+        "משרדנו עוסק באיתור כספים רדומים ורכוש אבוד ובהשבתם לבעליהם, לרבות זכויות בנכסים פיננסיים ומקרקעין כגון חשבונות בנק, פוליסות ביטוח, קופות גמל, קרנות השתלמות, מלוות חובה ונכסי נדל״ן. השירות ניתן גם לתושבי ישראל לשעבר ולאזרחים זרים.",
       whatsappLabel: "ווטסאפ/נייד",
       primaryCta: "קביעת פגישת ייעוץ",
       scrollHint: "גללו לשירותים"
@@ -346,7 +346,7 @@ export const translations = {
       description:
         "העבודה שלי משלבת ייצוג משפטי עם גנאלוגיה פורנזית כדי לאתר יורשים, להוכיח זכאות ולהשיב כספים ונכסים בארץ ובעולם.",
       extra:
-        "משרדנו מתמחה בגנאלוגיה, לרבות חקר אילנות יוחסין, הוכחת יורשים, איתור אנשים, יורשים, מוטבים, מנותקי קשר, וכן איתור רכוש במסגרת הליכי עיזבון בינלאומיים. עו\"ד עופר גרינפלד מייעץ לעורכי דין, מנהלי עיזבונות, יזמים, חוקרים פרטיים ומתווכים, ועורך חוות דעת גנאלוגיות לבתי המשפט. תחומי עיסוקו כוללים סכסוכי ירושה, עיזבונות מורכבים, תכנון משפטי-כלכלי בהליכי קדם-עיזבון והעברה בין-דורית.",
+        "המשרד עוסק גם בגנאלוגיה, לרבות חקר אילנות יוחסין, הוכחת יורשים, איתור אנשים, יורשים, מוטבים, מנותקי קשר, וכן איתור רכוש במסגרת הליכי עיזבון בינלאומיים. עו\"ד עופר גרינפלד מייעץ לעורכי דין, מנהלי עיזבונות, יזמים, חוקרים פרטיים ומתווכים, ועורך חוות דעת גנאלוגיות לבתי המשפט. תחומי עיסוקו כוללים סכסוכי ירושה, עיזבונות מורכבים, תכנון משפטי-כלכלי בהליכי קדם-עיזבון והעברה בין-דורית.",
       profile: {
         name: "עופר גרינפלד",
         role: "גנאלוג, עו״ד",
@@ -511,7 +511,7 @@ export const translations = {
         {
           question: "מיהו עו\"ד עופר גרינפלד?",
           answer:
-            "עו\"ד עופר גרינפלד הוא עורך דין ישראלי וגנאולוג (גנאלוג) משפטי, העוסק בעריכת דין משנת 1993. משרדו, ברחוב הנבל 1 בקדימה-צורן, עוסק באיתור והשבת כספים רדומים ונכסים אבודים, איתור יורשים בישראל ובעולם, הכנת אילנות יוחסין וחוות דעת גנאלוגיות לבתי משפט, וליטיגציה בסכסוכי ירושה. המשרד מטפל בלקוחות בישראל ובחו\"ל, ובהם ישראלים לשעבר ואזרחים זרים."
+            "עו\"ד עופר גרינפלד הוא עורך דין ישראלי וגנאולוג (גנאלוג) משפטי, העוסק בעריכת דין משנת 1993. משרדו, ברחוב הנבל 1 בקדימה-צורן, עוסק באיתור והשבת כספים רדומים ונכסים אבודים, איתור יורשים בישראל ובעולם, הכנת אילנות יוחסין וחוות דעת גנאלוגיות לבתי משפט, וליטיגציה בסכסוכי ירושה. המשרד מטפל בלקוחות בישראל ובחו\"ל, ובהם אזרחים זרים וישראלים לשעבר רבים המתגוררים בחו\"ל, בעיקר בארה\"ב ובקנדה."
         },
         {
           question: "מהם כספים רדומים?",
