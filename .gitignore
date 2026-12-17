@@ -31,3 +31,6 @@ coverage/
 
 # TypeScript
 *.tsbuildinfo
+
+# SSR bundle used only by scripts/prerender.mjs
+dist-ssr/

@@ -1646,3 +1646,40 @@ html[dir="rtl"] .previous-email-inline {
     scroll-behavior: auto !important;
   }
 }
+
+/* Language switch entries are links (/ and /en/) so each language has a crawlable URL. */
+a.lang-choice,
+a.mobile-lang-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.faq-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.faq-item {
+  padding: 1.1rem 1.2rem;
+}
+
+.faq-item h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.12rem;
+  line-height: 1.45;
+}
+
+.faq-item p {
+  margin: 0;
+  color: var(--text-soft);
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .faq-list {
+    grid-template-columns: 1fr;
+  }
+}

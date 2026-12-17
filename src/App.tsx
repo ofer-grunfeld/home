@@ -8,6 +8,7 @@ import AboutSection from "./components/sections/AboutSection";
 import ForensicSection from "./components/sections/ForensicSection";
 import TestimonialsSection from "./components/sections/TestimonialsSection";
 import ContactSection from "./components/sections/ContactSection";
+import FaqSection from "./components/sections/FaqSection";
 import { useLanguage } from "./components/LanguageContext";
 
 
@@ -164,6 +165,8 @@ export default function App() {
           sectionRef={testimonialsRef}
           onContactClick={() => setContactPopupOpen(true)}
         />
+
+        <FaqSection />
 
         <ContactSection
           sectionRef={contactRef}

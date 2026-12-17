@@ -12,7 +12,7 @@ export default function Footer() {
       <div className="footer-links">
         <a href="/privacy">{t.footer.privacy}</a>
       </div>
-      <p>{copyrightYears} {t.nav.brand}. {t.footer.rights}</p>
+      <p suppressHydrationWarning>{copyrightYears} {t.nav.brand}. {t.footer.rights}</p>
     </footer>
   );
 }

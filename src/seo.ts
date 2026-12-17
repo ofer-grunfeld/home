@@ -1,0 +1,121 @@
+// Per-language <head> tags and JSON-LD, injected into the static HTML at build time
+// by scripts/prerender.mjs. Visible text (FAQ, contact) comes from LanguageContext,
+// so the FAQPage markup always matches what is on the page.
+import { translations } from "./components/LanguageContext";
+
+export const SITE = "https://ofergrunfeld.com";
+export const pageUrl = { he: `${SITE}/`, en: `${SITE}/en/` };
+const ogLocale = { he: "he_IL", en: "en_US" };
+
+const esc = (s: string) =>
+  s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+// Opening hours are deliberately left out: the site (Sun-Thu 09:00-18:00) and the
+// Google Business Profile (09:00-17:00) disagree. Add openingHoursSpecification once settled.
+function jsonLd(lang: "he" | "en") {
+  const t = translations[lang];
+  const he = lang === "he";
+  const office = `${SITE}/#office`;
+  const person = `${SITE}/#ofer`;
+  const website = `${SITE}/#website`;
+  const url = pageUrl[lang];
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LegalService",
+        "@id": office,
+        name: he ? 'עו"ד עופר גרינפלד' : "Ofer Grunfeld, Adv.",
+        alternateName: he
+          ? ["Ofer Grunfeld, Adv.", "משרד עו\"ד עופר גרינפלד"]
+          : ['עו"ד עופר גרינפלד', "Ofer Grunfeld Law Office"],
+        description: t.meta.description,
+        url: `${SITE}/`,
+        telephone: "+972-52-325-2920",
+        email: t.contactData.email,
+        image: `${SITE}/og.jpg`,
+        logo: `${SITE}/apple-touch-icon.png`,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: he ? "רח׳ הנבל 1" : "1 HaNevel St.",
+          addressLocality: he ? "קדימה-צורן" : "Kadima-Tzoran",
+          addressCountry: "IL"
+        },
+        areaServed: [{ "@type": "Country", name: he ? "ישראל" : "Israel" }, "Worldwide"],
+        knowsLanguage: ["he", "en"],
+        knowsAbout: t.forensic.services.map((s) => s.title).concat(
+          he ? ["גנאלוגיה משפטית", "חוות דעת גנאלוגיות לבתי משפט"] : ["Forensic genealogy", "Genealogical expert opinions for courts"]
+        ),
+        founder: { "@id": person },
+        employee: { "@id": person }
+      },
+      {
+        "@type": "Person",
+        "@id": person,
+        name: he ? "עופר גרינפלד" : "Ofer Grunfeld",
+        alternateName: he ? ["Ofer Grunfeld", "Ofer Greenfield"] : ["עופר גרינפלד", "Ofer Greenfield"],
+        jobTitle: he ? "עורך דין וגנאולוג משפטי" : "Attorney and forensic genealogist",
+        worksFor: { "@id": office },
+        image: `${SITE}/ofer.jpg`,
+        url: `${SITE}/`,
+        knowsLanguage: ["he", "en"],
+        memberOf: { "@type": "Organization", name: he ? "לשכת עורכי הדין בישראל" : "Israel Bar Association" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": website,
+        url: `${SITE}/`,
+        name: 'עו"ד עופר גרינפלד',
+        alternateName: "Ofer Grunfeld, Adv.",
+        inLanguage: ["he", "en"],
+        publisher: { "@id": office }
+      },
+      {
+        "@type": ["WebPage", "FAQPage"],
+        "@id": `${url}#webpage`,
+        url,
+        name: t.meta.title,
+        description: t.meta.description,
+        inLanguage: lang,
+        isPartOf: { "@id": website },
+        about: { "@id": office },
+        mainEntity: t.faq.items.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: { "@type": "Answer", text: item.answer }
+        }))
+      }
+    ]
+  };
+}
+
+export function headTags(lang: "he" | "en") {
+  const t = translations[lang];
+  const other = lang === "he" ? "en" : "he";
+  const url = pageUrl[lang];
+  // "<" is escaped so the JSON can never close the script tag early.
+  const ld = JSON.stringify(jsonLd(lang)).replace(/</g, "\\u003c");
+
+  return [
+    `<title>${esc(t.meta.title)}</title>`,
+    `<meta name="description" content="${esc(t.meta.description)}" />`,
+    `<link rel="canonical" href="${url}" />`,
+    `<link rel="alternate" hreflang="he" href="${pageUrl.he}" />`,
+    `<link rel="alternate" hreflang="en" href="${pageUrl.en}" />`,
+    `<link rel="alternate" hreflang="x-default" href="${pageUrl.he}" />`,
+    `<meta property="og:type" content="website" />`,
+    `<meta property="og:site_name" content="${lang === "he" ? "עו&quot;ד עופר גרינפלד" : "Ofer Grunfeld, Adv."}" />`,
+    `<meta property="og:locale" content="${ogLocale[lang]}" />`,
+    `<meta property="og:locale:alternate" content="${ogLocale[other]}" />`,
+    `<meta property="og:url" content="${url}" />`,
+    `<meta property="og:title" content="${esc(t.meta.title)}" />`,
+    `<meta property="og:description" content="${esc(t.meta.description)}" />`,
+    `<meta property="og:image" content="${SITE}/og.jpg" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
+    `<meta property="og:image:alt" content="${esc(t.meta.ogImageAlt)}" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<script type="application/ld+json">${ld}</script>`
+  ].join("\n    ");
+}

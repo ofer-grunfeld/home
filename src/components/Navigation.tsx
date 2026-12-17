@@ -1,4 +1,4 @@
-﻿import React, { useState } from "react";
+import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useLanguage } from "./LanguageContext";
 
@@ -26,7 +26,7 @@ export default function Navigation({
   onNavigate,
   onContactClick
 }) {
-  const { t, language, setLanguage } = useLanguage();
+  const { t, language } = useLanguage();
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const handleMobileNavigate = (key) => {
@@ -64,22 +64,24 @@ export default function Navigation({
 
         <div className="nav-actions">
           <div className="language-switch" role="group" aria-label="Language selection">
-            <button
+            <a
               className={`lang-choice ${language === "en" ? "is-active" : ""}`}
-              type="button"
-              onClick={() => setLanguage("en")}
-              aria-pressed={language === "en"}
+              href="/en/"
+              hrefLang="en"
+              lang="en"
+              aria-current={language === "en" ? "page" : undefined}
             >
               EN
-            </button>
-            <button
+            </a>
+            <a
               className={`lang-choice ${language === "he" ? "is-active" : ""}`}
-              type="button"
-              onClick={() => setLanguage("he")}
-              aria-pressed={language === "he"}
+              href="/"
+              hrefLang="he"
+              lang="he"
+              aria-current={language === "he" ? "page" : undefined}
             >
               עב
-            </button>
+            </a>
           </div>
 
           <button className="cta-btn small" type="button" onClick={onContactClick}>
@@ -116,22 +118,24 @@ export default function Navigation({
 
             <div className="mobile-nav-tools">
               <div className="mobile-language-switch" role="group" aria-label="Language selection">
-                <button
-                  type="button"
+                <a
                   className={`mobile-lang-btn ${language === "en" ? "is-active" : ""}`}
-                  onClick={() => setLanguage("en")}
-                  aria-pressed={language === "en"}
+                  href="/en/"
+                  hrefLang="en"
+                  lang="en"
+                  aria-current={language === "en" ? "page" : undefined}
                 >
                   EN
-                </button>
-                <button
-                  type="button"
+                </a>
+                <a
                   className={`mobile-lang-btn ${language === "he" ? "is-active" : ""}`}
-                  onClick={() => setLanguage("he")}
-                  aria-pressed={language === "he"}
+                  href="/"
+                  hrefLang="he"
+                  lang="he"
+                  aria-current={language === "he" ? "page" : undefined}
                 >
                   עב
-                </button>
+                </a>
               </div>
               <button
                 type="button"
