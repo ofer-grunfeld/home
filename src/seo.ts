@@ -33,6 +33,7 @@ function jsonLd(lang: "he" | "en") {
         url: `${SITE}/`,
         telephone: "+972-52-325-2920",
         faxNumber: "+972-9-891-2254",
+        sameAs: ["https://www.linkedin.com/company/ofer-grunfeld-law-firm"],
         email: t.contactData.email,
         image: `${SITE}/og.jpg`,
         logo: `${SITE}/icon-512.png`,
