@@ -91,6 +91,10 @@ export default function ContactSection({ sectionRef, onContactClick }) {
               <span>{t.contact.phoneLabel}</span>
               <strong className="contact-ltr">{t.contactData.phone}</strong>
             </button>
+            <div className="contact-line static">
+              <span>{t.contact.faxLabel}</span>
+              <strong className="contact-ltr">{t.contactData.fax}</strong>
+            </div>
             <a className="contact-line" href={`mailto:${t.contactData.email}`}>
               <span>{t.contact.emailLabel}</span>
               <strong className="contact-ltr">{t.contactData.email}</strong>

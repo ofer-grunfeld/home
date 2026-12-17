@@ -278,6 +278,7 @@ export const translations = {
       title: "Discuss Your Case Confidentially",
       subtitle: "",
       phoneLabel: "Phone",
+      faxLabel: "Office fax",
       emailLabel: "Email",
       addressLabel: "Office",
       officeHoursLabel: "Office Hours",
@@ -311,6 +312,7 @@ export const translations = {
     },
     contactData: {
       phone: "+972-523-252920",
+      fax: "+972-9-891-2254",
       whatsappNumber: "972523252920",
       email: "ofergrunfeld@gmail.com",
       address: "1 HaNevel St., Kadima-Tzoran, Israel",
@@ -566,6 +568,7 @@ export const translations = {
       title: "שיחה ממוקדת על המקרה שלכם",
       subtitle: "",
       phoneLabel: "טלפון",
+      faxLabel: "פקס משרד",
       emailLabel: "אימייל",
       addressLabel: "משרד",
       officeHoursLabel: "שעות פעילות",
@@ -599,6 +602,7 @@ export const translations = {
     },
     contactData: {
       phone: "+972-523-252920",
+      fax: "09-891-2254",
       whatsappNumber: "972523252920",
       email: "ofergrunfeld@gmail.com",
       address: "רח׳ הנבל 1, קדימה-צורן, ישראל",
