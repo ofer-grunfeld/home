@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useEffect, useMemo, useState } from "react";
+import React, { createContext, useContext, useEffect, useMemo } from "react";
 
 const LanguageContext = createContext(null);
 
@@ -235,12 +235,12 @@ export const translations = {
         {
           question: "Can I search for dormant funds myself, for free?",
           answer:
-            "Yes. Israel's Ministry of Finance runs Har HaKesef (\"Money Mountain\"), a free search for pension savings and insurance policies, and the Administrator General offers a free search for abandoned property. Legal help is usually needed after a match is found: proving entitlement, obtaining an inheritance order or probate order, dealing with an institution that will not release the funds, heirs who live abroad, or an old, complex estate."
+            "Yes. The Bank of Israel runs Har HaKesef 2, a free search for dormant bank accounts and deposits. Israel's Ministry of Finance runs Har HaKesef (\"Money Mountain\"), a free search for pension savings and life-insurance policies, and the Administrator General offers a free search for abandoned property. Legal help is usually needed after a match is found: proving entitlement, obtaining an inheritance order or probate order, dealing with an institution that will not release the funds, heirs who live abroad, or an old, complex estate."
         },
         {
           question: "How do I find money left by a relative who died?",
           answer:
-            "Search the official databases under the deceased's name too, including former names and alternative spellings. To release the funds, institutions usually require a death certificate and an Israeli inheritance order or probate order. In provident and pension funds, money is paid first to the beneficiaries the member designated, and only if there are none does it go to the heirs under an inheritance order."
+            "Search the official databases under the deceased's name too, including former names and alternative spellings. To release the funds, institutions usually require a death certificate and an Israeli inheritance order or probate order. In provident funds, the money is paid to the beneficiaries the member designated, and only if there are none to the heirs under an inheritance order. In pension funds, a survivors' pension is paid first to the spouse and children; only if there are no survivors is the money paid to the designated beneficiaries, and if there are none, to the heirs."
         },
         {
           question: "What is an Israeli inheritance order, and who issues it?",
@@ -260,12 +260,12 @@ export const translations = {
         {
           question: "I was contacted by Ofer Grunfeld's office about funds in Israel. How can I verify this?",
           answer:
-            "Please verify independently. Check that Ofer Grunfeld appears as a licensed lawyer in the Israel Bar Association's public directory, search the official tools above yourself, and ask for written documentation before signing any power of attorney. You can reach the office directly at +972-52-325-2920 or ofergrunfeld@gmail.com."
+            "Please verify independently. Check that Ofer Grunfeld appears as a licensed lawyer in the Israel Bar Association's public directory, search Har HaKesef, Har HaKesef 2 and the Administrator General's database yourself, and ask for written documentation before signing any power of attorney. You can reach the office directly at +972-52-325-2920 or ofergrunfeld@gmail.com."
         }
       ]
     },
     meta: {
-      title: "Ofer Grunfeld, Adv. | Heir Tracing, Dormant Funds & Forensic Genealogy (Israel)",
+      title: "Ofer Grunfeld, Adv. | Heir Tracing & Dormant Funds, Israel",
       description:
         "Israeli attorney and forensic genealogist since 1993: locating dormant funds and unclaimed property in Israel, tracing heirs worldwide, and genealogical expert opinions for courts.",
       ogImageAlt: "Ofer Grunfeld, Adv. - attorney and forensic genealogist, Israel"
@@ -531,12 +531,12 @@ export const translations = {
         {
           question: "האם אפשר לבדוק בעצמי וללא תשלום?",
           answer:
-            "כן. משרד האוצר מפעיל את \"הר הכסף\", מאגר חינמי לאיתור חסכונות פנסיוניים ופוליסות ביטוח, והאפוטרופוס הכללי מאפשר חיפוש ללא תשלום של נכסים עזובים. ליווי משפטי נדרש בדרך כלל אחרי האיתור: הוכחת זכאות, הוצאת צו ירושה או צו קיום צוואה, טיפול מול מוסד שמערים קשיים, יורשים המתגוררים בחו\"ל או עיזבון ישן ומורכב."
+            "כן. בנק ישראל מפעיל את \"הר הכסף 2\", מנוע חיפוש חינמי לאיתור חשבונות בנק ופיקדונות ללא תנועה. משרד האוצר מפעיל את \"הר הכסף\", מאגר חינמי לאיתור חסכונות פנסיוניים ופוליסות ביטוח חיים, והאפוטרופוס הכללי מאפשר חיפוש ללא תשלום של נכסים עזובים. ליווי משפטי נדרש בדרך כלל אחרי האיתור: הוכחת זכאות, הוצאת צו ירושה או צו קיום צוואה, טיפול מול מוסד שמערים קשיים, יורשים המתגוררים בחו\"ל או עיזבון ישן ומורכב."
         },
         {
           question: "איך מאתרים כספים של קרוב משפחה שנפטר?",
           answer:
-            "מחפשים במאגרים הרשמיים גם על שם הנפטר, כולל שמות קודמים ואיותים שונים. כדי לקבל את הכספים נדרשים בדרך כלל תעודת פטירה וצו ירושה או צו קיום צוואה. בקופות גמל ובקרנות פנסיה הכספים משולמים קודם כול למוטבים שמונו, ורק בהיעדר מוטבים הם עוברים ליורשים על פי צו ירושה."
+            "מחפשים במאגרים הרשמיים גם על שם הנפטר, כולל שמות קודמים ואיותים שונים. כדי לקבל את הכספים נדרשים בדרך כלל תעודת פטירה וצו ירושה או צו קיום צוואה. בקופות גמל הכספים משולמים למוטבים שהעמית מינה, ורק בהיעדר מוטבים הם עוברים ליורשים על פי צו ירושה. בקרנות פנסיה משולמת תחילה קצבת שארים לבן/בת הזוג ולילדים; רק בהיעדר שארים הכספים עוברים למוטבים, ובהיעדרם ליורשים."
         },
         {
           question: "מהו צו ירושה ומי נותן אותו?",
@@ -556,7 +556,7 @@ export const translations = {
         {
           question: "פנו אליי ממשרדו של עו\"ד עופר גרינפלד בעניין כספים. איך אוכל לוודא?",
           answer:
-            "מומלץ לבדוק בעצמכם: לוודא ברשימת עורכי הדין של לשכת עורכי הדין בישראל שעופר גרינפלד רשום כעורך דין, לחפש בכלים הרשמיים שלמעלה, ולבקש מסמכים בכתב לפני חתימה על ייפוי כוח. ניתן לפנות למשרד ישירות בטלפון 052-325-2920 או בדוא\"ל ofergrunfeld@gmail.com."
+            "מומלץ לבדוק בעצמכם: לוודא ברשימת עורכי הדין של לשכת עורכי הדין בישראל שעופר גרינפלד רשום כעורך דין, לחפש בעצמכם ב\"הר הכסף\", ב\"הר הכסף 2\" ובמאגר האפוטרופוס הכללי, ולבקש מסמכים בכתב לפני חתימה על ייפוי כוח. ניתן לפנות למשרד ישירות בטלפון 052-325-2920 או בדוא\"ל ofergrunfeld@gmail.com."
         }
       ]
     },
@@ -620,24 +620,19 @@ export const translations = {
   }
 };
 
+// Each page is built in one language (/ is Hebrew, /en/ is English); switching languages is a link.
 export function LanguageProvider({ children, initialLanguage = "he" }) {
-  const [language, setLanguage] = useState(initialLanguage);
-
+  const language = initialLanguage;
   const direction = language === "he" ? "rtl" : "ltr";
 
+  // The prerendered <html> already has lang/dir; this covers dev, where /en/ serves the Hebrew shell.
   useEffect(() => {
     document.documentElement.lang = language;
     document.documentElement.dir = direction;
   }, [language, direction]);
 
   const value = useMemo(
-    () => ({
-      language,
-      setLanguage,
-      toggleLanguage: () => setLanguage((prev) => (prev === "en" ? "he" : "en")),
-      direction,
-      t: translations[language]
-    }),
+    () => ({ language, direction, t: translations[language] }),
     [direction, language]
   );
 

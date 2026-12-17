@@ -45,8 +45,7 @@ the FAQ, lives in `src/components/LanguageContext.tsx`.
 
 `public/` holds `robots.txt`, `sitemap.xml`, `llms.txt`, `404.html` (also turns off the Pages SPA
 fallback, so unknown URLs return a real 404), `_headers` (long cache for hashed assets, noindex on
-`ofergrunfeld.pages.dev`), the favicons and `og.jpg` (share image). Update `<lastmod>` in
-`sitemap.xml` when the content changes.
+`ofergrunfeld.pages.dev`), the favicons and `og.jpg` (share image).
 
 ## Hosting
 
