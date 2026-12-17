@@ -33,7 +33,7 @@ function jsonLd(lang: "he" | "en") {
         telephone: "+972-52-325-2920",
         email: t.contactData.email,
         image: `${SITE}/og.jpg`,
-        logo: `${SITE}/apple-touch-icon.png`,
+        logo: `${SITE}/icon-512.png`,
         address: {
           "@type": "PostalAddress",
           streetAddress: he ? "רח׳ הנבל 1" : "1 HaNevel St.",

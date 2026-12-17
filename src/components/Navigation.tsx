@@ -9,14 +9,14 @@ const navItems = [
   { key: "contact", labelKey: "contact" }
 ];
 
+// Same glyph as public/icon.svg (the favicon).
 function ScaleMark() {
   return (
-    <svg viewBox="0 0 24 24" aria-hidden="true" className="scale-mark">
-      <path d="M12 3v16" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
-      <path d="M7 7h10" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
-      <path d="M6 8l-2 4h4l-2-4Z" stroke="currentColor" fill="none" strokeWidth="1.5" />
-      <path d="M18 8l-2 4h4l-2-4Z" stroke="currentColor" fill="none" strokeWidth="1.5" />
-      <path d="M8 20h8" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
+    <svg viewBox="0 0 64 64" aria-hidden="true" className="scale-mark" fill="currentColor">
+      <rect x="28" y="8" width="8" height="40" rx="1" />
+      <rect x="8" y="12" width="48" height="4" rx="1" />
+      <rect x="16" y="48" width="32" height="8" rx="1.5" />
+      <path d="M9 16h6l5 16H4zM49 16h6l5 16H44z" />
     </svg>
   );
 }
