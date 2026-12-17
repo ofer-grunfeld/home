@@ -26,8 +26,8 @@ function jsonLd(lang: "he" | "en") {
         "@id": office,
         name: he ? 'עו"ד עופר גרינפלד' : "Ofer Grunfeld Law Firm",
         alternateName: he
-          ? ["Ofer Grunfeld Law Firm", "Ofer Grunfeld, Adv.", "משרד עו\"ד עופר גרינפלד"]
-          : ['עו"ד עופר גרינפלד', "Ofer Grunfeld, Adv."],
+          ? ["Ofer Grunfeld Law Firm", 'משרד עו"ד עופר גרינפלד']
+          : ['עו"ד עופר גרינפלד', 'משרד עו"ד עופר גרינפלד'],
         description: t.meta.description,
         url: `${SITE}/`,
         telephone: "+972-52-325-2920",
@@ -58,7 +58,7 @@ function jsonLd(lang: "he" | "en") {
         "@type": "Person",
         "@id": person,
         name: he ? "עופר גרינפלד" : "Ofer Grunfeld",
-        alternateName: he ? ["Ofer Grunfeld", "Ofer Greenfield"] : ["עופר גרינפלד", "Ofer Greenfield"],
+        alternateName: he ? "Ofer Grunfeld" : "עופר גרינפלד",
         jobTitle: he ? "עורך דין וגנאולוג משפטי" : "Attorney and forensic genealogist",
         worksFor: { "@id": office },
         image: `${SITE}/ofer.jpg`,

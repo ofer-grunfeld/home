@@ -5,7 +5,7 @@ const LanguageContext = createContext(null);
 export const translations = {
   en: {
     nav: {
-      brand: "Ofer Grunfeld, Advocate, Genealogist",
+      brand: "Ofer Grunfeld Law Firm",
       about: "About",
       forensic: "Forensic Genealogy",
       testimonials: "Testimonials",
@@ -119,7 +119,7 @@ export const translations = {
         },
         {
           quote:
-            "Congratulations! Ofer Greenfield has accompanied us, with tenacity and judicious advice, during the last months and the completion of the steps. Francine & Serge.",
+            "Congratulations! Ofer Grunfeld has accompanied us, with tenacity and judicious advice, during the last months and the completion of the steps. Francine & Serge.",
           author: "Serge Szmidt",
           role: "France"
         },
@@ -164,12 +164,12 @@ export const translations = {
         },
         {
           quote:
-            "המלצה חמה מניסיון אישי טרי לאיתור כספים רדומים. כל מי שקורא את הפוסט שיצור קשר עם עו\"ד עופר גרינפילד. הוא גם נחמד, הוא גם מקצועי, ונראה שיודע מה ואיך לחפש. בקיצור ולעניין, המלצה חמה לכולם.",
+            "המלצה חמה מניסיון אישי טרי לאיתור כספים רדומים. כל מי שקורא את הפוסט שיצור קשר עם עו\"ד עופר גרינפלד. הוא גם נחמד, הוא גם מקצועי, ונראה שיודע מה ואיך לחפש. בקיצור ולעניין, המלצה חמה לכולם.",
           author: "Ran Zuker",
           role: "Israel",
           translationAuthor: "Ran Zuker",
           translation:
-            "A warm recommendation from fresh personal experience in locating dormant funds. Anyone reading this should contact Attorney Ofer Greenfield. He is pleasant, professional, and clearly knows what and how to look for. In short, a warm recommendation for everyone."
+            "A warm recommendation from fresh personal experience in locating dormant funds. Anyone reading this should contact Attorney Ofer Grunfeld. He is pleasant, professional, and clearly knows what and how to look for. In short, a warm recommendation for everyone."
         },
         {
           quote: "ממליץ בחום.",
@@ -224,7 +224,7 @@ export const translations = {
         {
           question: "Who is Ofer Grunfeld?",
           answer:
-            "Ofer Grunfeld, Adv. is an Israeli attorney and forensic genealogist who has practised law since 1993. His office at 1 HaNevel St., Kadima-Tzoran, locates and recovers dormant funds and unclaimed property in Israel, traces heirs in Israel and abroad, prepares documented family trees and genealogical expert opinions for courts, and handles estate litigation. Clients include people in Israel, former Israeli residents and foreign citizens."
+            "Ofer Grunfeld, Adv. is an Israeli attorney and forensic genealogist who has practised law since 1993. His firm, Ofer Grunfeld Law Firm, at 1 HaNevel St., Kadima-Tzoran, locates and recovers dormant funds and unclaimed property in Israel, traces heirs in Israel and abroad, prepares documented family trees and genealogical expert opinions for courts, and handles estate litigation. Clients include people in Israel, former Israeli residents and foreign citizens."
         },
         {
           question: "What are dormant funds in Israel?",
@@ -257,17 +257,17 @@ export const translations = {
             "When some heirs are unknown, live abroad, or their relationship to the deceased is hard to prove, for example in estates of people who emigrated decades ago or of Holocaust victims. The opinion documents the search and its findings and helps show the court that reasonable diligence was used to locate all heirs."
         },
         {
-          question: "I was contacted by Ofer Grunfeld's office about funds in Israel. How can I verify this?",
+          question: "I was contacted by Ofer Grunfeld Law Firm about funds in Israel. How can I verify this?",
           answer:
-            "Please verify independently. Check that Ofer Grunfeld appears as a licensed lawyer in the Israel Bar Association's public directory, search Har HaKesef, Har HaKesef 2 and the Administrator General's database yourself, and ask for written documentation before signing any power of attorney. You can reach the office directly at +972-52-325-2920 or ofergrunfeld@gmail.com."
+            "Please verify independently. Check that Ofer Grunfeld appears as a licensed lawyer in the Israel Bar Association's public directory, search Har HaKesef, Har HaKesef 2 and the Administrator General's database yourself, and ask for written documentation before signing any power of attorney. You can reach the firm directly at +972-52-325-2920 or ofergrunfeld@gmail.com."
         }
       ]
     },
     meta: {
-      title: "Ofer Grunfeld, Adv. | Heir Tracing & Dormant Funds, Israel",
+      title: "Ofer Grunfeld Law Firm | Heir Tracing & Dormant Funds, Israel",
       description:
         "Israeli attorney and forensic genealogist since 1993: locating dormant funds and unclaimed property in Israel, tracing heirs worldwide, and genealogical expert opinions for courts.",
-      ogImageAlt: "Ofer Grunfeld, Adv. - attorney and forensic genealogist, Israel"
+      ogImageAlt: "Ofer Grunfeld Law Firm - heir tracing, dormant funds and forensic genealogy, Israel"
     },
     contact: {
       kicker: "Next Step",
@@ -423,7 +423,7 @@ export const translations = {
         },
         {
           quote:
-            "Congratulations! Ofer Greenfield has accompanied us, with tenacity and judicious advice, during the last months and the completion of the steps. Francine & Serge.",
+            "Congratulations! Ofer Grunfeld has accompanied us, with tenacity and judicious advice, during the last months and the completion of the steps. Francine & Serge.",
           author: "Serge Szmidt",
           role: "צרפת"
         },
@@ -465,7 +465,7 @@ export const translations = {
         },
         {
           quote:
-            "המלצה חמה מניסיון אישי טרי לאיתור כספים רדומים. כל מי שקורא את הפוסט שיצור קשר עם עו\"ד עופר גרינפילד. הוא גם נחמד, הוא גם מקצועי, ונראה שיודע מה ואיך לחפש. בקיצור ולעניין, המלצה חמה לכולם.",
+            "המלצה חמה מניסיון אישי טרי לאיתור כספים רדומים. כל מי שקורא את הפוסט שיצור קשר עם עו\"ד עופר גרינפלד. הוא גם נחמד, הוא גם מקצועי, ונראה שיודע מה ואיך לחפש. בקיצור ולעניין, המלצה חמה לכולם.",
           author: "Ran Zuker",
           role: "ישראל"
         },
