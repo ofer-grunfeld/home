@@ -277,7 +277,7 @@ export const translations = {
       emailLabel: "Email",
       addressLabel: "Office",
       officeHoursLabel: "Office Hours",
-      officeHours: "Sun-Thu, 09:00-18:00",
+      officeHours: "Every day, 08:00-18:00",
       ctaTitle: "Book a Consultation",
       ctaText: "Tell me what you know and I will guide you.",
       ctaButton: "Open Contact Options"
@@ -564,7 +564,7 @@ export const translations = {
       emailLabel: "אימייל",
       addressLabel: "משרד",
       officeHoursLabel: "שעות פעילות",
-      officeHours: "א׳-ה׳, 09:00-18:00",
+      officeHours: "כל יום, 08:00-18:00",
       ctaTitle: "קביעת פגישת ייעוץ",
       ctaText: "ספרו לי מה ידוע לכם, ואכוון אתכם לשלב הבא בצורה ברורה ומעשית.",
       ctaButton: "פתח אפשרויות יצירת קשר"

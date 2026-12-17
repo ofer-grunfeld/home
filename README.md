@@ -54,7 +54,5 @@ fallback, so unknown URLs return a real 404), `_headers` (long cache for hashed 
 
 - Contact details can be edited in:
   - `src/components/LanguageContext.tsx` (`contactData` object)
-- Opening hours are not in the JSON-LD on purpose: the site says Sun-Thu 09:00-18:00 and the Google
-  Business Profile says 09:00-17:00. Add `openingHoursSpecification` in `src/seo.ts` once settled.
 - Main styling is in:
   - `src/styles.css`

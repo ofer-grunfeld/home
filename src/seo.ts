@@ -10,8 +10,6 @@ const ogLocale = { he: "he_IL", en: "en_US" };
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-// Opening hours are deliberately left out: the site (Sun-Thu 09:00-18:00) and the
-// Google Business Profile (09:00-17:00) disagree. Add openingHoursSpecification once settled.
 function jsonLd(lang: "he" | "en") {
   const t = translations[lang];
   const he = lang === "he";
@@ -41,6 +39,12 @@ function jsonLd(lang: "he" | "en") {
           streetAddress: he ? "רח׳ הנבל 1" : "1 HaNevel St.",
           addressLocality: he ? "קדימה-צורן" : "Kadima-Tzoran",
           addressCountry: "IL"
+        },
+        openingHoursSpecification: {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          opens: "08:00",
+          closes: "18:00"
         },
         areaServed: [{ "@type": "Country", name: he ? "ישראל" : "Israel" }, "Worldwide"],
         knowsLanguage: ["he", "en"],
