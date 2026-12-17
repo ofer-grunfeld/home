@@ -50,7 +50,7 @@ function jsonLd(lang: "he" | "en") {
         areaServed,
         knowsLanguage: ["he", "en"],
         knowsAbout: t.forensic.services.map((s) => s.title).concat(
-          he ? ["גנאלוגיה משפטית", "חוות דעת גנאלוגיות לבתי משפט"] : ["Forensic genealogy", "Genealogical expert opinions for courts"]
+          he ? ["גנאולוגיה משפטית", "חוות דעת גנאולוגיות לבתי משפט"] : ["Forensic genealogy", "Genealogical expert opinions for courts"]
         ),
         hasOfferCatalog: {
           "@type": "OfferCatalog",
