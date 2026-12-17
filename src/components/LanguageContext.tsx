@@ -2,6 +2,9 @@ import React, { createContext, useContext, useEffect, useMemo } from "react";
 
 const LanguageContext = createContext(null);
 
+// Date the page text last changed. Bump it with any content edit, together with <lastmod> in public/sitemap.xml and "Last updated" in public/llms.txt.
+export const CONTENT_UPDATED = "2026-12-17";
+
 export const translations = {
   en: {
     nav: {
@@ -220,6 +223,7 @@ export const translations = {
     faq: {
       kicker: "Questions & Answers",
       title: "Frequently Asked Questions",
+      updated: "Last updated",
       items: [
         {
           question: "Who is Ofer Grunfeld?",
@@ -507,6 +511,7 @@ export const translations = {
     faq: {
       kicker: "שאלות ותשובות",
       title: "שאלות נפוצות",
+      updated: "עודכן לאחרונה",
       items: [
         {
           question: "מיהו עו\"ד עופר גרינפלד?",

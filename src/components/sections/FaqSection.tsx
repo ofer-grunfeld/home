@@ -1,8 +1,12 @@
 import React from "react";
-import { useLanguage } from "../LanguageContext";
+import { useLanguage, CONTENT_UPDATED } from "../LanguageContext";
 
 export default function FaqSection() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const updated = new Intl.DateTimeFormat(language === "he" ? "he-IL" : "en-GB", {
+    dateStyle: "long",
+    timeZone: "UTC"
+  }).format(new Date(CONTENT_UPDATED));
 
   return (
     <section id="faq" className="section section-faq">
@@ -23,6 +27,10 @@ export default function FaqSection() {
             </details>
           ))}
         </div>
+
+        <p className="faq-updated">
+          {t.faq.updated}: <time dateTime={CONTENT_UPDATED}>{updated}</time>
+        </p>
       </div>
     </section>
   );

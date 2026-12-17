@@ -1666,6 +1666,13 @@ a.mobile-lang-btn {
   border-bottom: 1px solid var(--border);
 }
 
+.faq-updated {
+  max-width: 860px;
+  margin: 1rem auto 0;
+  font-size: 0.85rem;
+  color: var(--text-faint);
+}
+
 .faq-item summary {
   display: flex;
   align-items: center;

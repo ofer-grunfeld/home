@@ -1,7 +1,7 @@
 // Per-language <head> tags and JSON-LD, injected into the static HTML at build time
 // by scripts/prerender.mjs. Visible text (FAQ, contact) comes from LanguageContext,
 // so the FAQPage markup always matches what is on the page.
-import { translations } from "./components/LanguageContext";
+import { translations, CONTENT_UPDATED } from "./components/LanguageContext";
 
 export const SITE = "https://ofergrunfeld.com";
 export const pageUrl = { he: `${SITE}/`, en: `${SITE}/en/` };
@@ -17,6 +17,7 @@ function jsonLd(lang: "he" | "en") {
   const person = `${SITE}/#ofer`;
   const website = `${SITE}/#website`;
   const url = pageUrl[lang];
+  const areaServed = [{ "@type": "Country", name: he ? "ישראל" : "Israel" }, "Worldwide"];
 
   return {
     "@context": "https://schema.org",
@@ -46,11 +47,25 @@ function jsonLd(lang: "he" | "en") {
           opens: "08:00",
           closes: "18:00"
         },
-        areaServed: [{ "@type": "Country", name: he ? "ישראל" : "Israel" }, "Worldwide"],
+        areaServed,
         knowsLanguage: ["he", "en"],
         knowsAbout: t.forensic.services.map((s) => s.title).concat(
           he ? ["גנאלוגיה משפטית", "חוות דעת גנאלוגיות לבתי משפט"] : ["Forensic genealogy", "Genealogical expert opinions for courts"]
         ),
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: t.forensic.kicker,
+          itemListElement: t.forensic.services.map((s) => ({
+            "@type": "Offer",
+            itemOffered: {
+              "@type": "Service",
+              name: s.title,
+              description: s.description.replace(/\s*\n\s*/g, " "),
+              provider: { "@id": office },
+              areaServed
+            }
+          }))
+        },
         founder: { "@id": person },
         employee: { "@id": person }
       },
@@ -82,6 +97,7 @@ function jsonLd(lang: "he" | "en") {
         name: t.meta.title,
         description: t.meta.description,
         inLanguage: lang,
+        dateModified: CONTENT_UPDATED,
         isPartOf: { "@id": website },
         about: { "@id": office },
         mainEntity: t.faq.items.map((item) => ({
