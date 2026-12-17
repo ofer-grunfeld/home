@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { useLanguage } from "../LanguageContext";
-import oferImage from "../../assets/ofer.png";
+import oferImage from "../../assets/ofer.webp";
 
 export default function AboutSection({ sectionRef }) {
   const { t } = useLanguage();

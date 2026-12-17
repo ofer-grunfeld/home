@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { useLanguage } from "../LanguageContext";
-import heroBackground from "../../assets/hero-briefcase-background.png";
+import heroBackground from "../../assets/hero-briefcase-background.webp";
 
 export default function HeroSection({ sectionRef, onPrimaryAction, onSecondaryAction }) {
   const { language, t } = useLanguage();
