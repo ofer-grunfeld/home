@@ -1,98 +1,57 @@
-import React, { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import React from "react";
 import { useLanguage } from "../LanguageContext";
 
-export default function TestimonialsSection({ sectionRef, onContactClick }) {
-  const { direction, language, t } = useLanguage();
-  const [activeIndex, setActiveIndex] = useState(0);
-  const [showTranslation, setShowTranslation] = useState(false);
+const isHebrew = (text: string) => /[\u0590-\u05FF]/.test(text);
+const langProps = (text: string) =>
+  isHebrew(text) ? { lang: "he", dir: "rtl" } : { lang: "en", dir: "ltr" };
 
-  const testimonials = t.testimonials.items;
-  const isRtl = direction === "rtl";
-  const activeTestimonial = testimonials[activeIndex];
-  const displayQuote =
-    language === "en" && showTranslation && activeTestimonial.translation
-      ? activeTestimonial.translation
-      : activeTestimonial.quote;
-  const isNonHebrewQuote = /[A-Za-z]/.test(displayQuote) && !/[\u0590-\u05FF]/.test(displayQuote);
-  const displayAuthor =
-    language === "en" && showTranslation && activeTestimonial.translationAuthor
-      ? activeTestimonial.translationAuthor
-      : activeTestimonial.author;
-
-  useEffect(() => {
-    setShowTranslation(false);
-  }, [activeIndex, language]);
-
-  const goNext = () => {
-    setActiveIndex((prev) => (prev + 1) % testimonials.length);
-  };
-
-  const goPrev = () => {
-    setActiveIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length);
-  };
+function Letter({ item, labels, className = "" }) {
+  // Only the English page carries translations, for reviews written in Hebrew.
+  const quote = item.translation ?? item.quote;
 
   return (
-    <section id="testimonials" ref={sectionRef} className="section section-testimonials">
-      <div className="container">
-        <div className="section-head">
-          <span className="section-kicker">{t.testimonials.kicker}</span>
-          <h2 className="section-title serif">{t.testimonials.title}</h2>
+    <figure className={`letter ${className}`}>
+      <blockquote {...langProps(quote)}>{quote}</blockquote>
+      <figcaption dir={langProps(quote).dir}>
+        <strong><bdi>{item.translationAuthor ?? item.author}</bdi></strong>
+        <span>{item.role}</span>
+        {item.translation ? (
+          <details className="original">
+            <summary>{labels.translated}. {labels.original}</summary>
+            <p {...langProps(item.quote)}>{item.quote}</p>
+          </details>
+        ) : null}
+      </figcaption>
+    </figure>
+  );
+}
+
+export default function TestimonialsSection() {
+  const { t } = useLanguage();
+  const { items, lead, more, title } = t.testimonials;
+  const first = lead.map((author) => items.find((item) => item.author === author));
+  // Longest first: the detailed ones say the most.
+  const others = items
+    .filter((item) => !lead.includes(item.author))
+    .sort((a, b) => b.quote.length - a.quote.length);
+
+  return (
+    <section id="testimonials" className="testimonials" aria-labelledby="testimonials-title">
+      <div className="wrap">
+        <h2 id="testimonials-title" className="title">{title}</h2>
+        <div className="letters">
+          {first.map((item, index) => (
+            <Letter key={item.author} item={item} labels={t.testimonials} className={`sheet on-navy ${index === 0 ? "letter-lead" : ""} ${index === 0 && item.quote.length < 200 ? "is-short" : ""}`} />
+          ))}
         </div>
-
-        <div className="testimonial-shell surface">
-          <AnimatePresence mode="wait" initial={false}>
-            <motion.article
-              key={activeIndex}
-              className="testimonial-slide"
-              initial={{ opacity: 0, x: isRtl ? -24 : 24 }}
-              animate={{ opacity: 1, x: 0 }}
-              exit={{ opacity: 0, x: isRtl ? 24 : -24 }}
-              transition={{ duration: 0.3 }}
-            >
-              <blockquote className={isNonHebrewQuote ? "is-ltr" : ""}>
-                {displayQuote}
-              </blockquote>
-              <footer>
-                <strong>{displayAuthor}</strong>
-                <span>{activeTestimonial.role}</span>
-              </footer>
-              {language === "en" && activeTestimonial.translation ? (
-                <button
-                  type="button"
-                  className="testimonial-translation-btn"
-                  onClick={() => setShowTranslation((prev) => !prev)}
-                >
-                  {showTranslation ? "Show original review" : "Show English translation"}
-                </button>
-              ) : null}
-            </motion.article>
-          </AnimatePresence>
-
-          <div className="testimonial-controls">
-            <button type="button" className="icon-btn" onClick={goPrev} aria-label={t.common.previous}>
-              {isRtl ? "→" : "←"}
-            </button>
-            <div className="testimonial-dots">
-              {testimonials.map((item, index) => (
-                <button
-                  key={item.author}
-                  type="button"
-                  className={`dot ${index === activeIndex ? "is-active" : ""}`}
-                  onClick={() => setActiveIndex(index)}
-                  aria-label={`${index + 1}`}
-                />
-              ))}
-            </div>
-            <button type="button" className="icon-btn" onClick={goNext} aria-label={t.common.next}>
-              {isRtl ? "←" : "→"}
-            </button>
+        <details className="more">
+          <summary>{others.length} {more}</summary>
+          <div className="more-letters">
+            {others.map((item) => (
+              <Letter key={item.author} item={item} labels={t.testimonials} />
+            ))}
           </div>
-
-          <button type="button" className="ghost-btn" onClick={onContactClick}>
-            {t.nav.consultation}
-          </button>
-        </div>
+        </details>
       </div>
     </section>
   );

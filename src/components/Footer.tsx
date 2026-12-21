@@ -2,17 +2,16 @@ import React from "react";
 import { useLanguage } from "./LanguageContext";
 
 export default function Footer() {
-  const { t } = useLanguage();
-  const copyrightYears = `1993-${new Date().getFullYear()}`;
+  const { t, language } = useLanguage();
 
   return (
-    <footer className="footer surface">
-      <div className="footer-brand serif">{t.nav.brand}</div>
-      <p>{t.contactData.address}</p>
-      <div className="footer-links">
-        <a href="/privacy">{t.footer.privacy}</a>
+    <footer className="footer">
+      <div className="wrap footer-row">
+        <p suppressHydrationWarning>
+          © {new Date().getFullYear()} {t.nav.brand}. {t.footer.rights}
+        </p>
+        <a href={language === "he" ? "/privacy#he" : "/privacy"}>{t.footer.privacy}</a>
       </div>
-      <p suppressHydrationWarning>{copyrightYears} {t.nav.brand}. {t.footer.rights}</p>
     </footer>
   );
 }

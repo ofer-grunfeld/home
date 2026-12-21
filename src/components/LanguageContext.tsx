@@ -3,52 +3,51 @@ import React, { createContext, useContext, useEffect, useMemo } from "react";
 const LanguageContext = createContext(null);
 
 // Date the page text last changed. Bump it with any content edit; the build copies it into <lastmod> in sitemap.xml and "Last updated" in llms.txt.
-export const CONTENT_UPDATED = "2026-12-17";
+export const CONTENT_UPDATED = "2026-12-21";
 
 export const translations = {
   en: {
     nav: {
+      label: "Main",
       brand: "Ofer Grunfeld Law Firm",
       about: "About",
       forensic: "Forensic Genealogy",
       testimonials: "Testimonials",
+      faq: "FAQ",
       contact: "Contact",
-      consultation: "Schedule Consultation",
-      openMenu: "Open menu",
-      closeMenu: "Close menu"
+      menu: "Menu",
+      skip: "Skip to content"
     },
     hero: {
-      badge: "Ofer Grunfeld, Genealogist, Advocate",
-      title: "Finding and Recovering Dormant Funds, Unclaimed Property and Estate Rights",
-      subtitle:
-        "Our firm focuses on locating dormant funds and unclaimed property and recovering them for their rightful owners, including bank accounts, insurance policies, provident funds, training funds, compulsory state loans (milveh hova) and real estate assets. These services are available to former Israeli residents and foreign citizens.",
-      whatsappLabel: "WhatsApp/Mobile",
-      primaryCta: "Schedule Consultation",
-      scrollHint: "Explore services"
-    },
-    tabs: {
-      about: "About",
-      forensic: "Forensic Genealogy",
-      testimonials: "Testimonials"
+      title: ["Finding and Recovering", "Dormant Funds, Unclaimed", "Property and Estate Rights"],
+      subtitle: "Also available to former Israeli residents and foreign citizens.",
+      primaryCta: "Schedule Consultation"
     },
     about: {
-      kicker: "Personal Approach",
-      title: "About",
-      description:
-        "My work combines legal representation and forensic genealogy to locate heirs, prove ownership, and recover dormant assets in Israel and abroad.",
-      extra:
-        "The firm also works in forensic genealogy: locating living and deceased individuals, tracing heirs, and identifying assets in multi-state estate matters. Attorney Ofer Grunfeld advises lawyers, executors, private investigators, and real-estate agents, and provides genealogical expert opinions to the courts. His practice also includes estate litigation, complex estate administration, estate planning, and intergenerational asset transfer.",
-      profile: {
-        name: "Ofer Grunfeld",
-        role: "Attorney and forensic genealogist",
-        bio: "I personally handle sensitive inheritance and dormant-fund cases with clear updates, practical strategy, and direct accountability. I combine legal strategy with genealogical analysis to resolve complex claims and move dormant-fund cases to real outcomes."
-      }
+      name: "Ofer Grunfeld",
+      role: "Attorney and forensic genealogist",
+      facts: [
+        "Practising law since 1993",
+        "Advises lawyers, executors, private investigators, and real-estate agents",
+        "Provides genealogical expert opinions to the courts",
+        "Complex estate administration, estate planning, and intergenerational asset transfer"
+      ],
+      checkTitle: "Did I contact you?",
+      checkText: "Please verify independently: look up my name in the Israel Bar Association's public directory.",
+      licenseLabel: "License no.",
+      license: "16186",
+      checkMore: "How else can I verify this?"
     },
     forensic: {
-      kicker: "Core Services",
       title: "Forensic Genealogy for Legal Resolution",
-      subtitle:
-        "Focused legal and genealogical services for dormant funds, missing heirs, and complex inheritance claims.",
+      tree: {
+        label: "Family tree diagram: grandparents, their children, and the heirs",
+        grandmother: "Grandmother",
+        grandfather: "Grandfather",
+        uncle: "Uncle",
+        mother: "Mother",
+        heir: "Heir"
+      },
       services: [
         {
           title: "Heir Tracing",
@@ -58,7 +57,7 @@ export const translations = {
         {
           title: "Dormant Funds & Unclaimed Property",
           description:
-            "Old bank accounts, dormant pension funds, and unclaimed real-estate"
+            "Old bank accounts, dormant pension funds, insurance policies, provident funds, training funds, compulsory state loans (milveh hova) and unclaimed real-estate"
         },
         {
           title: "Institutional Locating Services",
@@ -78,9 +77,12 @@ export const translations = {
       ]
     },
     testimonials: {
-      kicker: "Client Trust",
       title: "What Clients Say",
-      subtitle: "Real feedback from clients in Israel, the US, Australia, and Europe.",
+      // First on the page, in this order; everyone else sits behind the "more" control.
+      lead: ["Dr. Ross Ulman", "Lorna Zelunzuk", "David Lewin"],
+      more: "more testimonials",
+      translated: "Translated from Hebrew",
+      original: "Show original",
       items: [
         {
           quote:
@@ -89,7 +91,7 @@ export const translations = {
           role: "Israel",
           translationAuthor: "Efrat Magori",
           translation:
-            "I wanted to thank you, Ofer, for the amazing and fast service in handling my grandmother's money. Everything was done so quickly, with reliability and professionalism. It was an amazing surprise. Thank you very much."
+            "I wanted to thank you, Ofer, for the amazing and fast service in handling my grandmother's funds. Everything was done so quickly, with reliability and professionalism. It was an amazing surprise. Thank you very much."
         },
         {
           quote:
@@ -163,7 +165,7 @@ export const translations = {
           role: "Israel",
           translationAuthor: "Ortal Kral Shenkar",
           translation:
-            "Thank you very much, Ofer Grunfeld. You succeeded in doing what no other attorney managed to do. I am happy that you recovered all the money my mother was entitled to. Well done."
+            "Thank you very much, Ofer Grunfeld. You succeeded in doing what no other attorney managed to do. I am happy that you recovered all the funds my mother was entitled to. Well done."
         },
         {
           quote:
@@ -221,34 +223,33 @@ export const translations = {
       ]
     },
     faq: {
-      kicker: "Questions & Answers",
       title: "Frequently Asked Questions",
       updated: "Last updated",
       items: [
         {
           question: "Who is Ofer Grunfeld?",
           answer:
-            "Ofer Grunfeld, Adv. (his name is sometimes misspelled Ofer Greenfield or Ofer Greenfeld) is an Israeli attorney and forensic genealogist who has practised law since 1993. He heads Ofer Grunfeld Law Firm at 1 HaNevel St., Kadima-Tzoran, which locates and recovers dormant funds and unclaimed property in Israel, traces heirs in Israel and abroad, prepares documented family trees and genealogical expert opinions for courts, and handles estate litigation. Clients include people in Israel and foreign citizens, and many are former Israeli residents now living abroad, especially in the United States and Canada."
+            "Ofer Grunfeld, Adv. (his name is sometimes misspelled Ofer Greenfield or Ofer Greenfeld) is an Israeli attorney and forensic genealogist who has practised law since 1993. Clients include many former Israeli residents now living abroad, especially in the United States and Canada."
         },
         {
           question: "What are dormant funds in Israel?",
           answer:
-            "Dormant funds are money and assets whose owners or heirs have lost contact with the institution holding them: bank accounts and deposits, provident, pension and study funds (keren hishtalmut), insurance policies, and sometimes rights in real estate. Often the owner moved, emigrated from Israel or died, and the family does not know the funds exist."
+            "Dormant funds are assets whose owners or heirs have lost contact with the institution holding them. Often the owner moved, emigrated from Israel or died, and the family does not know the funds exist."
         },
         {
           question: "Can I search for dormant funds myself, for free?",
           answer:
-            "Yes. The Bank of Israel runs Har HaKesef 2, a free search for dormant bank accounts and deposits. Israel's Ministry of Finance runs Har HaKesef (\"Money Mountain\"), a free search for pension savings and life-insurance policies, and the Administrator General offers a free search for abandoned property. Legal help is usually needed after a match is found: proving entitlement, obtaining an inheritance order or probate order, dealing with an institution that will not release the funds, heirs who live abroad, or an old, complex estate."
+            "Yes. The Bank of Israel runs Har HaKesef 2, a free search for dormant bank accounts and deposits. Israel's Ministry of Finance runs Har HaKesef, a free search for pension savings and life-insurance policies, and the Administrator General offers a free search for abandoned property. Legal help is usually needed after a match is found: proving entitlement, obtaining an inheritance order or probate order, dealing with an institution that will not release the funds, heirs who live abroad, or an old, complex estate."
         },
         {
-          question: "How do I find money left by a relative who died?",
+          question: "How do I find funds left by a relative who died?",
           answer:
-            "Search the official databases under the deceased's name too, including former names and alternative spellings. To release the funds, institutions usually require a death certificate and an Israeli inheritance order or probate order. In provident funds, the money is paid to the beneficiaries the member designated, and only if there are none to the heirs under an inheritance order. In pension funds, a survivors' pension is paid first to the spouse and children; only if there are no survivors is the money paid to the designated beneficiaries, and if there are none, to the heirs."
+            "Search the official databases under the deceased's name too, including former names and alternative spellings. To release the funds, institutions usually require a death certificate and an Israeli inheritance order or probate order. In provident funds, the savings are paid to the beneficiaries the member designated, and only if there are none to the heirs under an inheritance order. In pension funds, a survivors' pension is paid first to the spouse and children; only if there are no survivors are the funds paid to the designated beneficiaries, and if there are none, to the heirs."
         },
         {
           question: "What is an Israeli inheritance order, and who issues it?",
           answer:
-            "An inheritance order (tzav yerusha) declares who a deceased person's heirs are when there is no will. A probate order (tzav kiyum tzava'a) confirms a will. In Israel they are issued by the Registrar of Inheritance Affairs, the Family Court or a religious court. Banks, funds and insurers usually require one of them before releasing a deceased person's money."
+            "An inheritance order (tzav yerusha) declares who a deceased person's heirs are when there is no will. A probate order (tzav kiyum tzava'a) confirms a will. In Israel they are issued by the Registrar of Inheritance Affairs, the Family Court or a religious court."
         },
         {
           question: "What is a forensic genealogist?",
@@ -263,7 +264,7 @@ export const translations = {
         {
           question: "I was contacted by Ofer Grunfeld Law Firm about funds in Israel. How can I verify this?",
           answer:
-            "Please verify independently. Check that Ofer Grunfeld appears as a licensed lawyer in the Israel Bar Association's public directory, search Har HaKesef, Har HaKesef 2 and the Administrator General's database yourself, and ask for written documentation before signing any power of attorney. You can reach the firm directly at +972-52-325-2920 or ofergrunfeld@gmail.com."
+            "Search the official databases yourself, and ask for written documentation before signing any power of attorney."
         }
       ]
     },
@@ -274,46 +275,26 @@ export const translations = {
       ogImageAlt: "Ofer Grunfeld Law Firm - heir tracing, dormant funds and forensic genealogy, Israel"
     },
     contact: {
-      kicker: "Next Step",
       title: "Discuss Your Case Confidentially",
-      subtitle: "",
-      phoneLabel: "Phone",
-      faxLabel: "Office fax",
+      text: "Tell me what you know and I will guide you.",
+      message: "Hello Ofer, I would like to schedule a consultation.",
+      whatsapp: "WhatsApp",
+      call: "Phone Call",
+      office: "Office",
+      addressLabel: "Address",
+      hoursLabel: "Office hours",
+      hours: "Every day, 08:00-18:00",
       emailLabel: "Email",
-      addressLabel: "Office",
-      officeHoursLabel: "Office Hours",
-      officeHours: "Every day, 08:00-18:00",
-      ctaTitle: "Book a Consultation",
-      ctaText: "Tell me what you know and I will guide you.",
-      ctaButton: "Open Contact Options"
+      faxLabel: "Fax"
     },
     footer: {
       privacy: "Privacy Policy",
-      terms: "Terms of Service",
       rights: "All rights reserved."
     },
-    popup: {
-      title: "Choose a Contact Method",
-      subtitle: "",
-      whatsapp: "WhatsApp",
-      email: "Email",
-      call: "Phone Call",
-      close: "Close",
-      phoneTitle: "Call Options",
-      callDirect: "Regular Call",
-      callWhatsapp: "Call via WhatsApp",
-      mapTitle: "Navigation Options",
-      openGoogleMaps: "Open in Google Maps",
-      openWaze: "Open in Waze"
-    },
-    common: {
-      next: "Next",
-      previous: "Previous"
-    },
     contactData: {
-      phone: "+972-523-252920",
+      phone: "+972-52-325-2920",
+      phoneLink: "+972523252920",
       fax: "+972-9-891-2254",
-      whatsappNumber: "972523252920",
       email: "ofergrunfeld@gmail.com",
       address: "1 HaNevel St., Kadima-Tzoran, Israel",
       mapQuery: "1 Hanevel St, Kadima, Israel"
@@ -321,49 +302,46 @@ export const translations = {
   },
   he: {
     nav: {
-      brand: "עופר גרינפלד, עורך דין, גנאולוג",
+      label: "ניווט ראשי",
+      brand: "עו״ד עופר גרינפלד",
       about: "אודות",
       forensic: "גנאולוגיה פורנזית",
       testimonials: "המלצות",
+      faq: "שאלות נפוצות",
       contact: "יצירת קשר",
-      consultation: "קביעת פגישת ייעוץ",
-      openMenu: "פתח תפריט",
-      closeMenu: "סגור תפריט"
+      menu: "תפריט",
+      skip: "דילוג לתוכן"
     },
     hero: {
-      badge: "עופר גרינפלד, עו״ד, גנאולוג",
-      title: "איתור והשבת כספים רדומים,\nנכסים אבודים וזכויות ירושה",
-      subtitle:
-        "משרדנו עוסק באיתור כספים רדומים ורכוש אבוד ובהשבתם לבעליהם, לרבות זכויות בנכסים פיננסיים ומקרקעין כגון חשבונות בנק, פוליסות ביטוח, קופות גמל, קרנות השתלמות, מלוות חובה ונכסי נדל״ן. השירות ניתן גם לתושבי ישראל לשעבר ולאזרחים זרים.",
-      whatsappLabel: "ווטסאפ/נייד",
-      primaryCta: "קביעת פגישת ייעוץ",
-      scrollHint: "גללו לשירותים"
-    },
-    tabs: {
-      about: "אודות",
-      forensic: "גנאולוגיה פורנזית",
-      testimonials: "המלצות"
+      title: ["איתור והשבת", "כספים רדומים, נכסים אבודים", "וזכויות ירושה"],
+      subtitle: "השירות ניתן גם לתושבי ישראל לשעבר ולאזרחים זרים.",
+      primaryCta: "קביעת פגישת ייעוץ"
     },
     about: {
-      kicker: "גישה אישית",
-      title: "אודות",
-      subtitle:
-        "אני מלווה אישית תיקים רגישים של ירושה וכספים רדומים עם עדכונים ברורים, אסטרטגיה מעשית ואחריות מלאה.",
-      description:
-        "העבודה שלי משלבת ייצוג משפטי עם גנאולוגיה פורנזית כדי לאתר יורשים, להוכיח זכאות ולהשיב כספים ונכסים בארץ ובעולם.",
-      extra:
-        "המשרד עוסק גם בגנאולוגיה, לרבות חקר אילנות יוחסין, הוכחת יורשים, איתור אנשים, יורשים, מוטבים, מנותקי קשר, וכן איתור רכוש במסגרת הליכי עיזבון בינלאומיים. עו\"ד עופר גרינפלד מייעץ לעורכי דין, מנהלי עיזבונות, יזמים, חוקרים פרטיים ומתווכים, ועורך חוות דעת גנאולוגיות לבתי המשפט. תחומי עיסוקו כוללים סכסוכי ירושה, עיזבונות מורכבים, תכנון משפטי-כלכלי בהליכי קדם-עיזבון והעברה בין-דורית.",
-      profile: {
-        name: "עופר גרינפלד",
-        role: "עו״ד וגנאולוג משפטי",
-        bio: "אני משלב אסטרטגיה משפטית עם ניתוח גנאולוגי כדי לקדם תביעות מורכבות ולהוביל תוצאות בפועל בתיקי כספים רדומים."
-      }
+      name: "עופר גרינפלד",
+      role: "עו״ד וגנאולוג משפטי",
+      facts: [
+        "עוסק בעריכת דין משנת 1993",
+        "מייעץ לעורכי דין, מנהלי עיזבונות, יזמים, חוקרים פרטיים ומתווכים",
+        "עורך חוות דעת גנאולוגיות לבתי המשפט",
+        "עיזבונות מורכבים, תכנון משפטי-כלכלי בהליכי קדם-עיזבון והעברה בין-דורית"
+      ],
+      checkTitle: "קיבלתם ממני פנייה?",
+      checkText: "מומלץ לבדוק בעצמכם: חפשו את שמי ברשימת עורכי הדין של לשכת עורכי הדין בישראל.",
+      licenseLabel: "מס׳ רישיון",
+      license: "16186",
+      checkMore: "איך עוד אפשר לוודא?"
     },
     forensic: {
-      kicker: "שירותי ליבה",
       title: "גנאולוגיה פורנזית לפתרון משפטי",
-      subtitle:
-        "שירותים משפטיים וגנאולוגיים ממוקדים לכספים רדומים, יורשים חסרים ומחלוקות ירושה מורכבות.",
+      tree: {
+        label: "תרשים אילן יוחסין: סבא וסבתא, ילדיהם והיורשים",
+        grandmother: "סבתא",
+        grandfather: "סבא",
+        uncle: "דוד",
+        mother: "אם",
+        heir: "יורש/ת"
+      },
       services: [
         {
           title: "איתור יורשים",
@@ -371,11 +349,11 @@ export const translations = {
         },
         {
           title: "איתור רכוש וכספים רדומים",
-          description: "חשבונות בנק ישנים, כספים פנסיונים שנשכחו ונדל\"ן היסטורי"
+          description: "חשבונות בנק ישנים, כספים פנסיוניים שנשכחו, פוליסות ביטוח, קופות גמל, קרנות השתלמות, מלוות חובה ונדל״ן היסטורי"
         },
         {
           title: "איתור עבור מוסדות",
-          description: "איתור מנותקי קשר, עמיתים, מבוטחים,\nואיתור מוטבים"
+          description: "איתור מנותקי קשר, עמיתים, מבוטחים, ואיתור מוטבים"
         },
         {
           title: "עצי שורשים",
@@ -388,9 +366,10 @@ export const translations = {
       ]
     },
     testimonials: {
-      kicker: "אמון הלקוחות",
       title: "מה לקוחות מספרים",
-      subtitle: "חוות דעת אמיתיות מישראל, ארה״ב, אוסטרליה ואירופה.",
+      // First on the page, in this order; everyone else sits behind the "more" control.
+      lead: ["אורטל קראל שנקר", "רוני גונן", "אפרת מגורי"],
+      more: "המלצות נוספות",
       items: [
         {
           quote:
@@ -511,19 +490,18 @@ export const translations = {
       ]
     },
     faq: {
-      kicker: "שאלות ותשובות",
       title: "שאלות נפוצות",
       updated: "עודכן לאחרונה",
       items: [
         {
           question: "מיהו עו\"ד עופר גרינפלד?",
           answer:
-            "עו\"ד עופר גרינפלד (באנגלית Ofer Grunfeld, ולעיתים נכתב בטעות Greenfield או Greenfeld) הוא עורך דין ישראלי וגנאולוג משפטי, העוסק בעריכת דין משנת 1993. משרדו, ברחוב הנבל 1 בקדימה-צורן, עוסק באיתור והשבת כספים רדומים ונכסים אבודים, איתור יורשים בישראל ובעולם, הכנת אילנות יוחסין וחוות דעת גנאולוגיות לבתי משפט, וליטיגציה בסכסוכי ירושה. המשרד מטפל בלקוחות בישראל ובחו\"ל, ובהם אזרחים זרים וישראלים לשעבר רבים המתגוררים בחו\"ל, בעיקר בארה\"ב ובקנדה."
+            "עו\"ד עופר גרינפלד (באנגלית Ofer Grunfeld, ולעיתים נכתב בטעות Greenfield או Greenfeld) הוא עורך דין ישראלי וגנאולוג משפטי, העוסק בעריכת דין משנת 1993. המשרד מטפל בישראלים לשעבר רבים המתגוררים בחו\"ל, בעיקר בארה\"ב ובקנדה."
         },
         {
           question: "מהם כספים רדומים?",
           answer:
-            "כספים רדומים הם כספים ונכסים שבעליהם או יורשיהם איבדו קשר עם הגוף שמחזיק בהם: חשבונות בנק ופיקדונות, קופות גמל, קרנות פנסיה וקרנות השתלמות, פוליסות ביטוח, ולעיתים גם זכויות במקרקעין. במקרים רבים הבעלים עבר דירה, היגר מישראל או נפטר, והמשפחה אינה יודעת שהכספים קיימים."
+            "כספים רדומים הם כספים ונכסים שבעליהם או יורשיהם איבדו קשר עם הגוף שמחזיק בהם. במקרים רבים הבעלים עבר דירה, היגר מישראל או נפטר, והמשפחה אינה יודעת שהכספים קיימים."
         },
         {
           question: "האם אפשר לבדוק בעצמי וללא תשלום?",
@@ -538,7 +516,7 @@ export const translations = {
         {
           question: "מהו צו ירושה ומי נותן אותו?",
           answer:
-            "צו ירושה קובע מי הם יורשי הנפטר כשאין צוואה, וצו קיום צוואה מאשר צוואה. בישראל הם ניתנים על ידי הרשם לענייני ירושה, בית המשפט לענייני משפחה או בית דין דתי. בנקים, קופות וחברות ביטוח דורשים בדרך כלל אחד מהם לפני שחרור כספים של נפטר."
+            "צו ירושה קובע מי הם יורשי הנפטר כשאין צוואה, וצו קיום צוואה מאשר צוואה. בישראל הם ניתנים על ידי הרשם לענייני ירושה, בית המשפט לענייני משפחה או בית דין דתי."
         },
         {
           question: "מהו גנאולוג משפטי (גנאולוג פורנזי)?",
@@ -553,7 +531,7 @@ export const translations = {
         {
           question: "פנו אליי ממשרדו של עו\"ד עופר גרינפלד בעניין כספים. איך אוכל לוודא?",
           answer:
-            "מומלץ לבדוק בעצמכם: לוודא ברשימת עורכי הדין של לשכת עורכי הדין בישראל שעופר גרינפלד רשום כעורך דין, לחפש בעצמכם ב\"הר הכסף\", ב\"הר הכסף 2\" ובמאגר האפוטרופוס הכללי, ולבקש מסמכים בכתב לפני חתימה על ייפוי כוח. ניתן לפנות למשרד ישירות בטלפון 052-325-2920 או בדוא\"ל ofergrunfeld@gmail.com."
+            "חפשו בעצמכם במאגרים הרשמיים, ובקשו מסמכים בכתב לפני חתימה על ייפוי כוח."
         }
       ]
     },
@@ -564,46 +542,26 @@ export const translations = {
       ogImageAlt: "עו״ד עופר גרינפלד - עורך דין וגנאולוג משפטי"
     },
     contact: {
-      kicker: "הצעד הבא",
       title: "שיחה ממוקדת על המקרה שלכם",
-      subtitle: "",
-      phoneLabel: "טלפון",
-      faxLabel: "פקס משרד",
+      text: "ספרו לי מה ידוע לכם, ואכוון אתכם לשלב הבא בצורה ברורה ומעשית.",
+      message: "היי עופר, אשמח לקבוע פגישת ייעוץ.",
+      whatsapp: "וואטסאפ",
+      call: "שיחת טלפון",
+      office: "משרד",
+      addressLabel: "כתובת",
+      hoursLabel: "שעות פעילות",
+      hours: "כל יום, 08:00-18:00",
       emailLabel: "אימייל",
-      addressLabel: "משרד",
-      officeHoursLabel: "שעות פעילות",
-      officeHours: "כל יום, 08:00-18:00",
-      ctaTitle: "קביעת פגישת ייעוץ",
-      ctaText: "ספרו לי מה ידוע לכם, ואכוון אתכם לשלב הבא בצורה ברורה ומעשית.",
-      ctaButton: "פתח אפשרויות יצירת קשר"
+      faxLabel: "פקס"
     },
     footer: {
       privacy: "מדיניות פרטיות",
-      terms: "תנאי שימוש",
       rights: "כל הזכויות שמורות."
     },
-    popup: {
-      title: "בחרו דרך יצירת קשר",
-      subtitle: "",
-      whatsapp: "וואטסאפ",
-      email: "אימייל",
-      call: "שיחת טלפון",
-      close: "סגור",
-      phoneTitle: "אפשרויות שיחה",
-      callDirect: "שיחה רגילה",
-      callWhatsapp: "שיחה בוואטסאפ",
-      mapTitle: "אפשרויות ניווט",
-      openGoogleMaps: "פתיחה בגוגל מפות",
-      openWaze: "פתיחה ב-Waze"
-    },
-    common: {
-      next: "הבא",
-      previous: "הקודם"
-    },
     contactData: {
-      phone: "+972-523-252920",
+      phone: "052-325-2920",
+      phoneLink: "+972523252920",
       fax: "09-891-2254",
-      whatsappNumber: "972523252920",
       email: "ofergrunfeld@gmail.com",
       address: "רח׳ הנבל 1, קדימה-צורן, ישראל",
       mapQuery: "רחוב הנבל 1 קדימה"
@@ -623,8 +581,8 @@ export function LanguageProvider({ children, initialLanguage = "he" }) {
   }, [language, direction]);
 
   const value = useMemo(
-    () => ({ language, direction, t: translations[language] }),
-    [direction, language]
+    () => ({ language, t: translations[language] }),
+    [language]
   );
 
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;

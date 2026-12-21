@@ -1,143 +1,57 @@
-import React, { useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import React from "react";
 import { useLanguage } from "../LanguageContext";
+import FolderTab from "../FolderTab";
+import { whatsappLink } from "../links";
 
-function MiniPopup({ title, options, onClose }) {
-  return (
-    <motion.div
-      className="mini-popup-backdrop"
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      exit={{ opacity: 0 }}
-      onClick={onClose}
-    >
-      <motion.div
-        className="mini-popup surface"
-        initial={{ opacity: 0, scale: 0.95, y: 8 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        exit={{ opacity: 0, scale: 0.95, y: 8 }}
-        transition={{ duration: 0.18 }}
-        onClick={(event) => event.stopPropagation()}
-      >
-        <button type="button" className="modal-close mini-close" onClick={onClose} aria-label="close">
-          ×
-        </button>
-        <h4>{title}</h4>
-        <div className="mini-popup-options">
-          {options.map((option) => (
-            <a
-              key={option.label}
-              href={option.href}
-              className="mini-popup-option"
-              target={option.href.startsWith("http") ? "_blank" : undefined}
-              rel={option.href.startsWith("http") ? "noreferrer" : undefined}
-            >
-              <i className={option.iconClass} aria-hidden="true" />
-              <span>{option.label}</span>
-            </a>
-          ))}
-        </div>
-      </motion.div>
-    </motion.div>
-  );
-}
-
-export default function ContactSection({ sectionRef, onContactClick }) {
-  const { language, t } = useLanguage();
-  const [isPhonePopupOpen, setPhonePopupOpen] = useState(false);
-  const [isMapPopupOpen, setMapPopupOpen] = useState(false);
-
-  const message = encodeURIComponent(
-    language === "he"
-      ? "היי עופר, אשמח לדבר לגבי תיק ירושה."
-      : "Hey Ofer, I would like to speak about an inheritance case."
-  );
-
-  const normalizedPhone = t.contactData.phone.replace(/[^+\d]/g, "");
-
-  const phoneOptions = [
-    { label: t.popup.callDirect, href: `tel:${normalizedPhone}`, iconClass: "fa-solid fa-phone" },
-    {
-      label: t.popup.callWhatsapp,
-      href: `https://wa.me/${t.contactData.whatsappNumber}?text=${message}`,
-      iconClass: "fa-brands fa-whatsapp"
-    }
-  ];
-
-  const mapQuery = encodeURIComponent(t.contactData.mapQuery);
-
-  const mapOptions = [
-    {
-      label: t.popup.openGoogleMaps,
-      href: `https://www.google.com/maps/search/?api=1&query=${mapQuery}`,
-      iconClass: "fa-solid fa-map-location-dot"
-    },
-    {
-      label: t.popup.openWaze,
-      href: `https://waze.com/ul?q=${mapQuery}`,
-      iconClass: "fa-solid fa-diamond-turn-right"
-    }
-  ];
+export default function ContactSection() {
+  const { t } = useLanguage();
+  const { contact, contactData } = t;
+  const map = encodeURIComponent(contactData.mapQuery);
 
   return (
-    <section id="contact" ref={sectionRef} className="section section-contact">
-      <div className="container contact-layout">
-        <div className="contact-info">
-          <h2 className="section-title serif">{t.contact.title}</h2>
-          {t.contact.subtitle ? <p className="section-subtitle">{t.contact.subtitle}</p> : null}
-
-          <article className="contact-card surface">
-            <button type="button" className="contact-line" onClick={() => setPhonePopupOpen(true)}>
-              <span>{t.contact.phoneLabel}</span>
-              <strong className="contact-ltr">{t.contactData.phone}</strong>
-            </button>
-            <div className="contact-line static">
-              <span>{t.contact.faxLabel}</span>
-              <strong className="contact-ltr">{t.contactData.fax}</strong>
-            </div>
-            <a className="contact-line" href={`mailto:${t.contactData.email}`}>
-              <span>{t.contact.emailLabel}</span>
-              <strong className="contact-ltr">{t.contactData.email}</strong>
-            </a>
-            <button type="button" className="contact-line" onClick={() => setMapPopupOpen(true)}>
-              <span>{t.contact.addressLabel}</span>
-              <strong>{t.contactData.address}</strong>
-            </button>
-            <div className="contact-line static">
-              <span>{t.contact.officeHoursLabel}</span>
-              <strong>{t.contact.officeHours}</strong>
-            </div>
-          </article>
+    <section id="contact" className="contact" aria-labelledby="contact-title">
+      <div className="wrap contact-row">
+        <div>
+          <h2 id="contact-title" className="title">{contact.title}</h2>
+          <p className="contact-text">{contact.text}</p>
+          <p className="phone serif">
+            <a href={`tel:${contactData.phoneLink}`} dir="ltr">{contactData.phone}</a>
+          </p>
+          <div className="contact-actions">
+            <a className="btn btn-white" href={whatsappLink(t)} target="_blank" rel="noreferrer">{contact.whatsapp}</a>
+            <a className="btn btn-line" href={`tel:${contactData.phoneLink}`}>{contact.call}</a>
+          </div>
         </div>
-
-        <aside className="contact-cta surface">
-          <h3>{t.contact.ctaTitle}</h3>
-          <p>{t.contact.ctaText}</p>
-          <button type="button" className="cta-btn" onClick={onContactClick}>
-            {t.contact.ctaButton}
-          </button>
-        </aside>
+        <div className="folder f-paper office">
+          <FolderTab>
+            <h3>{contact.office}</h3>
+          </FolderTab>
+          <dl className="folder-body ledger">
+            <div>
+              <dt>{contact.addressLabel}</dt>
+              <dd>
+                {contactData.address}
+                <span className="maps" dir="ltr">
+                  <a className="link" href={`https://www.google.com/maps/search/?api=1&query=${map}`} target="_blank" rel="noreferrer">Google Maps</a>
+                  <a className="link" href={`https://waze.com/ul?q=${map}`} target="_blank" rel="noreferrer">Waze</a>
+                </span>
+              </dd>
+            </div>
+            <div>
+              <dt>{contact.hoursLabel}</dt>
+              <dd>{contact.hours}</dd>
+            </div>
+            <div>
+              <dt>{contact.emailLabel}</dt>
+              <dd><a className="link" href={`mailto:${contactData.email}`} dir="ltr">{contactData.email}</a></dd>
+            </div>
+            <div>
+              <dt>{contact.faxLabel}</dt>
+              <dd><bdi dir="ltr">{contactData.fax}</bdi></dd>
+            </div>
+          </dl>
+        </div>
       </div>
-
-      <AnimatePresence>
-        {isPhonePopupOpen ? (
-          <MiniPopup
-            title={t.popup.phoneTitle}
-            options={phoneOptions}
-            onClose={() => setPhonePopupOpen(false)}
-          />
-        ) : null}
-      </AnimatePresence>
-
-      <AnimatePresence>
-        {isMapPopupOpen ? (
-          <MiniPopup
-            title={t.popup.mapTitle}
-            options={mapOptions}
-            onClose={() => setMapPopupOpen(false)}
-          />
-        ) : null}
-      </AnimatePresence>
     </section>
   );
 }
