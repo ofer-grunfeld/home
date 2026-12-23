@@ -56,13 +56,13 @@ function jsonLd(lang: "he" | "en") {
         ),
         hasOfferCatalog: {
           "@type": "OfferCatalog",
-          name: t.forensic.kicker,
+          name: t.forensic.title,
           itemListElement: t.forensic.services.map((s) => ({
             "@type": "Offer",
             itemOffered: {
               "@type": "Service",
               name: s.title,
-              description: s.description.replace(/\s*\n\s*/g, " "),
+              description: s.description,
               provider: { "@id": office },
               areaServed
             }

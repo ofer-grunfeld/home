@@ -4,18 +4,17 @@ Single-page, front-end only React application for a landing page website.
 
 ## Features
 
-- Single-page layout with synchronized top nav + sticky tab navigation
-- Hebrew at `/` (RTL) and English at `/en/` (LTR), linked by the EN/עב switch
-- Hero, About, Forensic Services, Testimonials, Contact, and Footer sections
-- Contact modal with WhatsApp / Email / SMS / Phone actions
-- Mini popups for phone options and maps (Google Maps / Waze)
+- Single page with a sticky header; a menu button at 1080px and below
+- Hebrew at `/` (RTL) and English at `/en/` (LTR), linked by the language link in the header
+- Hero, About, Services, Testimonials, FAQ, Contact and Footer
+- Each fact (address, phone, license and so on) appears in one section only
+- WhatsApp, phone, email, Google Maps and Waze links; a WhatsApp/call bar on phones
 - Responsive design for mobile, tablet, and desktop
 
 ## Stack
 
 - React 18
 - Vite 5
-- Framer Motion
 - Custom CSS (no backend)
 
 ## Run
@@ -55,4 +54,4 @@ fallback, so unknown URLs return a real 404), `_headers` (long cache for hashed 
 - Contact details can be edited in:
   - `src/components/LanguageContext.tsx` (`contactData` object)
 - Main styling is in:
-  - `src/styles.css`
+  - `src/styles.css` (navy to white tones only, no accent colour; colour and shadow tokens at the top)

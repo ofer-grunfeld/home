@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- Scales of justice on the site's cyan-to-blue tile. Glyph sits on a 4-unit grid so it stays sharp at 16, 32 and 48 px. -->
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0891b2"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
-  <rect width="64" height="64" rx="12" fill="url(#g)"/>
+  <!-- Scales of justice on the site's navy tile. Glyph sits on a 4-unit grid so it stays sharp at 16, 32 and 48 px. -->
+  <rect width="64" height="64" rx="12" fill="#0b1f3f"/>
   <g fill="#fff"><rect x="28" y="8" width="8" height="40" rx="1"/><rect x="8" y="12" width="48" height="4" rx="1"/><rect x="16" y="48" width="32" height="8" rx="1.5"/><path d="M9 16h6l5 16H4zM49 16h6l5 16H44z"/></g>
 </svg>
