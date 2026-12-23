@@ -32,9 +32,6 @@ export default function AboutSection() {
           </FolderTab>
           <div className="check-body">
             <p>{about.checkText}</p>
-            <p className="license sheet">
-              <span>{about.licenseLabel}</span> <strong>{about.license}</strong>
-            </p>
             <a className="link" href="#verify" onClick={openVerifyAnswer}>{about.checkMore}</a>
           </div>
         </div>

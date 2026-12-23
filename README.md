@@ -7,7 +7,7 @@ Single-page, front-end only React application for a landing page website.
 - Single page with a sticky header; a menu button at 1080px and below
 - Hebrew at `/` (RTL) and English at `/en/` (LTR), linked by the language link in the header
 - Hero, About, Services, Testimonials, FAQ, Contact and Footer
-- Each fact (license number, address, phone and so on) appears in one section only
+- Each fact (address, phone and so on) appears in one section only
 - WhatsApp, phone, email, Google Maps and Waze links; a WhatsApp/call bar on phones
 - Responsive design for mobile, tablet, and desktop
 

@@ -86,8 +86,6 @@ summary::-webkit-details-marker { display: none; }
 .check .tab { --th: 58px; margin-top: calc(var(--th) * -1 + 1px); }
 .check h2 { font-size: 27px; white-space: nowrap; }
 .check-body { display: grid; justify-items: start; gap: 18px; padding: 22px 32px 24px; }
-.license { display: flex; align-items: baseline; gap: 14px; padding: 9px 20px; }
-.license strong { font-size: 34px; line-height: 1.2; }
 
 /* Folder: a tab and a body cut from one piece of card. */
 .tab { position: relative; z-index: 2; display: flex; width: max-content; max-width: 100%; height: var(--th, 50px); margin-bottom: -1px; }
