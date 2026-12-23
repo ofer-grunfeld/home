@@ -9,7 +9,7 @@ import TestimonialsSection from "./components/sections/TestimonialsSection";
 import FaqSection from "./components/sections/FaqSection";
 import ContactSection from "./components/sections/ContactSection";
 
-// Each fact lives in one section only (address in Contact, and so on).
+// Each fact lives in one section only (address in Contact, license in the FAQ, and so on).
 // Before adding a phone number, name or credential somewhere, check that it isn't already on the page.
 export default function App() {
   return (

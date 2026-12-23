@@ -27,11 +27,6 @@ export default function Header() {
       <a className="skip" href="#main">{t.nav.skip}</a>
       <div className="wrap header-row">
         <a className="brand serif" href="#main">
-          <svg viewBox="0 0 64 64" width="42" height="42" aria-hidden="true">
-            <path d="M32 16V50M13 35V23H51V35M22 51H42" stroke="#0b1f3f" strokeWidth="4.2" fill="none" strokeLinejoin="round" strokeLinecap="round" />
-            <circle cx="32" cy="13" r="5.5" fill="#0b1f3f" />
-            <path d="M4 35.5H22A9 9 0 0 1 4 35.5ZM42 35.5H60A9 9 0 0 1 42 35.5Z" fill="#42557a" />
-          </svg>
           {t.nav.brand}
         </a>
         <nav className="nav" aria-label={t.nav.label}>

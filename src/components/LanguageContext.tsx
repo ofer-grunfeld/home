@@ -260,7 +260,7 @@ export const translations = {
             "When some heirs are unknown, live abroad, or their relationship to the deceased is hard to prove, for example in estates of people who emigrated decades ago or of Holocaust victims. The opinion documents the search and its findings and helps show the court that reasonable diligence was used to locate all heirs."
         },
         {
-          question: "Does Ofer Grunfeld have a license to practise law?",
+          question: "Does Ofer Grunfeld have a law license?",
           answer:
             "Yes. If you are working with him on a case, he can send you his license number."
         },
@@ -530,7 +530,7 @@ export const translations = {
             "כאשר חלק מהיורשים אינם ידועים, מתגוררים בחו\"ל, או שקשה להוכיח את הקרבה המשפחתית, למשל בעיזבונות של מי שהיגרו לפני עשרות שנים או של נספי שואה. חוות הדעת מתעדת את החיפוש ואת ממצאיו, ומסייעת להראות לבית המשפט שנעשתה שקידה סבירה לאיתור כל היורשים."
         },
         {
-          question: "האם לעו\"ד עופר גרינפלד יש רישיון לעריכת דין?",
+          question: "האם לעופר גרינפלד יש רישיון עריכת דין?",
           answer:
             "כן. אם אתם עובדים איתו על תיק, הוא יכול לשלוח לכם את מספר הרישיון."
         },
