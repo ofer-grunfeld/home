@@ -1,25 +1,26 @@
 import React from "react";
 import { useLanguage } from "../LanguageContext";
+import { LEAD, reviews, type Review } from "../../reviews";
+import { direction } from "../../languages";
 
-const isHebrew = (text: string) => /[\u0590-\u05FF]/.test(text);
-const langProps = (text: string) =>
-  isHebrew(text) ? { lang: "he", dir: "rtl" } : { lang: "en", dir: "ltr" };
-
-function Letter({ item, labels, className = "" }) {
-  // Each page shows every review in its own language; a translated one says so and keeps the original.
-  const quote = item.translation ?? item.quote;
+// Each page shows every review in its own language; a translated one says so and keeps the original.
+function Letter({ review, className = "" }: { review: Review; className?: string }) {
+  const { t, language } = useLanguage();
+  const { translated, original } = t.testimonials;
+  const { place, text } = t.testimonials.reviews[review.id];
+  const { author } = review;
 
   return (
     <figure className={`letter ${className}`}>
-      <blockquote {...langProps(quote)}>{quote}</blockquote>
-      <figcaption dir={langProps(quote).dir}>
-        <strong><bdi>{item.translationAuthor ?? item.author}</bdi></strong>
-        {item.translation ? <span>({labels.translated})</span> : null}
-        <span>{item.role}</span>
-        {item.translation ? (
+      <blockquote>{text ?? review.quote}</blockquote>
+      <figcaption>
+        <strong><bdi>{typeof author === "string" ? author : language === "he" ? author.he : author.latin}</bdi></strong>
+        {text ? <span>({translated})</span> : null}
+        <span>{place}</span>
+        {text ? (
           <details className="original">
-            <summary>{labels.original}</summary>
-            <p {...langProps(item.quote)}>{item.quote}</p>
+            <summary>{original[review.lang]}</summary>
+            <p lang={review.lang} dir={direction(review.lang)}>{review.quote}</p>
           </details>
         ) : null}
       </figcaption>
@@ -29,11 +30,11 @@ function Letter({ item, labels, className = "" }) {
 
 export default function TestimonialsSection() {
   const { t } = useLanguage();
-  const { items, lead, more, title } = t.testimonials;
-  const first = lead.map((author) => items.find((item) => item.author === author));
+  const { more, title } = t.testimonials;
+  const first = LEAD.map((id) => reviews.find((review) => review.id === id));
   // Longest first: the detailed ones say the most.
-  const others = items
-    .filter((item) => !lead.includes(item.author))
+  const others = reviews
+    .filter((review) => !LEAD.includes(review.id))
     .sort((a, b) => b.quote.length - a.quote.length);
 
   return (
@@ -41,15 +42,15 @@ export default function TestimonialsSection() {
       <div className="wrap">
         <h2 id="testimonials-title" className="title">{title}</h2>
         <div className="letters">
-          {first.map((item, index) => (
-            <Letter key={item.author} item={item} labels={t.testimonials} className={`sheet on-navy ${index === 0 ? "letter-lead" : ""} ${index === 0 && item.quote.length < 200 ? "is-short" : ""}`} />
+          {first.map((review, index) => (
+            <Letter key={review.id} review={review} className={`sheet on-navy ${index === 0 ? "letter-lead" : ""}`} />
           ))}
         </div>
         <details className="more">
-          <summary>{others.length} {more}</summary>
+          <summary>{more.replace("{n}", String(others.length))}</summary>
           <div className="more-letters">
-            {others.map((item) => (
-              <Letter key={item.author} item={item} labels={t.testimonials} />
+            {others.map((review) => (
+              <Letter key={review.id} review={review} />
             ))}
           </div>
         </details>

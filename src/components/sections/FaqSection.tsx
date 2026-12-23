@@ -3,7 +3,7 @@ import { useLanguage, CONTENT_UPDATED } from "../LanguageContext";
 
 export default function FaqSection() {
   const { t, language } = useLanguage();
-  const updated = new Intl.DateTimeFormat(language === "he" ? "he-IL" : "en-GB", {
+  const updated = new Intl.DateTimeFormat(language === "en" ? "en-GB" : language, {
     dateStyle: "long",
     timeZone: "UTC"
   }).format(new Date(CONTENT_UPDATED));
