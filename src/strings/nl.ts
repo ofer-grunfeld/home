@@ -26,6 +26,7 @@ const nl: Strings = {
     role: "Israëlisch advocaat en forensisch genealoog",
     facts: [
       "Werkzaam als advocaat sinds 1993",
+      "Behandelt 10 tot 15 zaken tegelijk en neemt niet elke zaak aan",
       "Adviseert advocaten, executeurs, privédetectives en makelaars",
       "Brengt genealogische deskundigenrapporten uit aan de rechter",
       "Afwikkeling van complexe nalatenschappen, estate planning en vermogensoverdracht tussen generaties"

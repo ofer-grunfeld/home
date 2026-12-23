@@ -26,6 +26,7 @@ const hu: Strings = {
     role: "Izraeli ügyvéd és forenzikus genealógus",
     facts: [
       "1993 óta gyakorló ügyvéd",
+      "Egyszerre 10–15 üggyel foglalkozik, és nem vállal el minden ügyet",
       "Tanácsot ad ügyvédeknek, végrendeleti végrehajtóknak, magánnyomozóknak és ingatlanközvetítőknek",
       "Genealógiai szakvéleményeket készít a bíróságok számára",
       "Összetett hagyatékok kezelése, öröklési tervezés és generációk közötti vagyonátadás"

@@ -26,6 +26,7 @@ const it: Strings = {
     role: "Avvocato israeliano e genealogista successorio",
     facts: [
       "Esercita la professione di avvocato dal 1993",
+      "Segue da 10 a 15 casi alla volta e non accetta tutti i casi",
       "Fornisce consulenza ad avvocati, esecutori testamentari, investigatori privati e agenti immobiliari",
       "Redige perizie genealogiche per i tribunali",
       "Amministrazione di eredità complesse, pianificazione successoria e trasferimento del patrimonio tra generazioni"

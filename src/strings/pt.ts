@@ -26,6 +26,7 @@ const pt: Strings = {
     role: "Advogado em Israel e genealogista forense",
     facts: [
       "Exerce advocacia desde 1993",
+      "Trabalha em 10 a 15 casos de cada vez e não aceita todos os casos",
       "Presta assessoria a advogados, testamenteiros, investigadores privados e agentes imobiliários",
       "Elabora pareceres técnicos de genealogia para os tribunais",
       "Administração de heranças complexas, planeamento sucessório e transmissão de património entre gerações"

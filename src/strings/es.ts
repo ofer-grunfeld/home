@@ -26,6 +26,7 @@ const es: Strings = {
     role: "Abogado israelí y genealogista forense",
     facts: [
       "Ejerce la abogacía desde 1993",
+      "Lleva de 10 a 15 casos a la vez y no acepta todos los casos",
       "Asesora a abogados, albaceas, investigadores privados y agentes inmobiliarios",
       "Elabora dictámenes periciales genealógicos para los tribunales",
       "Administración de herencias complejas, planificación sucesoria y transmisión del patrimonio entre generaciones"

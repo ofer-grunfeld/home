@@ -26,6 +26,7 @@ const pl: Strings = {
     role: "Izraelski adwokat i genealog spadkowy",
     facts: [
       "Praktyka adwokacka od 1993 roku",
+      "Prowadzi jednocześnie od 10 do 15 spraw i nie przyjmuje każdej sprawy",
       "Doradza prawnikom, zarządcom spadków, prywatnym detektywom i pośrednikom w obrocie nieruchomościami",
       "Sporządza eksperckie opinie genealogiczne dla sądów",
       "Prowadzenie złożonych spraw spadkowych, planowanie spadkowe i międzypokoleniowe przekazywanie majątku"

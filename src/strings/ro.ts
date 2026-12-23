@@ -26,6 +26,7 @@ const ro: Strings = {
     role: "Avocat israelian și genealogist succesoral",
     facts: [
       "Practică avocatura din 1993",
+      "Lucrează la 10-15 cazuri în același timp și nu acceptă orice caz",
       "Oferă consultanță avocaților, executorilor testamentari, detectivilor particulari și agenților imobiliari",
       "Întocmește expertize genealogice pentru instanțele de judecată",
       "Administrarea succesiunilor complexe, planificare succesorală și transmiterea patrimoniului între generații"

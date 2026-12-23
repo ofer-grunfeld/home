@@ -26,6 +26,7 @@ const fr: Strings = {
     role: "Avocat israélien et généalogiste successoral",
     facts: [
       "Exerce la profession d’avocat depuis 1993",
+      "Traite 10 à 15 dossiers à la fois et n’accepte pas tous les dossiers",
       "Conseille des avocats, des exécuteurs testamentaires, des détectives privés et des agents immobiliers",
       "Établit des expertises généalogiques destinées aux tribunaux",
       "Administration de successions complexes, planification successorale et transmission du patrimoine entre générations"
