@@ -6,7 +6,7 @@ const langProps = (text: string) =>
   isHebrew(text) ? { lang: "he", dir: "rtl" } : { lang: "en", dir: "ltr" };
 
 function Letter({ item, labels, className = "" }) {
-  // Only the English page carries translations, for reviews written in Hebrew.
+  // Each page shows every review in its own language; a translated one says so and keeps the original.
   const quote = item.translation ?? item.quote;
 
   return (
@@ -14,10 +14,11 @@ function Letter({ item, labels, className = "" }) {
       <blockquote {...langProps(quote)}>{quote}</blockquote>
       <figcaption dir={langProps(quote).dir}>
         <strong><bdi>{item.translationAuthor ?? item.author}</bdi></strong>
+        {item.translation ? <span>({labels.translated})</span> : null}
         <span>{item.role}</span>
         {item.translation ? (
           <details className="original">
-            <summary>{labels.translated}. {labels.original}</summary>
+            <summary>{labels.original}</summary>
             <p {...langProps(item.quote)}>{item.quote}</p>
           </details>
         ) : null}

@@ -79,8 +79,8 @@ export const translations = {
       // First on the page, in this order; everyone else sits behind the "more" control.
       lead: ["Dr. Ross Ulman", "Lorna Zelunzuk", "David Lewin"],
       more: "more testimonials",
-      translated: "Translated from Hebrew",
-      original: "Show original",
+      translated: "translated",
+      original: "Show the Hebrew original",
       items: [
         {
           quote:
@@ -369,8 +369,10 @@ export const translations = {
     testimonials: {
       title: "מה לקוחות מספרים",
       // First on the page, in this order; everyone else sits behind the "more" control.
-      lead: ["אורטל קראל שנקר", "רוני גונן", "אפרת מגורי"],
+      lead: ["Dr. Ross Ulman", "Lorna Zelunzuk", "David Lewin"],
       more: "המלצות נוספות",
+      translated: "מתורגם",
+      original: "הצגת המקור באנגלית",
       items: [
         {
           quote:
@@ -382,66 +384,88 @@ export const translations = {
           quote:
             "During the few months beginning when Ofer got in touch with me in Australia about some funds in Israel I did not know existed, and ending this week when the funds retrieval was complete and he closed my file, I found Ofer polite, courteous, attentive, responsive, organised, conscientious, effective and efficient. In short, Ofer is a professional with a keen sense of client service. He knows how to achieve results! I have no ifs, buts or maybes - my experience as Ofer's client was 100% positive, and so I unreservedly recommend him and his service.",
           author: "Dr. Ross Ulman",
-          role: "מאסק וייל, ויקטוריה, אוסטרליה"
+          role: "מאסק וייל, ויקטוריה, אוסטרליה",
+          translation:
+            "בחודשים שעברו מאז שעופר יצר איתי קשר באוסטרליה בעניין כספים בישראל שלא ידעתי על קיומם, ועד השבוע, כשהשבת הכספים הושלמה והתיק שלי נסגר, מצאתי בעופר אדם מנומס, אדיב, קשוב, זמין, מאורגן, מסור, אפקטיבי ויעיל. בקיצור, עופר הוא איש מקצוע עם חוש מפותח לשירות. הוא יודע להשיג תוצאות! בלי שום אבל ובלי שום אולי: החוויה שלי כלקוח של עופר הייתה חיובית במאה אחוז, ולכן ההמלצה שלי עליו ועל שירותיו היא ללא הסתייגות."
         },
         {
           quote:
             "We contacted with Ofer in early 2019. Apparently we had dormant funds in Israel that we never knew about! He was professional, efficent, and very personable. Highly recommend.",
           author: "Dr. Michael Clarence Lewis",
-          role: "דטרויט, מישיגן, ארה\"ב"
+          role: "דטרויט, מישיגן, ארה\"ב",
+          translation:
+            "יצרנו קשר עם עופר בתחילת 2019. התברר שיש לנו בישראל כספים רדומים שמעולם לא ידענו עליהם! הוא היה מקצועי, יעיל ונעים מאוד. מומלץ בחום."
         },
         {
           quote: "Competent, thorough and trustworthy!",
           author: "Michael Kallay",
-          role: "סיאטל, וושינגטון, ארה\"ב"
+          role: "סיאטל, וושינגטון, ארה\"ב",
+          translation:
+            "מיומן, יסודי ואמין!"
         },
         {
           quote:
             "Thank you so much for a great job. We wouldn’t be able to do all of it by ourselves. I would recommend you to anybody looking for a good financial, and not only, lawyer.",
           author: "Zenia Barnea",
-          role: "שיקגו, אילינוי, ארה\"ב"
+          role: "שיקגו, אילינוי, ארה\"ב",
+          translation:
+            "תודה רבה על עבודה נהדרת. לא היינו מצליחים לעשות את כל זה לבד. ההמלצה שלי עליך נתונה לכל מי שמחפש עורך דין טוב לענייני כספים, ולא רק."
         },
         {
           quote:
             "Ofer thanks for the great and professional service from you. From the first contact and during the quick procedure, you were always very clear, very open and reliable. I thought that everything went very smoothly despite the enormous bureaucratic web. Hope you can help many people.",
           author: "Manja Windmuller",
-          role: "הולנד"
+          role: "הולנד",
+          translation:
+            "עופר, תודה על השירות הנהדר והמקצועי. מהקשר הראשון ולאורך כל ההליך המהיר היית תמיד ברור מאוד, פתוח מאוד ואמין. בעיניי הכול התנהל בצורה חלקה מאוד, למרות הסבך הבירוקרטי העצום. מקווה שתוכל לעזור לאנשים רבים."
         },
         {
           quote:
             "Congratulations! Ofer Grunfeld has accompanied us, with tenacity and judicious advice, during the last months and the completion of the steps. Francine & Serge.",
           author: "Serge Szmidt",
-          role: "צרפת"
+          role: "צרפת",
+          translation:
+            "ברכות! עופר גרינפלד ליווה אותנו בנחישות ובעצות נבונות בחודשים האחרונים ועד להשלמת השלבים. פרנסין וסרג׳."
         },
         {
           quote:
             "After living in the US for almost 40 years I didn’t think that we had any funds left in Israel, and then Ofer came into the picture. I must admit, I was skeptical at first and probed him with all the questions in the world. Ofer answered all my questions with much patience, and presented all the documents and references to my full satisfaction. To make a long story short, Ofer demonstrated that he is a true professional, and knowledgeable in finding and retrieving funds that I didn’t even know existed. He kept us updated in every step of the way. We got all our dormant money after a long and tedious battle with the reluctant institutions in Israel. There is nothing to lose, since no fees are being paid upfront. Only after successfully depositing the funds in your bank account will you be asked to pay.",
           author: "Motti Benhaim",
-          role: "לוס אנג'לס, קליפורניה, ארה\"ב"
+          role: "לוס אנג'לס, קליפורניה, ארה\"ב",
+          translation:
+            "אחרי כמעט 40 שנה בארצות הברית לא חשבתי שנשארו לנו כספים בישראל, ואז עופר נכנס לתמונה. עליי להודות שבהתחלה היו לי ספקות, ושאלתי אותו את כל השאלות שבעולם. עופר ענה על כל שאלותיי בסבלנות רבה, והציג את כל המסמכים והאסמכתאות לשביעות רצוני המלאה. בקיצור, עופר הוכיח שהוא איש מקצוע אמיתי, שיודע לאתר ולהשיב כספים שכלל לא ידעתי על קיומם. הוא עדכן אותנו בכל שלב. קיבלנו את כל הכספים הרדומים שלנו אחרי מאבק ארוך ומייגע מול המוסדות בישראל, שלא ששו לשתף פעולה. אין מה להפסיד, כי לא משלמים שום שכר טרחה מראש. רק אחרי שהכספים הופקדו בהצלחה בחשבון הבנק שלכם תתבקשו לשלם."
         },
         {
           quote:
             "I would like to thank Ofer for the work he did for me, finding money that I had long forgotten existed. He is honest and diligent. Todah Rabah.",
           author: "Michael Shacham",
-          role: "ניו ג'רזי, ארה\"ב"
+          role: "ניו ג'רזי, ארה\"ב",
+          translation:
+            "תודה לעופר על העבודה שעשה עבורי, ועל כך שמצא כסף ששכחתי מזמן שהוא קיים. הוא ישר וחרוץ. תודה רבה."
         },
         {
           quote:
             "Ofer was very helpful and top professional. He helped us to retrieve large sums of money that we did not know existed. We recommend his services.",
           author: "Nadav Hadari",
-          role: "אוסטרליה"
+          role: "אוסטרליה",
+          translation:
+            "עופר עזר מאוד והיה מקצועי ביותר. הוא עזר לנו להשיב סכומי כסף גדולים שלא ידענו על קיומם. אנחנו ממליצים על שירותיו."
         },
         {
           quote:
             "Ofer found dormant funds of ours after 30 years. It was amazing! He dealt with everything in such a professional way, truly represented our interests in the best way possible and acted on our behalf with the various institutions. He even came with us to some of the authorities to help us through the paper work. I cannot recommend Ofer highly enough.",
           author: "Lorna Zelunzuk",
-          role: "אוסטרליה"
+          role: "אוסטרליה",
+          translation:
+            "עופר מצא כספים רדומים שלנו אחרי 30 שנה. זה היה מדהים! הוא טיפל בהכול בצורה מקצועית כל כך, ייצג באמת את האינטרסים שלנו בצורה הטובה ביותר ופעל בשמנו מול המוסדות השונים. הוא אפילו הגיע איתנו לכמה מהרשויות כדי לעזור לנו עם הניירת. אין לי די מילים להמליץ על עופר."
         },
         {
           quote:
             "I would like to thank Ofer much for his help getting funds I forgot about. It was hard work against a stuburn insurance company, but when Ofer is on your side you can be assure the money will get to your bank account - even in far Australia.",
           author: "Zvi Sherman",
-          role: "אוסטרליה"
+          role: "אוסטרליה",
+          translation:
+            "תודה רבה לעופר על העזרה בהשגת כספים ששכחתי מהם. זו הייתה עבודה קשה מול חברת ביטוח עקשנית, אבל כשעופר לצידכם אתם יכולים להיות בטוחים שהכסף יגיע לחשבון הבנק שלכם, אפילו באוסטרליה הרחוקה."
         },
         {
           quote:
@@ -464,7 +488,9 @@ export const translations = {
           quote:
             "Efficient, kind and professional legal service. We recovered funds that we didn't know we had. Thank you Ofer.",
           author: "Marta Gerdel de Behar",
-          role: "דרום אפריקה"
+          role: "דרום אפריקה",
+          translation:
+            "שירות משפטי יעיל, אדיב ומקצועי. קיבלנו בחזרה כספים שלא ידענו שיש לנו. תודה עופר."
         },
         {
           quote: "עופר תודה רבה, טוב שיש אנשים כמוך, מקצועי, יסודי ובעל תוצאות, ממליץ בחום, עו\"ד בחסד עליון.",
@@ -486,7 +512,9 @@ export const translations = {
           quote:
             "I have had the pleasure of cooperating with Ofer for a number of years. Ofer first appeared in my life when he offered to help me solve some of my genealogy searches in Israel which had become bogged down. Since then I have sought, found and solved difficult genealogy cases. As a genealogist myself I can testify that Ofer's worldwide project of finding and recovering lost and unclaimed funds in Israel for former Israelis is an important task that brings benefit to all.",
           author: "David Lewin",
-          role: "לונדון, בריטניה"
+          role: "לונדון, בריטניה",
+          translation:
+            "זה כמה שנים שיש לי העונג לשתף פעולה עם עופר. הוא הופיע בחיי לראשונה כשהציע לעזור לי לפתור כמה מהחיפושים הגנאולוגיים שלי בישראל, שנתקעו. מאז חיפשתי, מצאתי ופתרתי מקרים גנאולוגיים קשים. הגנאולוגיה היא גם המקצוע שלי, ולכן ביכולתי להעיד שהמיזם העולמי של עופר, איתור והשבה של כספים אבודים ולא נדרשים בישראל עבור ישראלים לשעבר, הוא משימה חשובה שמביאה תועלת לכולם."
         }
       ]
     },
