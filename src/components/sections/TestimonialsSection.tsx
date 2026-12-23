@@ -5,18 +5,16 @@ import { direction } from "../../languages";
 
 // Each page shows every review in its own language; a translated one says so and keeps the original.
 function Letter({ review, className = "" }: { review: Review; className?: string }) {
-  const { t, language } = useLanguage();
-  const { translated, original } = t.testimonials;
-  const { place, text } = t.testimonials.reviews[review.id];
-  const { author } = review;
+  const { t } = useLanguage();
+  const { translated, original, from } = t.testimonials;
+  const text = t.testimonials.reviews[review.id];
 
   return (
     <figure className={`letter ${className}`}>
       <blockquote>{text ?? review.quote}</blockquote>
       <figcaption>
-        <strong><bdi>{typeof author === "string" ? author : language === "he" ? author.he : author.latin}</bdi></strong>
+        <strong>{from[review.id.slice(0, 2)]}</strong>
         {text ? <span>({translated})</span> : null}
-        <span>{place}</span>
         {text ? (
           <details className="original">
             <summary>{original[review.lang]}</summary>

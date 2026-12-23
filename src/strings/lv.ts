@@ -75,87 +75,36 @@ const lv: Strings = {
       en: "Rādīt oriģinālu angļu valodā",
       he: "Rādīt oriģinālu ivritā"
     },
+    from: {
+      il: "Klients/-e no Izraēlas",
+      au: "Klients/-e no Austrālijas",
+      us: "Klients/-e no ASV",
+      nl: "Klients/-e no Nīderlandes",
+      fr: "Klients/-e no Francijas",
+      za: "Klients/-e no Dienvidāfrikas",
+      gb: "Ģenealogs no Apvienotās Karalistes"
+    },
     reviews: {
-      magori: {
-        place: "Izraēla",
-        text: "Ofer, gribēju pateikties Jums par apbrīnojamo un ātro darbu, kārtojot manas vecmāmiņas naudas lietas. Viss notika tik ātri, uzticami un profesionāli. Tas bija brīnišķīgs pārsteigums, liels paldies."
-      },
-      ulman: {
-        place: "Musk Vale, Viktorija, Austrālija",
-        text: "Dažu mēnešu laikā, sākot ar brīdi, kad Ofer sazinājās ar mani Austrālijā par līdzekļiem Izraēlā, par kuru esamību es nezināju, un līdz šai nedēļai, kad līdzekļu atgūšana bija pabeigta un viņš slēdza manu lietu, es pārliecinājos, ka Ofer ir pieklājīgs, laipns, uzmanīgs, atsaucīgs, organizēts, apzinīgs, rezultatīvs un efektīvs. Īsi sakot, Ofer ir profesionālis, kurš lieliski izprot, ko nozīmē rūpes par klientu. Viņš zina, kā panākt rezultātu! Nekādu „ja”, „bet” vai „varbūt”: mana klienta pieredze ar Ofer bija 100 % pozitīva, tāpēc bez jebkādām ierunām iesaku viņu un viņa pakalpojumus."
-      },
-      lewis: {
-        place: "Detroita, Mičigana, ASV",
-        text: "Mēs sazinājāmies ar Ofer 2019. gada sākumā. Izrādījās, ka Izraēlā mums ir aizmirsti līdzekļi, par kuriem mēs nekad nebijām zinājuši! Viņš bija profesionāls, efektīvs un ļoti patīkams cilvēks. Ļoti iesaku."
-      },
-      kallay: {
-        place: "Sietla, Vašingtonas štats, ASV",
-        text: "Kompetents, rūpīgs un uzticams!"
-      },
-      barnea: {
-        place: "Čikāga, Ilinoisa, ASV",
-        text: "Liels paldies par lielisko darbu. Mēs paši to visu nebūtu varējuši izdarīt. Ieteiktu Jūs ikvienam, kas meklē labu advokātu finanšu lietās, un ne tikai."
-      },
-      windmuller: {
-        place: "Holande",
-        text: "Ofer, paldies par Jūsu lielisko un profesionālo darbu. No pirmās saziņas un visā ātrajā procesā Jūs vienmēr visu izskaidrojāt ļoti skaidri, bijāt ļoti atklāts un uzticams. Manuprāt, viss noritēja ļoti gludi, par spīti milzīgajam birokrātijas tīklam. Ceru, ka varēsiet palīdzēt daudziem cilvēkiem."
-      },
-      szmidt: {
-        place: "Francija",
-        text: "Apsveicam! Ofer Grunfeld ar neatlaidību un gudriem padomiem bija mums līdzās pēdējos mēnešos, līdz visi posmi bija pabeigti. Francine un Serge."
-      },
-      benhaim: {
-        place: "Losandželosa, Kalifornija, ASV",
-        text: "Pēc gandrīz 40 gadiem, kas nodzīvoti ASV, es nedomāju, ka mums Izraēlā vēl būtu palikuši kādi līdzekļi, un tad parādījās Ofer. Jāatzīst, ka sākumā man bija šaubas un es viņam uzdevu visus iespējamos jautājumus. Ofer ļoti pacietīgi atbildēja uz visiem maniem jautājumiem un uzrādīja visus dokumentus un atsauces, un tas mani pilnībā apmierināja. Īsāk sakot, Ofer pierādīja, ka ir īsts profesionālis un prot atrast un atgūt līdzekļus, par kuru esamību es pat nezināju. Viņš mūs informēja par katru soli. Mēs saņēmām visu savu aizmirsto naudu pēc ilgas un nogurdinošas cīņas ar negribīgajām Izraēlas iestādēm. Zaudēt nav ko, jo iepriekš nekas nav jāmaksā. Samaksāt jums lūgs tikai pēc tam, kad līdzekļi būs veiksmīgi ieskaitīti jūsu bankas kontā."
-      },
-      shacham: {
-        place: "Ņūdžersija, ASV",
-        text: "Vēlos pateikties Ofer par darbu, ko viņš paveica manā labā, atrodot naudu, kuras esamība man jau sen bija aizmirsusies. Viņš ir godīgs un čakls. Todah Rabah."
-      },
-      hadari: {
-        place: "Austrālija",
-        text: "Ofer ļoti palīdzēja un bija augstākās raudzes profesionālis. Viņš mums palīdzēja atgūt lielas naudas summas, par kuru esamību mēs nezinājām. Mēs iesakām viņa pakalpojumus."
-      },
-      zelunzuk: {
-        place: "Austrālija",
-        text: "Ofer pēc 30 gadiem atrada mūsu aizmirstos līdzekļus. Tas bija apbrīnojami! Viņš visu nokārtoja tik profesionāli, patiesi pārstāvēja mūsu intereses vislabākajā iespējamajā veidā un rīkojās mūsu vārdā dažādās iestādēs. Viņš pat devās mums līdzi uz dažām iestādēm, lai palīdzētu tikt galā ar dokumentiem. Man trūkst vārdu, lai pienācīgi ieteiktu Ofer."
-      },
-      sherman: {
-        place: "Austrālija",
-        text: "Vēlos no sirds pateikties Ofer par palīdzību, saņemot līdzekļus, par kuriem es aizmirsu. Tas bija smags darbs pret stūrgalvīgu apdrošināšanas sabiedrību, bet, ja Ofer ir jūsu pusē, varat būt droši, ka nauda nonāks jūsu bankas kontā, pat tālajā Austrālijā."
-      },
-      shenkar: {
-        place: "Izraēla",
-        text: "Ofer Grunfeld, liels paldies. Jums izdevās paveikt to, kas nebija izdevies nevienam advokātam. Esmu priecīga, ka panācāt, lai mana mamma saņem visus līdzekļus, kas viņai pienācās. Malacis!"
-      },
-      zuker: {
-        place: "Izraēla",
-        text: "Silts ieteikums pēc pavisam nesenas personīgas pieredzes aizmirstu līdzekļu meklēšanā. Lai ikviens, kas lasa šo ierakstu, sazinās ar advokātu Ofer Grunfeld. Viņš ir gan jauks, gan profesionāls, un redzams, ka zina, ko un kā meklēt. Īsi un konkrēti: silti iesaku visiem."
-      },
-      snir: {
-        place: "Austrālija",
-        text: "Silti iesaku."
-      },
-      behar: {
-        place: "Dienvidāfrika",
-        text: "Efektīva, laipna un profesionāla juridiskā palīdzība. Mēs atguvām līdzekļus, par kuru esamību nezinājām. Paldies, Ofer."
-      },
-      perez: {
-        place: "Izraēla",
-        text: "Ofer, liels paldies. Labi, ka ir tādi cilvēki kā Jūs: profesionāls, rūpīgs un tāds, kas panāk rezultātu. Silti iesaku, advokāts ar Dieva dotu talantu."
-      },
-      benari: {
-        place: "Izraēla",
-        text: "Dārgais Ofer, paldies par Jūsu lielo palīdzību pazudušu līdzekļu meklēšanā. Ļoti silti iesaku vērsties pie Jums pēc palīdzības."
-      },
-      gonen: {
-        place: "Izraēla",
-        text: "Ja meklējat pretimnākšanu, profesionalitāti, godīgumu, rūpes un godaprātu, advokāts Ofer Grunfeld ir īstais cilvēks. Cilvēks, kuram rūp ne tikai nauda, bet galvenokārt cilvēki."
-      },
-      lewin: {
-        place: "Londona, Apvienotā Karaliste",
-        text: "Jau vairākus gadus man ir prieks sadarboties ar Ofer. Pirmo reizi Ofer ienāca manā dzīvē, kad piedāvāja man palīdzēt ar dažiem ģenealoģiskiem meklējumiem Izraēlā, kas bija iestrēguši. Kopš tā laika es meklēju, atradu un atrisināju sarežģītas ģenealoģiskas lietas. Ģenealoģija ir arī mana nodarbošanās, tāpēc varu apliecināt, ka Ofer pasaules mēroga projekts, kurā viņš bijušajiem izraēliešiem meklē un atgūst pazudušus un nepieprasītus līdzekļus Izraēlā, ir svarīgs darbs, kas nāk par labu visiem."
-      }
+      il1: "Ofer, gribēju pateikties Jums par apbrīnojamo un ātro darbu, kārtojot manas vecmāmiņas naudas lietas. Viss notika tik ātri, uzticami un profesionāli. Tas bija brīnišķīgs pārsteigums, liels paldies.",
+      au1: "Dažu mēnešu laikā, sākot ar brīdi, kad Ofer sazinājās ar mani Austrālijā par līdzekļiem Izraēlā, par kuru esamību es nezināju, un līdz šai nedēļai, kad līdzekļu atgūšana bija pabeigta un viņš slēdza manu lietu, es pārliecinājos, ka Ofer ir pieklājīgs, laipns, uzmanīgs, atsaucīgs, organizēts, apzinīgs, rezultatīvs un efektīvs. Īsi sakot, Ofer ir profesionālis, kurš lieliski izprot, ko nozīmē rūpes par klientu. Viņš zina, kā panākt rezultātu! Nekādu „ja”, „bet” vai „varbūt”: mana klienta pieredze ar Ofer bija 100 % pozitīva, tāpēc bez jebkādām ierunām iesaku viņu un viņa pakalpojumus.",
+      us1: "Mēs sazinājāmies ar Ofer 2019. gada sākumā. Izrādījās, ka Izraēlā mums ir aizmirsti līdzekļi, par kuriem mēs nekad nebijām zinājuši! Viņš bija profesionāls, efektīvs un ļoti patīkams cilvēks. Ļoti iesaku.",
+      us2: "Kompetents, rūpīgs un uzticams!",
+      us3: "Liels paldies par lielisko darbu. Mēs paši to visu nebūtu varējuši izdarīt. Ieteiktu Jūs ikvienam, kas meklē labu advokātu finanšu lietās, un ne tikai.",
+      nl1: "Ofer, paldies par Jūsu lielisko un profesionālo darbu. No pirmās saziņas un visā ātrajā procesā Jūs vienmēr visu izskaidrojāt ļoti skaidri, bijāt ļoti atklāts un uzticams. Manuprāt, viss noritēja ļoti gludi, par spīti milzīgajam birokrātijas tīklam. Ceru, ka varēsiet palīdzēt daudziem cilvēkiem.",
+      fr1: "Apsveicam! Ofer Grunfeld ar neatlaidību un gudriem padomiem bija mums līdzās pēdējos mēnešos, līdz visi posmi bija pabeigti.",
+      us4: "Pēc gandrīz 40 gadiem, kas nodzīvoti ASV, es nedomāju, ka mums Izraēlā vēl būtu palikuši kādi līdzekļi, un tad parādījās Ofer. Jāatzīst, ka sākumā man bija šaubas un es viņam uzdevu visus iespējamos jautājumus. Ofer ļoti pacietīgi atbildēja uz visiem maniem jautājumiem un uzrādīja visus dokumentus un atsauces, un tas mani pilnībā apmierināja. Īsāk sakot, Ofer pierādīja, ka ir īsts profesionālis un prot atrast un atgūt līdzekļus, par kuru esamību es pat nezināju. Viņš mūs informēja par katru soli. Mēs saņēmām visu savu aizmirsto naudu pēc ilgas un nogurdinošas cīņas ar negribīgajām Izraēlas iestādēm.",
+      us5: "Vēlos pateikties Ofer par darbu, ko viņš paveica manā labā, atrodot naudu, kuras esamība man jau sen bija aizmirsusies. Viņš ir godīgs un čakls. Todah Rabah.",
+      au2: "Ofer ļoti palīdzēja un bija augstākās raudzes profesionālis. Viņš mums palīdzēja atgūt lielas naudas summas, par kuru esamību mēs nezinājām. Mēs iesakām viņa pakalpojumus.",
+      au3: "Ofer pēc 30 gadiem atrada mūsu aizmirstos līdzekļus. Tas bija apbrīnojami! Viņš visu nokārtoja tik profesionāli, patiesi pārstāvēja mūsu intereses vislabākajā iespējamajā veidā un rīkojās mūsu vārdā dažādās iestādēs. Viņš pat devās mums līdzi uz dažām iestādēm, lai palīdzētu tikt galā ar dokumentiem. Man trūkst vārdu, lai pienācīgi ieteiktu Ofer.",
+      au4: "Vēlos no sirds pateikties Ofer par palīdzību, saņemot līdzekļus, par kuriem es aizmirsu. Tas bija smags darbs pret stūrgalvīgu apdrošināšanas sabiedrību, bet, ja Ofer ir jūsu pusē, varat būt droši, ka nauda nonāks jūsu bankas kontā, pat tālajā Austrālijā.",
+      il2: "Ofer Grunfeld, liels paldies. Jums izdevās paveikt to, kas nebija izdevies nevienam advokātam. Esmu priecīga, ka panācāt, lai mana mamma saņem visus līdzekļus, kas viņai pienācās. Malacis!",
+      il3: "Silts ieteikums pēc pavisam nesenas personīgas pieredzes aizmirstu līdzekļu meklēšanā. Lai ikviens, kas lasa šo ierakstu, sazinās ar advokātu Ofer Grunfeld. Viņš ir gan jauks, gan profesionāls, un redzams, ka zina, ko un kā meklēt. Īsi un konkrēti: silti iesaku visiem.",
+      au5: "Silti iesaku.",
+      za1: "Efektīva, laipna un profesionāla juridiskā palīdzība. Mēs atguvām līdzekļus, par kuru esamību nezinājām. Paldies, Ofer.",
+      il4: "Ofer, liels paldies. Labi, ka ir tādi cilvēki kā Jūs: profesionāls, rūpīgs un tāds, kas panāk rezultātu. Silti iesaku, advokāts ar Dieva dotu talantu.",
+      il5: "Dārgais Ofer, paldies par Jūsu lielo palīdzību pazudušu līdzekļu meklēšanā. Ļoti silti iesaku vērsties pie Jums pēc palīdzības.",
+      il6: "Ja meklējat pretimnākšanu, profesionalitāti, godīgumu, rūpes un godaprātu, advokāts Ofer Grunfeld ir īstais cilvēks. Cilvēks, kuram rūp ne tikai nauda, bet galvenokārt cilvēki.",
+      gb1: "Jau vairākus gadus man ir prieks sadarboties ar Ofer. Pirmo reizi Ofer ienāca manā dzīvē, kad piedāvāja man palīdzēt ar dažiem ģenealoģiskiem meklējumiem Izraēlā, kas bija iestrēguši. Kopš tā laika es meklēju, atradu un atrisināju sarežģītas ģenealoģiskas lietas. Ģenealoģija ir arī mana nodarbošanās, tāpēc varu apliecināt, ka Ofer pasaules mēroga projekts, kurā viņš bijušajiem izraēliešiem meklē un atgūst pazudušus un nepieprasītus līdzekļus Izraēlā, ir svarīgs darbs, kas nāk par labu visiem."
     }
   },
   faq: {

@@ -75,87 +75,36 @@ const hu: Strings = {
       en: "Az angol eredeti megjelenítése",
       he: "A héber eredeti megjelenítése"
     },
+    from: {
+      il: "Ügyfél Izraelből",
+      au: "Ügyfél Ausztráliából",
+      us: "Ügyfél az USA-ból",
+      nl: "Ügyfél Hollandiából",
+      fr: "Ügyfél Franciaországból",
+      za: "Ügyfél Dél-Afrikából",
+      gb: "Genealógus az Egyesült Királyságból"
+    },
     reviews: {
-      magori: {
-        place: "Izrael",
-        text: "Szeretném megköszönni neked, Ofer, a csodálatos és gyors szolgáltatást, ahogyan a nagymamám pénzének ügyét intézted. Minden olyan gyorsan ment, és mindez megbízhatóan és szakszerűen. Csodálatos meglepetés volt, nagyon köszönöm."
-      },
-      ulman: {
-        place: "Musk Vale, Victoria, Ausztrália",
-        text: "Azokban a hónapokban, amelyek azzal kezdődtek, hogy Ofer felvette velem a kapcsolatot Ausztráliában néhány izraeli pénzösszeg ügyében, amelyek létezéséről nem tudtam, és ezen a héten értek véget, amikor a pénz visszaszerzése befejeződött, és ő lezárta az ügyemet, Ofer végig udvarias, előzékeny, figyelmes, készséges, szervezett, lelkiismeretes, eredményes és hatékony volt. Röviden: Ofer olyan szakember, akinek kiváló érzéke van az ügyfelek szolgálatához. Tudja, hogyan kell eredményt elérni! Nincs semmi ha, de vagy talán: Ofer ügyfeleként a tapasztalatom 100%-ban pozitív volt, ezért fenntartás nélkül ajánlom őt és a szolgáltatását."
-      },
-      lewis: {
-        place: "Detroit, Michigan, USA",
-        text: "2019 elején kerültünk kapcsolatba Ofer Grunfeld ügyvéddel. Kiderült, hogy olyan alvó pénzeszközeink vannak Izraelben, amelyekről soha nem tudtunk! Szakszerű, hatékony és nagyon barátságos volt. Nagyon ajánlom."
-      },
-      kallay: {
-        place: "Seattle, Washington, USA",
-        text: "Hozzáértő, alapos és megbízható!"
-      },
-      barnea: {
-        place: "Chicago, Illinois, USA",
-        text: "Nagyon köszönöm a remek munkát. Egyedül nem tudtuk volna mindezt elintézni. Mindenkinek ajánlanálak, aki jó ügyvédet keres pénzügyi, és nem csak pénzügyi kérdésekben."
-      },
-      windmuller: {
-        place: "Hollandia",
-        text: "Ofer, köszönöm a nagyszerű és szakszerű szolgáltatást. Az első kapcsolatfelvételtől kezdve és a gyors eljárás alatt végig nagyon világos, nagyon nyílt és megbízható voltál. Úgy éreztem, hogy minden nagyon simán ment, az óriási bürokratikus útvesztő ellenére. Remélem, sok embernek tudsz segíteni."
-      },
-      szmidt: {
-        place: "Franciaország",
-        text: "Gratulálunk! Ofer Grunfeld kitartással és bölcs tanácsokkal kísért minket az elmúlt hónapokban és a lépések befejezéséig. Francine & Serge."
-      },
-      benhaim: {
-        place: "Los Angeles, Kalifornia, USA",
-        text: "Miután csaknem 40 évig éltem az Egyesült Államokban, nem gondoltam, hogy maradt még pénzünk Izraelben, aztán színre lépett Ofer. Be kell vallanom, eleinte szkeptikus voltam, és a világ összes kérdését feltettem neki. Ofer nagy türelemmel válaszolt minden kérdésemre, és teljes megelégedésemre bemutatta az összes iratot és referenciát. Hogy rövidre fogjam: Ofer bebizonyította, hogy igazi szakember, aki ért az olyan pénzek felkutatásához és visszaszerzéséhez, amelyeknek még a létezéséről sem tudtam. Minden lépésnél tájékoztatott minket. Az összes alvó pénzünket megkaptuk, hosszú és fárasztó küzdelem után a vonakodó izraeli intézményekkel. Nincs mit veszíteni, mert előre nem kell díjat fizetni. Csak azután kérik a fizetést, hogy a pénz sikeresen megérkezett az Ön bankszámlájára."
-      },
-      shacham: {
-        place: "New Jersey, USA",
-        text: "Szeretném megköszönni Ofer munkáját, amellyel olyan pénzt talált meg nekem, amelynek a létezését már rég elfelejtettem. Becsületes és szorgalmas. Todah Rabah."
-      },
-      hadari: {
-        place: "Ausztrália",
-        text: "Ofer nagyon segítőkész és a legmesszebbmenőkig profi volt. Segített visszaszerezni nagy pénzösszegeket, amelyek létezéséről nem tudtunk. Ajánljuk a szolgáltatásait."
-      },
-      zelunzuk: {
-        place: "Ausztrália",
-        text: "Ofer 30 év után találta meg az alvó pénzeinket. Csodálatos volt! Mindent olyan szakszerűen intézett, valóban a lehető legjobban képviselte az érdekeinket, és a nevünkben járt el a különböző intézményeknél. Még néhány hatósághoz is eljött velünk, hogy segítsen a papírmunkában. Nem tudom őt eléggé ajánlani."
-      },
-      sherman: {
-        place: "Ausztrália",
-        text: "Nagyon szeretném megköszönni Ofer segítségét, amellyel hozzájutottam olyan pénzhez, amelyről megfeledkeztem. Kemény munka volt egy makacs biztosítótársasággal szemben, de ha Ofer az Ön oldalán áll, biztos lehet benne, hogy a pénz megérkezik a bankszámlájára, még a távoli Ausztráliába is."
-      },
-      shenkar: {
-        place: "Izrael",
-        text: "Ofer Grunfeld, nagyon köszönöm. Sikerült megtenned azt, ami egyetlen más ügyvédnek sem sikerült. Örülök, hogy minden pénzt megszereztél az édesanyámnak, ami járt neki. Le a kalappal."
-      },
-      zuker: {
-        place: "Izrael",
-        text: "Meleg ajánlás friss személyes tapasztalat alapján, alvó pénzek felkutatásához. Aki ezt a bejegyzést olvassa, vegye fel a kapcsolatot Ofer Grunfeld ügyvéddel. Kedves is, profi is, és láthatóan tudja, mit és hogyan kell keresni. Röviden és tömören: melegen ajánlom mindenkinek."
-      },
-      snir: {
-        place: "Ausztrália",
-        text: "Melegen ajánlom."
-      },
-      behar: {
-        place: "Dél-Afrika",
-        text: "Hatékony, kedves és szakszerű jogi szolgáltatás. Olyan pénzt kaptunk vissza, amelyről nem is tudtuk, hogy a miénk. Köszönjük, Ofer."
-      },
-      perez: {
-        place: "Izrael",
-        text: "Ofer, nagyon köszönöm. Jó, hogy vannak olyan emberek, mint te: szakszerű, alapos és eredményes. Melegen ajánlom, istenáldotta tehetségű ügyvéd."
-      },
-      benari: {
-        place: "Izrael",
-        text: "Kedves Ofer, köszönöm a nagy segítségedet az elveszett pénzek felkutatásában. Szívből ajánlom, hogy mások is a te segítségedet kérjék."
-      },
-      gonen: {
-        place: "Izrael",
-        text: "Ha szolgálatkészséget, szakértelmet, tisztességet, törődést és feddhetetlenséget keres, Ofer Grunfeld ügyvéd a megfelelő ember. Olyan ember, akinek nemcsak a pénz fontos, hanem elsősorban az emberek."
-      },
-      lewin: {
-        place: "London, Egyesült Királyság",
-        text: "Már jó néhány éve van szerencsém együttműködni Ofer Grunfeld ügyvéddel. Ofer akkor jelent meg az életemben, amikor felajánlotta, hogy segít megoldani néhány elakadt izraeli genealógiai kutatásomat. Azóta nehéz genealógiai eseteket kerestem, találtam és oldottam meg. Magam is genealógus vagyok, ezért tanúsíthatom, hogy Ofer világméretű vállalkozása, az elveszett és senki által nem igényelt izraeli pénzek felkutatása és visszaszerzése egykori izraeliek számára, fontos feladat, amely mindenkinek a javát szolgálja."
-      }
+      il1: "Szeretném megköszönni neked, Ofer, a csodálatos és gyors szolgáltatást, ahogyan a nagymamám pénzének ügyét intézted. Minden olyan gyorsan ment, és mindez megbízhatóan és szakszerűen. Csodálatos meglepetés volt, nagyon köszönöm.",
+      au1: "Azokban a hónapokban, amelyek azzal kezdődtek, hogy Ofer felvette velem a kapcsolatot Ausztráliában néhány izraeli pénzösszeg ügyében, amelyek létezéséről nem tudtam, és ezen a héten értek véget, amikor a pénz visszaszerzése befejeződött, és ő lezárta az ügyemet, Ofer végig udvarias, előzékeny, figyelmes, készséges, szervezett, lelkiismeretes, eredményes és hatékony volt. Röviden: Ofer olyan szakember, akinek kiváló érzéke van az ügyfelek szolgálatához. Tudja, hogyan kell eredményt elérni! Nincs semmi ha, de vagy talán: Ofer ügyfeleként a tapasztalatom 100%-ban pozitív volt, ezért fenntartás nélkül ajánlom őt és a szolgáltatását.",
+      us1: "2019 elején kerültünk kapcsolatba Ofer Grunfeld ügyvéddel. Kiderült, hogy olyan alvó pénzeszközeink vannak Izraelben, amelyekről soha nem tudtunk! Szakszerű, hatékony és nagyon barátságos volt. Nagyon ajánlom.",
+      us2: "Hozzáértő, alapos és megbízható!",
+      us3: "Nagyon köszönöm a remek munkát. Egyedül nem tudtuk volna mindezt elintézni. Mindenkinek ajánlanálak, aki jó ügyvédet keres pénzügyi, és nem csak pénzügyi kérdésekben.",
+      nl1: "Ofer, köszönöm a nagyszerű és szakszerű szolgáltatást. Az első kapcsolatfelvételtől kezdve és a gyors eljárás alatt végig nagyon világos, nagyon nyílt és megbízható voltál. Úgy éreztem, hogy minden nagyon simán ment, az óriási bürokratikus útvesztő ellenére. Remélem, sok embernek tudsz segíteni.",
+      fr1: "Gratulálunk! Ofer Grunfeld kitartással és bölcs tanácsokkal kísért minket az elmúlt hónapokban és a lépések befejezéséig.",
+      us4: "Miután csaknem 40 évig éltem az Egyesült Államokban, nem gondoltam, hogy maradt még pénzünk Izraelben, aztán színre lépett Ofer. Be kell vallanom, eleinte szkeptikus voltam, és a világ összes kérdését feltettem neki. Ofer nagy türelemmel válaszolt minden kérdésemre, és teljes megelégedésemre bemutatta az összes iratot és referenciát. Hogy rövidre fogjam: Ofer bebizonyította, hogy igazi szakember, aki ért az olyan pénzek felkutatásához és visszaszerzéséhez, amelyeknek még a létezéséről sem tudtam. Minden lépésnél tájékoztatott minket. Az összes alvó pénzünket megkaptuk, hosszú és fárasztó küzdelem után a vonakodó izraeli intézményekkel.",
+      us5: "Szeretném megköszönni Ofer munkáját, amellyel olyan pénzt talált meg nekem, amelynek a létezését már rég elfelejtettem. Becsületes és szorgalmas. Todah Rabah.",
+      au2: "Ofer nagyon segítőkész és a legmesszebbmenőkig profi volt. Segített visszaszerezni nagy pénzösszegeket, amelyek létezéséről nem tudtunk. Ajánljuk a szolgáltatásait.",
+      au3: "Ofer 30 év után találta meg az alvó pénzeinket. Csodálatos volt! Mindent olyan szakszerűen intézett, valóban a lehető legjobban képviselte az érdekeinket, és a nevünkben járt el a különböző intézményeknél. Még néhány hatósághoz is eljött velünk, hogy segítsen a papírmunkában. Nem tudom őt eléggé ajánlani.",
+      au4: "Nagyon szeretném megköszönni Ofer segítségét, amellyel hozzájutottam olyan pénzhez, amelyről megfeledkeztem. Kemény munka volt egy makacs biztosítótársasággal szemben, de ha Ofer az Ön oldalán áll, biztos lehet benne, hogy a pénz megérkezik a bankszámlájára, még a távoli Ausztráliába is.",
+      il2: "Ofer Grunfeld, nagyon köszönöm. Sikerült megtenned azt, ami egyetlen más ügyvédnek sem sikerült. Örülök, hogy minden pénzt megszereztél az édesanyámnak, ami járt neki. Le a kalappal.",
+      il3: "Meleg ajánlás friss személyes tapasztalat alapján, alvó pénzek felkutatásához. Aki ezt a bejegyzést olvassa, vegye fel a kapcsolatot Ofer Grunfeld ügyvéddel. Kedves is, profi is, és láthatóan tudja, mit és hogyan kell keresni. Röviden és tömören: melegen ajánlom mindenkinek.",
+      au5: "Melegen ajánlom.",
+      za1: "Hatékony, kedves és szakszerű jogi szolgáltatás. Olyan pénzt kaptunk vissza, amelyről nem is tudtuk, hogy a miénk. Köszönjük, Ofer.",
+      il4: "Ofer, nagyon köszönöm. Jó, hogy vannak olyan emberek, mint te: szakszerű, alapos és eredményes. Melegen ajánlom, istenáldotta tehetségű ügyvéd.",
+      il5: "Kedves Ofer, köszönöm a nagy segítségedet az elveszett pénzek felkutatásában. Szívből ajánlom, hogy mások is a te segítségedet kérjék.",
+      il6: "Ha szolgálatkészséget, szakértelmet, tisztességet, törődést és feddhetetlenséget keres, Ofer Grunfeld ügyvéd a megfelelő ember. Olyan ember, akinek nemcsak a pénz fontos, hanem elsősorban az emberek.",
+      gb1: "Már jó néhány éve van szerencsém együttműködni Ofer Grunfeld ügyvéddel. Ofer akkor jelent meg az életemben, amikor felajánlotta, hogy segít megoldani néhány elakadt izraeli genealógiai kutatásomat. Azóta nehéz genealógiai eseteket kerestem, találtam és oldottam meg. Magam is genealógus vagyok, ezért tanúsíthatom, hogy Ofer világméretű vállalkozása, az elveszett és senki által nem igényelt izraeli pénzek felkutatása és visszaszerzése egykori izraeliek számára, fontos feladat, amely mindenkinek a javát szolgálja."
     }
   },
   faq: {

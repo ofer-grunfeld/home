@@ -75,74 +75,23 @@ const en: Strings = {
       en: "Show the English original",
       he: "Show the Hebrew original"
     },
+    from: {
+      il: "Client from Israel",
+      au: "Client from Australia",
+      us: "Client from the USA",
+      nl: "Client from the Netherlands",
+      fr: "Client from France",
+      za: "Client from South Africa",
+      gb: "Genealogist from the UK"
+    },
     reviews: {
-      magori: {
-        place: "Israel",
-        text: "I wanted to thank you, Ofer, for the amazing and fast service in handling my grandmother's funds. Everything was done so quickly, with reliability and professionalism. It was an amazing surprise. Thank you very much."
-      },
-      ulman: {
-        place: "Musk Vale, Victoria, Australia"
-      },
-      lewis: {
-        place: "Detroit, Michigan, USA"
-      },
-      kallay: {
-        place: "Seattle, WA, USA"
-      },
-      barnea: {
-        place: "Chicago, IL, USA"
-      },
-      windmuller: {
-        place: "Holland"
-      },
-      szmidt: {
-        place: "France"
-      },
-      benhaim: {
-        place: "Los Angeles, California, USA"
-      },
-      shacham: {
-        place: "New Jersey, USA"
-      },
-      hadari: {
-        place: "Australia"
-      },
-      zelunzuk: {
-        place: "Australia"
-      },
-      sherman: {
-        place: "Australia"
-      },
-      shenkar: {
-        place: "Israel",
-        text: "Thank you very much, Ofer Grunfeld. You succeeded in doing what no other attorney managed to do. I am happy that you recovered all the funds my mother was entitled to. Well done."
-      },
-      zuker: {
-        place: "Israel",
-        text: "A warm recommendation from fresh personal experience in locating dormant funds. Anyone reading this should contact Attorney Ofer Grunfeld. He is pleasant, professional, and clearly knows what and how to look for. In short, a warm recommendation for everyone."
-      },
-      snir: {
-        place: "Australia",
-        text: "Highly recommended."
-      },
-      behar: {
-        place: "South Africa"
-      },
-      perez: {
-        place: "Israel",
-        text: "Ofer, thank you very much. It's good that there are people like you: professional, thorough, and results-driven. I highly recommend you, a truly exceptional attorney."
-      },
-      benari: {
-        place: "Israel",
-        text: "Dear Ofer, thank you for your great help in locating lost funds. I warmly recommend turning to you for help."
-      },
-      gonen: {
-        place: "Israel",
-        text: "If you are looking for service, professionalism, fairness, care, and integrity, Attorney Ofer Grunfeld is the right person. He is someone who cares not only about money, but above all about people."
-      },
-      lewin: {
-        place: "London, UK"
-      }
+      il1: "I wanted to thank you, Ofer, for the amazing and fast service in handling my grandmother's funds. Everything was done so quickly, with reliability and professionalism. It was an amazing surprise. Thank you very much.",
+      il2: "Thank you very much, Ofer Grunfeld. You succeeded in doing what no other attorney managed to do. I am happy that you recovered all the funds my mother was entitled to. Well done.",
+      il3: "A warm recommendation from fresh personal experience in locating dormant funds. Anyone reading this should contact Attorney Ofer Grunfeld. He is pleasant, professional, and clearly knows what and how to look for. In short, a warm recommendation for everyone.",
+      au5: "Highly recommended.",
+      il4: "Ofer, thank you very much. It's good that there are people like you: professional, thorough, and results-driven. I highly recommend you, a truly exceptional attorney.",
+      il5: "Dear Ofer, thank you for your great help in locating lost funds. I warmly recommend turning to you for help.",
+      il6: "If you are looking for service, professionalism, fairness, care, and integrity, Attorney Ofer Grunfeld is the right person. He is someone who cares not only about money, but above all about people."
     }
   },
   faq: {

@@ -75,87 +75,36 @@ const nl: Strings = {
       en: "Toon het Engelse origineel",
       he: "Toon het Hebreeuwse origineel"
     },
+    from: {
+      il: "Cliënt uit Israël",
+      au: "Cliënt uit Australië",
+      us: "Cliënt uit de VS",
+      nl: "Cliënt uit Nederland",
+      fr: "Cliënt uit Frankrijk",
+      za: "Cliënt uit Zuid-Afrika",
+      gb: "Genealoog uit het Verenigd Koninkrijk"
+    },
     reviews: {
-      magori: {
-        place: "Israël",
-        text: "Ik wilde je bedanken, Ofer, voor de geweldige en snelle service bij het regelen van het geld van mijn grootmoeder. Het ging allemaal zo snel, en alles betrouwbaar en professioneel. Het was een geweldige verrassing, heel erg bedankt."
-      },
-      ulman: {
-        place: "Musk Vale, Victoria, Australië",
-        text: "In de maanden vanaf het moment dat Ofer contact met mij opnam in Australië over geld in Israël waarvan ik het bestaan niet kende, tot deze week, toen het geld volledig was teruggehaald en hij mijn dossier sloot, heb ik Ofer leren kennen als beleefd, hoffelijk, attent, goed bereikbaar, georganiseerd, gewetensvol, effectief en efficiënt. Kortom, Ofer is een professional met veel gevoel voor dienstverlening aan zijn cliënten. Hij weet hoe je resultaten bereikt! Geen mitsen, maren of misschiens: mijn ervaring als cliënt van Ofer was 100% positief, en ik beveel hem en zijn diensten dan ook zonder enig voorbehoud aan."
-      },
-      lewis: {
-        place: "Detroit, Michigan, VS",
-        text: "Wij kwamen begin 2019 in contact met Ofer. We bleken slapende tegoeden in Israël te hebben waar we nooit iets van hadden geweten! Hij was professioneel, efficiënt en heel prettig in de omgang. Een echte aanrader."
-      },
-      kallay: {
-        place: "Seattle, Washington, VS",
-        text: "Deskundig, grondig en betrouwbaar!"
-      },
-      barnea: {
-        place: "Chicago, Illinois, VS",
-        text: "Heel erg bedankt voor het geweldige werk. Zelf hadden we dit allemaal nooit voor elkaar gekregen. Ik zou je aanbevelen aan iedereen die een goede advocaat zoekt voor financiële zaken, en niet alleen daarvoor."
-      },
-      windmuller: {
-        place: "Nederland",
-        text: "Ofer, bedankt voor je geweldige en professionele service. Vanaf het eerste contact en tijdens de hele snelle procedure was je altijd heel duidelijk, heel open en betrouwbaar. Ik vond dat alles heel soepel verliep, ondanks het enorme bureaucratische web. Ik hoop dat je veel mensen kunt helpen."
-      },
-      szmidt: {
-        place: "Frankrijk",
-        text: "Gefeliciteerd! Ofer Grunfeld heeft ons de afgelopen maanden en bij het afronden van alle stappen met vasthoudendheid en verstandig advies begeleid. Francine & Serge."
-      },
-      benhaim: {
-        place: "Los Angeles, Californië, VS",
-        text: "Na bijna 40 jaar in de VS dacht ik niet dat we nog geld in Israël hadden, en toen kwam Ofer in beeld. Ik moet toegeven dat ik in het begin sceptisch was en hem alle vragen van de wereld heb gesteld. Ofer beantwoordde al mijn vragen met veel geduld en liet alle documenten en referenties zien, tot mijn volle tevredenheid. Om een lang verhaal kort te maken: Ofer heeft laten zien dat hij een echte professional is, die weet hoe je geld vindt en terughaalt waarvan ik niet eens wist dat het bestond. Hij hield ons bij elke stap op de hoogte. We hebben al onze slapende tegoeden gekregen na een lange en moeizame strijd met de onwillige instellingen in Israël. Er is niets te verliezen, want u betaalt vooraf geen honorarium. Pas nadat het geld met succes op uw bankrekening is gestort, wordt u gevraagd te betalen."
-      },
-      shacham: {
-        place: "New Jersey, VS",
-        text: "Ik wil Ofer bedanken voor het werk dat hij voor mij heeft gedaan: hij vond geld waarvan ik allang vergeten was dat het bestond. Hij is eerlijk en toegewijd. Todah Rabah."
-      },
-      hadari: {
-        place: "Australië",
-        text: "Ofer was heel behulpzaam en uiterst professioneel. Hij heeft ons geholpen grote geldbedragen terug te krijgen waarvan we het bestaan niet kenden. Wij bevelen zijn diensten aan."
-      },
-      zelunzuk: {
-        place: "Australië",
-        text: "Ofer vond na 30 jaar slapende tegoeden van ons. Het was geweldig! Hij heeft alles zo professioneel afgehandeld, onze belangen echt op de best mogelijke manier behartigd en namens ons opgetreden bij de verschillende instellingen. Hij ging zelfs met ons mee naar enkele instanties om ons door het papierwerk te helpen. Ik kan Ofer niet genoeg aanbevelen."
-      },
-      sherman: {
-        place: "Australië",
-        text: "Ik wil Ofer heel erg bedanken voor zijn hulp bij het verkrijgen van geld dat ik vergeten was. Het was hard werken tegen een koppige verzekeringsmaatschappij, maar als Ofer aan uw kant staat, kunt u er zeker van zijn dat het geld op uw bankrekening komt, zelfs in het verre Australië."
-      },
-      shenkar: {
-        place: "Israël",
-        text: "Ofer Grunfeld, heel erg bedankt. Het is je gelukt om te doen wat geen enkele andere advocaat lukte. Ik ben blij dat je al het geld waar mijn moeder recht op had, voor haar hebt losgekregen. Petje af."
-      },
-      zuker: {
-        place: "Israël",
-        text: "Een warme aanbeveling uit verse eigen ervaring met het opsporen van slapende tegoeden. Iedereen die dit bericht leest, zou contact moeten opnemen met advocaat Ofer Grunfeld. Hij is aardig, hij is professioneel, en hij weet duidelijk wat hij moet zoeken en hoe. Kort en goed: een warme aanbeveling voor iedereen."
-      },
-      snir: {
-        place: "Australië",
-        text: "Van harte aanbevolen."
-      },
-      behar: {
-        place: "Zuid-Afrika",
-        text: "Efficiënte, vriendelijke en professionele juridische dienstverlening. We kregen geld terug waarvan we niet wisten dat we het hadden. Dank je, Ofer."
-      },
-      perez: {
-        place: "Israël",
-        text: "Ofer, heel erg bedankt. Goed dat er mensen zijn zoals jij: professioneel, grondig en met resultaat. Van harte aanbevolen, een begenadigd advocaat."
-      },
-      benari: {
-        place: "Israël",
-        text: "Beste Ofer, bedankt voor je grote hulp bij het opsporen van verloren geld. Ik raad iedereen van harte aan jouw hulp in te roepen."
-      },
-      gonen: {
-        place: "Israël",
-        text: "Als u op zoek bent naar service, professionaliteit, eerlijkheid, betrokkenheid en integriteit, dan is advocaat Ofer Grunfeld de juiste persoon. Een mens die niet alleen om geld geeft, maar vooral om mensen."
-      },
-      lewin: {
-        place: "Londen, Verenigd Koninkrijk",
-        text: "Ik heb al een aantal jaren het genoegen met Ofer samen te werken. Ofer kwam in mijn leven toen hij aanbood me te helpen bij een aantal genealogische zoektochten in Israël die waren vastgelopen. Sindsdien heb ik moeilijke genealogische zaken gezocht, gevonden en opgelost. Omdat ik zelf genealoog ben, kan ik getuigen dat het wereldwijde project van Ofer, het vinden en terughalen van verloren en niet-opgeëist geld in Israël voor voormalige Israëli’s, een belangrijke taak is waar iedereen baat bij heeft."
-      }
+      il1: "Ik wilde je bedanken, Ofer, voor de geweldige en snelle service bij het regelen van het geld van mijn grootmoeder. Het ging allemaal zo snel, en alles betrouwbaar en professioneel. Het was een geweldige verrassing, heel erg bedankt.",
+      au1: "In de maanden vanaf het moment dat Ofer contact met mij opnam in Australië over geld in Israël waarvan ik het bestaan niet kende, tot deze week, toen het geld volledig was teruggehaald en hij mijn dossier sloot, heb ik Ofer leren kennen als beleefd, hoffelijk, attent, goed bereikbaar, georganiseerd, gewetensvol, effectief en efficiënt. Kortom, Ofer is een professional met veel gevoel voor dienstverlening aan zijn cliënten. Hij weet hoe je resultaten bereikt! Geen mitsen, maren of misschiens: mijn ervaring als cliënt van Ofer was 100% positief, en ik beveel hem en zijn diensten dan ook zonder enig voorbehoud aan.",
+      us1: "Wij kwamen begin 2019 in contact met Ofer. We bleken slapende tegoeden in Israël te hebben waar we nooit iets van hadden geweten! Hij was professioneel, efficiënt en heel prettig in de omgang. Een echte aanrader.",
+      us2: "Deskundig, grondig en betrouwbaar!",
+      us3: "Heel erg bedankt voor het geweldige werk. Zelf hadden we dit allemaal nooit voor elkaar gekregen. Ik zou je aanbevelen aan iedereen die een goede advocaat zoekt voor financiële zaken, en niet alleen daarvoor.",
+      nl1: "Ofer, bedankt voor je geweldige en professionele service. Vanaf het eerste contact en tijdens de hele snelle procedure was je altijd heel duidelijk, heel open en betrouwbaar. Ik vond dat alles heel soepel verliep, ondanks het enorme bureaucratische web. Ik hoop dat je veel mensen kunt helpen.",
+      fr1: "Gefeliciteerd! Ofer Grunfeld heeft ons de afgelopen maanden en bij het afronden van alle stappen met vasthoudendheid en verstandig advies begeleid.",
+      us4: "Na bijna 40 jaar in de VS dacht ik niet dat we nog geld in Israël hadden, en toen kwam Ofer in beeld. Ik moet toegeven dat ik in het begin sceptisch was en hem alle vragen van de wereld heb gesteld. Ofer beantwoordde al mijn vragen met veel geduld en liet alle documenten en referenties zien, tot mijn volle tevredenheid. Om een lang verhaal kort te maken: Ofer heeft laten zien dat hij een echte professional is, die weet hoe je geld vindt en terughaalt waarvan ik niet eens wist dat het bestond. Hij hield ons bij elke stap op de hoogte. We hebben al onze slapende tegoeden gekregen na een lange en moeizame strijd met de onwillige instellingen in Israël.",
+      us5: "Ik wil Ofer bedanken voor het werk dat hij voor mij heeft gedaan: hij vond geld waarvan ik allang vergeten was dat het bestond. Hij is eerlijk en toegewijd. Todah Rabah.",
+      au2: "Ofer was heel behulpzaam en uiterst professioneel. Hij heeft ons geholpen grote geldbedragen terug te krijgen waarvan we het bestaan niet kenden. Wij bevelen zijn diensten aan.",
+      au3: "Ofer vond na 30 jaar slapende tegoeden van ons. Het was geweldig! Hij heeft alles zo professioneel afgehandeld, onze belangen echt op de best mogelijke manier behartigd en namens ons opgetreden bij de verschillende instellingen. Hij ging zelfs met ons mee naar enkele instanties om ons door het papierwerk te helpen. Ik kan Ofer niet genoeg aanbevelen.",
+      au4: "Ik wil Ofer heel erg bedanken voor zijn hulp bij het verkrijgen van geld dat ik vergeten was. Het was hard werken tegen een koppige verzekeringsmaatschappij, maar als Ofer aan uw kant staat, kunt u er zeker van zijn dat het geld op uw bankrekening komt, zelfs in het verre Australië.",
+      il2: "Ofer Grunfeld, heel erg bedankt. Het is je gelukt om te doen wat geen enkele andere advocaat lukte. Ik ben blij dat je al het geld waar mijn moeder recht op had, voor haar hebt losgekregen. Petje af.",
+      il3: "Een warme aanbeveling uit verse eigen ervaring met het opsporen van slapende tegoeden. Iedereen die dit bericht leest, zou contact moeten opnemen met advocaat Ofer Grunfeld. Hij is aardig, hij is professioneel, en hij weet duidelijk wat hij moet zoeken en hoe. Kort en goed: een warme aanbeveling voor iedereen.",
+      au5: "Van harte aanbevolen.",
+      za1: "Efficiënte, vriendelijke en professionele juridische dienstverlening. We kregen geld terug waarvan we niet wisten dat we het hadden. Dank je, Ofer.",
+      il4: "Ofer, heel erg bedankt. Goed dat er mensen zijn zoals jij: professioneel, grondig en met resultaat. Van harte aanbevolen, een begenadigd advocaat.",
+      il5: "Beste Ofer, bedankt voor je grote hulp bij het opsporen van verloren geld. Ik raad iedereen van harte aan jouw hulp in te roepen.",
+      il6: "Als u op zoek bent naar service, professionaliteit, eerlijkheid, betrokkenheid en integriteit, dan is advocaat Ofer Grunfeld de juiste persoon. Een mens die niet alleen om geld geeft, maar vooral om mensen.",
+      gb1: "Ik heb al een aantal jaren het genoegen met Ofer samen te werken. Ofer kwam in mijn leven toen hij aanbood me te helpen bij een aantal genealogische zoektochten in Israël die waren vastgelopen. Sindsdien heb ik moeilijke genealogische zaken gezocht, gevonden en opgelost. Omdat ik zelf genealoog ben, kan ik getuigen dat het wereldwijde project van Ofer, het vinden en terughalen van verloren en niet-opgeëist geld in Israël voor voormalige Israëli’s, een belangrijke taak is waar iedereen baat bij heeft."
     }
   },
   faq: {
