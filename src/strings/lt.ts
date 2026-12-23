@@ -26,6 +26,7 @@ const lt: Strings = {
     role: "Izraelio advokatas ir teisinis genealogas",
     facts: [
       "Advokato praktika nuo 1993 m.",
+      "Kiekvieną bylą tvarko asmeniškai, todėl vienu metu imasi tik kelių",
       "Konsultuoja advokatus, testamentų vykdytojus, privačius detektyvus ir nekilnojamojo turto agentus",
       "Teikia teismams genealogines eksperto išvadas",
       "Sudėtingų palikimų administravimas, paveldėjimo planavimas ir turto perdavimas iš kartos į kartą"

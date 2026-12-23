@@ -26,6 +26,7 @@ const de: Strings = {
     role: "Israelischer Rechtsanwalt und forensischer Genealoge",
     facts: [
       "Als Rechtsanwalt tätig seit 1993",
+      "Bearbeitet jeden Fall persönlich und nimmt deshalb nur wenige gleichzeitig an",
       "Berät Rechtsanwälte, Testamentsvollstrecker, Privatdetektive und Immobilienmakler",
       "Erstellt genealogische Gutachten für die Gerichte",
       "Abwicklung komplexer Nachlässe, Nachlassplanung und Vermögensübertragung zwischen den Generationen"

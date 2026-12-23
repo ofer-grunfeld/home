@@ -26,6 +26,7 @@ const en: Strings = {
     role: "Attorney and forensic genealogist",
     facts: [
       "Practising law since 1993",
+      "Handles every case personally, so he takes on only a few at a time",
       "Advises lawyers, executors, private investigators, and real-estate agents",
       "Provides genealogical expert opinions to the courts",
       "Complex estate administration, estate planning, and intergenerational asset transfer"
