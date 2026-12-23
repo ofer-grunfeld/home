@@ -135,6 +135,8 @@ summary::-webkit-details-marker { display: none; }
 .letters blockquote { font-size: 20px; }
 .letters .letter-lead { grid-row: span 2; padding: 46px 52px 42px; }
 .letters .letter-lead blockquote { font-family: var(--serif); font-weight: 400; font-size: clamp(21px, 1.7vw, 25px); line-height: 1.6; }
+/* Hebrew runs shorter than English, so it is set larger to fill the same sheet. */
+.letters .letter-lead blockquote:lang(he) { font-size: clamp(21px, 1.95vw, 29px); }
 /* A short quote can speak louder than a long one. */
 .letters .letter-lead.is-short { grid-column: 1 / -1; grid-row: auto; }
 .letters .letter-lead.is-short blockquote { font-weight: 700; font-size: clamp(26px, 2.5vw, 38px); line-height: 1.45; text-wrap: pretty; }
