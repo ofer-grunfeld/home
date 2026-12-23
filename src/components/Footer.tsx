@@ -1,5 +1,6 @@
 import React from "react";
 import { useLanguage } from "./LanguageContext";
+import { privacyPage } from "../languages";
 
 export default function Footer() {
   const { t, language } = useLanguage();
@@ -10,7 +11,7 @@ export default function Footer() {
         <p suppressHydrationWarning>
           © {new Date().getFullYear()} {t.nav.brand}. {t.footer.rights}
         </p>
-        <a href={language === "he" ? "/privacy#he" : "/privacy"}>{t.footer.privacy}</a>
+        <a href={privacyPage(language)}>{t.footer.privacy}</a>
       </div>
     </footer>
   );

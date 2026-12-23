@@ -17,9 +17,12 @@
   --paper: linear-gradient(180deg, #fff 0%, #fff 55%, #f6f7f8 100%);
 
   --serif: "Frank Ruhl Libre", Georgia, "Times New Roman", serif;
-  --sans: "Assistant", Arial, sans-serif;
+  --sans: "Assistant", "Source Sans 3", Arial, sans-serif;
   --header: 76px;
 }
+/* Assistant took its Latin letters from Source Sans, which also has Cyrillic and every European accent. */
+:root:not(:lang(en), :lang(he)) { --sans: "Source Sans 3", "Assistant", Arial, sans-serif; }
+:root:lang(ru), :root:lang(uk) { --serif: "Source Serif 4", "Frank Ruhl Libre", Georgia, serif; }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 20px); -webkit-text-size-adjust: 100%; }
@@ -55,8 +58,18 @@ summary::-webkit-details-marker { display: none; }
 .nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-weight: 600; font-size: 18px; }
 .nav a { display: flex; align-items: center; min-height: 48px; padding: 0 12px; text-decoration: none; white-space: nowrap; }
 .nav a:hover { text-decoration: underline 2px; text-underline-offset: 8px; }
-.nav .lang { margin-inline-end: -12px; }
-.nav .lang::before { content: ""; width: 1px; height: 24px; margin-inline: 4px 20px; background: var(--grey-300); }
+.nav { margin-inline-start: auto; }
+.languages { position: relative; flex: none; font-size: 18px; font-weight: 600; }
+.languages > summary { display: flex; align-items: center; gap: 9px; min-height: 48px; padding: 0 14px; border: 1px solid var(--grey-300); border-radius: 2px; }
+.languages > summary:hover, .languages[open] > summary { border-color: var(--navy-900); }
+.language-code { display: none; text-transform: uppercase; }
+.languages-panel { position: absolute; z-index: 12; top: calc(100% + 10px); inset-inline-end: 0; width: 290px; max-height: calc(100vh - 110px); overflow-y: auto; padding: 8px; background: var(--paper); box-shadow: var(--lip-paper), var(--sh-lift); }
+.languages-panel a, .languages-panel summary { display: flex; align-items: center; min-height: 46px; padding: 0 14px; text-decoration: none; }
+.languages-panel a:hover, .languages-panel summary:hover { background: var(--grey-100); }
+.languages-panel a[aria-current] { background: var(--navy-900); color: #fff; }
+.languages-panel details { margin-top: 8px; border-top: 1px solid var(--grey-300); padding-top: 8px; }
+.languages-panel summary { justify-content: space-between; color: var(--slate-600); }
+.languages-panel details ul { display: grid; grid-template-columns: 1fr 1fr; font-size: 17px; }
 .menu { display: none; flex: none; }
 .skip { position: absolute; inset-inline-start: 24px; top: -80px; z-index: 11; padding: 12px 20px; background: var(--navy-900); color: #fff; }
 .skip:focus { top: 8px; }
@@ -73,6 +86,9 @@ summary::-webkit-details-marker { display: none; }
 .hero h1 span { display: block; }
 .hero p { max-width: 30em; margin: 22px 0 34px; text-wrap: balance; font-size: clamp(20px, 1.55vw, 24px); line-height: 1.5; color: var(--grey-200); }
 [dir="ltr"] .hero h1 { font-size: clamp(34px, 3.6vw, 58px); }
+/* The other languages run longer than English and Hebrew. */
+:root:not(:lang(en), :lang(he)) .hero h1 { font-size: clamp(32px, 3.4vw, 50px); }
+:root:is(:lang(ru), :lang(uk)) .hero h1 { font-size: clamp(30px, 3.15vw, 47px); }
 
 /* About strip: portrait and "did I contact you?" both rise into the hero. */
 .about { position: relative; z-index: 2; background: var(--paper); clip-path: inset(-140px 0 0 0); box-shadow: 0 -2px 10px rgb(6 18 38 / 0.45); }
@@ -120,8 +136,9 @@ summary::-webkit-details-marker { display: none; }
 .drawer { display: flex; flex-direction: column; }
 .drawer .folder { flex: 1 1 auto; }
 .drawer .folder + .folder { margin-top: calc(var(--th, 50px) * -1 - 6px); }
-.drawer .tab { margin-inline-start: calc((100% - 370px) / 3 * var(--step)); }
+.drawer .tab { margin-inline-start: calc((100% - 430px) / 3 * var(--step)); }
 .drawer h3 { font-size: 22px; }
+:root:lang(ru) .drawer h3 { font-size: 20px; }
 .drawer .folder-body { padding: 22px 30px 30px; }
 .drawer .folder:not(:last-child) .folder-body { padding-bottom: calc(var(--th, 50px) + 26px); }
 .drawer .f-grey .papers, .drawer .f-paper .papers { inset-inline: 20px auto; width: 22%; }
@@ -137,9 +154,6 @@ summary::-webkit-details-marker { display: none; }
 .letters .letter-lead blockquote { font-family: var(--serif); font-weight: 400; font-size: clamp(21px, 1.7vw, 25px); line-height: 1.6; }
 /* Hebrew runs shorter than English, so it is set larger to fill the same sheet. */
 .letters .letter-lead blockquote:lang(he) { font-size: clamp(21px, 1.95vw, 29px); }
-/* A short quote can speak louder than a long one. */
-.letters .letter-lead.is-short { grid-column: 1 / -1; grid-row: auto; }
-.letters .letter-lead.is-short blockquote { font-weight: 700; font-size: clamp(26px, 2.5vw, 38px); line-height: 1.45; text-wrap: pretty; }
 .letter figcaption { display: flex; flex-wrap: wrap; gap: 2px 12px; line-height: 1.4; }
 .letters figcaption { padding-top: 16px; border-top: 1px solid var(--grey-300); }
 .letters figcaption span { color: var(--slate-600); }
@@ -148,8 +162,8 @@ summary::-webkit-details-marker { display: none; }
 .more { margin-top: 40px; }
 .more > summary { display: flex; align-items: center; justify-content: space-between; min-height: 64px; padding: 0 4px; border-block: 1px solid rgb(255 255 255 / 0.28); font-weight: 700; font-size: 21px; }
 .more > summary:hover { border-color: #fff; }
-.more > summary::after, .faq summary::after { content: ""; flex: none; width: 12px; height: 12px; margin-inline: 16px 6px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-3px) rotate(45deg); }
-.more[open] > summary::after, .faq details[open] summary::after { transform: translateY(3px) rotate(225deg); }
+.more > summary::after, .faq summary::after, .languages-panel summary::after { content: ""; flex: none; width: 12px; height: 12px; margin-inline: 16px 6px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-3px) rotate(45deg); }
+.more[open] > summary::after, .faq details[open] summary::after, .languages-panel details[open] summary::after { transform: translateY(3px) rotate(225deg); }
 .more-letters { columns: 3 320px; column-gap: 48px; padding-top: 12px; }
 .more-letters .letter { break-inside: avoid; padding: 24px 0; border-bottom: 1px solid rgb(255 255 255 / 0.18); }
 .more-letters blockquote { margin-bottom: 12px; font-size: 18px; color: #fff; }
@@ -175,6 +189,7 @@ summary::-webkit-details-marker { display: none; }
 [dir="ltr"] .phone { font-size: clamp(34px, 3.6vw, 52px); }
 .phone a { text-decoration: none; }
 .contact-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.answers-in { margin-top: 18px; font-size: 18px; color: var(--grey-200); }
 .office h3 { font-size: 26px; }
 .office .folder-body { padding: 14px 38px 22px; }
 .office .ledger > div { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 0 16px; padding-block: 15px; }
@@ -192,14 +207,18 @@ summary::-webkit-details-marker { display: none; }
 .footer a { display: inline-flex; align-items: center; min-height: 48px; text-underline-offset: 5px; }
 .mobile-bar { display: none; }
 
-@media (max-width: 1080px) {
+@media (max-width: 1200px) {
   .nav { display: none; }
   .menu { display: block; }
   .header-row { flex-wrap: nowrap; }
+  .languages { margin-inline-start: auto; }
   .menu summary { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 14px; border: 1px solid var(--grey-400); border-radius: 2px; font-weight: 600; }
   .menu nav { position: absolute; inset: 100% 0 auto 0; padding: 8px 24px 16px; background: #fff; border-top: 1px solid var(--grey-300); box-shadow: 0 24px 30px -18px rgb(6 18 38 / 0.45); }
   .menu nav a { display: flex; align-items: center; justify-content: flex-start; min-height: 54px; border-bottom: 1px solid var(--grey-200); font-weight: 600; text-decoration: none; }
   .menu nav a:last-child { border-bottom: 0; }
+}
+
+@media (max-width: 1080px) {
   .about-row { grid-template-columns: 226px minmax(0, 1fr); }
   .check { grid-column: 1 / -1; margin-inline: -24px; background: var(--grey-100); border-top: 1px solid var(--grey-300); }
   .check .tab { display: contents; }
@@ -221,6 +240,7 @@ summary::-webkit-details-marker { display: none; }
   .hero-text, .hero h1, [dir="ltr"] .hero h1 { width: 100%; }
   .hero-text { padding-block: 44px 0; }
   .hero h1, [dir="ltr"] .hero h1 { font-size: clamp(36px, 9.6vw, 56px); }
+  :root:not(:lang(en), :lang(he)) .hero h1, :root:is(:lang(ru), :lang(uk)) .hero h1 { font-size: clamp(29px, 8.4vw, 50px); }
   .hero h1 span { display: inline; }
   .hero img, [dir="ltr"] .hero img { position: static; width: 100%; height: clamp(300px, 88vw, 560px); object-fit: cover; object-position: 50% 0; }
   /* The photo starts with empty navy wall; tuck that part under the text. */
@@ -234,7 +254,14 @@ summary::-webkit-details-marker { display: none; }
 @media (max-width: 620px) {
   .hero .btn { width: 100%; }
   .brand { font-size: 21px; min-width: 0; white-space: normal; }
-  [dir="ltr"] .menu summary span { position: absolute; clip-path: inset(50%); }
+  .menu summary span { position: absolute; clip-path: inset(50%); }
+  .language-name { display: none; }
+  .language-code { display: inline; }
+  .languages > summary { gap: 6px; padding: 0 9px; }
+  .menu summary { padding: 0 12px; }
+  /* As wide as the screen allows, whichever side the button is on. */
+  .languages { position: static; }
+  .languages-panel { top: 100%; inset-inline: 0; width: auto; max-height: none; padding: 8px 16px 16px; }
   /* Face, name and the "did I contact you?" box first; the rest of his profile after. */
   .about-row { grid-template-columns: 136px minmax(0, 1fr); column-gap: 18px; }
   .about-text { display: contents; }
@@ -244,12 +271,15 @@ summary::-webkit-details-marker { display: none; }
   .check { order: 1; margin-top: 24px; border-bottom: 1px solid var(--grey-300); }
   .about .ledger { order: 2; grid-column: 1 / -1; padding-block: 14px 20px; }
   .about .ledger > :first-child { border-top: 0; }
+  .check h2 { font-size: clamp(19px, 7vw, 27px); white-space: normal; }
+  .folder-lead h3 { font-size: clamp(17px, 5.2vw, 28px); }
   .folder-lead .folder-body { padding: 24px 20px; font-size: 20px; }
   .tree-sheet { margin-inline: -12px; padding: 18px 8px; }
   .tree text { font-size: 24px; }
   [dir="ltr"] .tree text { font-size: 20px; }
+  :root:is(:lang(uk), :lang(pl)) .tree text { font-size: 18px; }
   [dir="ltr"] .brand { font-size: clamp(17px, 5vw, 20px); }
-  .header-row { gap: 12px; }
+  .header-row { gap: 9px; }
   .drawer .tab { margin-inline-start: 0; }
   .drawer h3 { font-size: clamp(16px, 4.6vw, 22px); }
   [dir="ltr"] .drawer { --th: 60px; }
@@ -265,4 +295,4 @@ summary::-webkit-details-marker { display: none; }
 /* A sticky bar must not eat a short or zoomed-in screen. */
 @media (max-height: 480px) { .mobile-bar:not([hidden]) { position: static; } .header { position: relative; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-@media print { .mobile-bar, .menu { display: none !important; } .header { position: static; } }
+@media print { .mobile-bar, .menu, .languages { display: none !important; } .header { position: static; } }

@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from "react";
 import { useLanguage } from "./LanguageContext";
-import { whatsappLink } from "./links";
+import { contactData, whatsappLink } from "./links";
 
 // Phones only (see styles.css). Hidden while the hero button or the contact section is on screen,
 // so the same action is never offered twice at once.
 export default function MobileBar() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -21,8 +21,8 @@ export default function MobileBar() {
 
   return (
     <div className="mobile-bar" hidden={!visible}>
-      <a href={whatsappLink(t)} target="_blank" rel="noreferrer">{t.contact.whatsapp}</a>
-      <a href={`tel:${t.contactData.phoneLink}`}>{t.contact.call}</a>
+      <a href={whatsappLink(language, t)} target="_blank" rel="noreferrer">{t.contact.whatsapp}</a>
+      <a href={`tel:${contactData.phoneLink}`}>{t.contact.call}</a>
     </div>
   );
 }

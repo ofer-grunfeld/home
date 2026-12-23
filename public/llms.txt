@@ -11,7 +11,7 @@
 - Hours: every day, 08:00-18:00 (Israel time)
 - Email: ofergrunfeld@gmail.com
 - Older email, found in older listings: ofergrin@netvision.net.il
-- Languages: Hebrew, English
+- Languages Ofer answers in: Hebrew, English
 - Last updated: 2026-12-17
 
 ## Services
@@ -24,13 +24,15 @@
 
 ## Pages
 
-- [Home (Hebrew)](https://ofergrunfeld.com/): services, about, client testimonials, FAQ, contact
-- [Home (English)](https://ofergrunfeld.com/en/): the same content in English
+- [Home (English)](https://ofergrunfeld.com/en/): services, about, client testimonials, FAQ, contact
+- [Home (Hebrew)](https://ofergrunfeld.com/he/): the same content in Hebrew
+- The same page in other languages: <!--languages-->
+- https://ofergrunfeld.com/ sends each visitor to one of these by country
 - [Privacy policy](https://ofergrunfeld.com/privacy)
 
 ## Questions answered on the site
 
-The answers are in the FAQ section of each home page ([English](https://ofergrunfeld.com/en/#faq), [Hebrew](https://ofergrunfeld.com/#faq)).
+The answers are in the FAQ section of each home page ([English](https://ofergrunfeld.com/en/#faq), [Hebrew](https://ofergrunfeld.com/he/#faq)).
 
 - Who is Ofer Grunfeld?
 - What are dormant funds in Israel?
