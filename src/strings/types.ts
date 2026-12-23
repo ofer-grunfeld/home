@@ -17,8 +17,10 @@ export type Strings = {
     more: string;
     translated: string;
     original: { en: string; he: string };
-    // By id from src/reviews.ts. No text means the review was written in this language.
-    reviews: Record<string, { place: string; text?: string }>;
+    // Who wrote it, by country: the first two letters of the review's id. gb is a fellow genealogist, not a client.
+    from: Record<string, string>;
+    // Translations by id from src/reviews.ts. None means the review was written in this language.
+    reviews: Record<string, string>;
   };
   faq: { title: string; updated: string; items: { question: string; answer: string }[] };
   meta: { title: string; description: string; ogImageAlt: string };

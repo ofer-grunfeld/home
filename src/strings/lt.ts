@@ -75,87 +75,36 @@ const lt: Strings = {
       en: "Rodyti originalą anglų kalba",
       he: "Rodyti originalą hebrajų kalba"
     },
+    from: {
+      il: "Klientas (-ė) iš Izraelio",
+      au: "Klientas (-ė) iš Australijos",
+      us: "Klientas (-ė) iš JAV",
+      nl: "Klientas (-ė) iš Nyderlandų",
+      fr: "Klientas (-ė) iš Prancūzijos",
+      za: "Klientas (-ė) iš Pietų Afrikos",
+      gb: "Genealogas iš Jungtinės Karalystės"
+    },
     reviews: {
-      magori: {
-        place: "Izraelis",
-        text: "Norėjau padėkoti Jums, Ofer, už nuostabų ir greitą darbą tvarkant mano močiutės pinigų reikalus. Viskas vyko taip greitai, patikimai ir profesionaliai. Tai buvo nuostabi staigmena, labai ačiū."
-      },
-      ulman: {
-        place: "Musk Vale, Viktorija, Australija",
-        text: "Per tuos kelis mėnesius, nuo tada, kai Ofer susisiekė su manimi Australijoje dėl lėšų Izraelyje, apie kurias nežinojau, iki šios savaitės, kai lėšos buvo galutinai susigrąžintos ir jis užbaigė mano bylą, įsitikinau, kad Ofer yra mandagus, paslaugus, dėmesingas, operatyvus, organizuotas, pareigingas, rezultatyvus ir efektyvus. Trumpai tariant, Ofer yra profesionalas, puikiai suprantantis, ką reiškia rūpintis klientu. Jis žino, kaip pasiekti rezultatų! Jokių „jeigu“, „bet“ ar „galbūt“: mano, kaip Ofer kliento, patirtis buvo 100 % teigiama, todėl be jokių išlygų rekomenduoju jį ir jo paslaugas."
-      },
-      lewis: {
-        place: "Detroitas, Mičiganas, JAV",
-        text: "Su Ofer susisiekėme 2019 m. pradžioje. Pasirodo, Izraelyje turėjome užmirštų lėšų, apie kurias niekada nežinojome! Jis buvo profesionalus, efektyvus ir labai malonus. Labai rekomenduoju."
-      },
-      kallay: {
-        place: "Sietlas, Vašingtono valstija, JAV",
-        text: "Kompetentingas, kruopštus ir patikimas!"
-      },
-      barnea: {
-        place: "Čikaga, Ilinojus, JAV",
-        text: "Labai ačiū už puikų darbą. Patys viso to nebūtume padarę. Rekomenduočiau Jus kiekvienam, kas ieško gero advokato finansiniams, ir ne tik, reikalams."
-      },
-      windmuller: {
-        place: "Olandija",
-        text: "Ofer, ačiū už puikų ir profesionalų Jūsų darbą. Nuo pirmojo kontakto ir per visą greitą procedūrą visada viską aiškinote labai aiškiai, buvote labai atviras ir patikimas. Manau, kad viskas vyko labai sklandžiai, nepaisant milžiniškų biurokratinių pinklių. Tikiuosi, kad galėsite padėti daugeliui žmonių."
-      },
-      szmidt: {
-        place: "Prancūzija",
-        text: "Sveikiname! Ofer Grunfeld atkakliai ir su išmintingais patarimais lydėjo mus pastaraisiais mėnesiais, kol visi etapai buvo užbaigti. Francine ir Serge."
-      },
-      benhaim: {
-        place: "Los Andželas, Kalifornija, JAV",
-        text: "Po beveik 40 metų gyvenimo JAV nemaniau, kad Izraelyje dar turime kokių nors lėšų, ir tada atsirado Ofer. Turiu pripažinti, kad iš pradžių abejojau ir uždaviau jam visus įmanomus klausimus. Ofer labai kantriai atsakė į visus mano klausimus ir pateikė visus dokumentus bei nuorodas, ir tai mane visiškai patenkino. Trumpai tariant, Ofer įrodė, kad yra tikras profesionalas, išmanantis, kaip rasti ir susigrąžinti lėšas, apie kurias aš net nežinojau. Jis informavo mus apie kiekvieną žingsnį. Visus savo užmirštus pinigus atgavome po ilgos ir varginančios kovos su nenoriai bendradarbiaujančiomis Izraelio institucijomis. Neturite ko prarasti, nes iš anksto nieko mokėti nereikia. Sumokėti jūsų paprašys tik tada, kai lėšos bus sėkmingai įskaitytos į jūsų banko sąskaitą."
-      },
-      shacham: {
-        place: "Naujasis Džersis, JAV",
-        text: "Noriu padėkoti Ofer už darbą, kurį jis dėl manęs atliko, surasdamas pinigus, kuriuos seniai pamiršau. Jis sąžiningas ir stropus. Todah Rabah."
-      },
-      hadari: {
-        place: "Australija",
-        text: "Ofer labai padėjo ir buvo aukščiausio lygio profesionalas. Jis padėjo mums susigrąžinti dideles pinigų sumas, apie kurias nežinojome. Rekomenduojame jo paslaugas."
-      },
-      zelunzuk: {
-        place: "Australija",
-        text: "Ofer po 30 metų rado mūsų užmirštas lėšas. Tai buvo nuostabu! Jis viską sutvarkė taip profesionaliai, iš tiesų kuo geriausiai atstovavo mūsų interesams ir mūsų vardu bendravo su įvairiomis institucijomis. Jis net kartu su mumis ėjo į kai kurias įstaigas, kad padėtų sutvarkyti dokumentus. Man trūksta žodžių, kad pakankamai rekomenduočiau Ofer."
-      },
-      sherman: {
-        place: "Australija",
-        text: "Noriu labai padėkoti Ofer už pagalbą gaunant lėšas, kurias pamiršau. Tai buvo sunkus darbas kovojant su užsispyrusia draudimo bendrove, bet kai Ofer yra jūsų pusėje, galite būti tikri, kad pinigai pasieks jūsų banko sąskaitą, net ir tolimojoje Australijoje."
-      },
-      shenkar: {
-        place: "Izraelis",
-        text: "Ofer Grunfeld, labai ačiū. Jums pavyko padaryti tai, ko nepavyko jokiam kitam advokatui. Džiaugiuosi, kad išrūpinote mano mamai visas jai priklausiusias lėšas. Šaunuolis!"
-      },
-      zuker: {
-        place: "Izraelis",
-        text: "Šilta rekomendacija iš visai neseniai įgytos asmeninės patirties ieškant užmirštų lėšų. Kiekvienas, kas skaito šį įrašą, tesusisiekia su advokatu Ofer Grunfeld. Jis ir malonus, ir profesionalus, ir matyti, kad žino, ko ir kaip ieškoti. Trumpai ir aiškiai: šiltai rekomenduoju visiems."
-      },
-      snir: {
-        place: "Australija",
-        text: "Šiltai rekomenduoju."
-      },
-      behar: {
-        place: "Pietų Afrika",
-        text: "Efektyvios, malonios ir profesionalios teisinės paslaugos. Atgavome lėšas, apie kurias nežinojome. Ačiū, Ofer."
-      },
-      perez: {
-        place: "Izraelis",
-        text: "Ofer, labai ačiū. Gera, kad yra tokių žmonių kaip Jūs: profesionalus, kruopštus ir pasiekiantis rezultatų. Šiltai rekomenduoju, advokatas iš Dievo malonės."
-      },
-      benari: {
-        place: "Izraelis",
-        text: "Brangus Ofer, ačiū už didelę Jūsų pagalbą ieškant prarastų lėšų. Labai šiltai rekomenduoju kreiptis į Jus pagalbos."
-      },
-      gonen: {
-        place: "Izraelis",
-        text: "Jei ieškote paslaugumo, profesionalumo, sąžiningumo, rūpesčio ir dorumo, advokatas Ofer Grunfeld yra tinkamas žmogus. Tai žmogus, kuriam rūpi ne tik pinigai, bet pirmiausia žmonės."
-      },
-      lewin: {
-        place: "Londonas, Jungtinė Karalystė",
-        text: "Jau ne vienerius metus turiu malonumą bendradarbiauti su Ofer. Pirmą kartą Ofer mano gyvenime pasirodė, kai pasiūlė man padėti, nes kelios mano genealoginės paieškos Izraelyje buvo įstrigusios. Nuo to laiko ieškojau, radau ir išsprendžiau sudėtingų genealoginių atvejų. Genealogija yra ir mano užsiėmimas, todėl galiu paliudyti, kad pasaulinis Ofer projektas, kuriuo buvusiems izraeliečiams ieškoma ir susigrąžinama prarastų ir neatsiimtų lėšų Izraelyje, yra svarbus darbas, naudingas visiems."
-      }
+      il1: "Norėjau padėkoti Jums, Ofer, už nuostabų ir greitą darbą tvarkant mano močiutės pinigų reikalus. Viskas vyko taip greitai, patikimai ir profesionaliai. Tai buvo nuostabi staigmena, labai ačiū.",
+      au1: "Per tuos kelis mėnesius, nuo tada, kai Ofer susisiekė su manimi Australijoje dėl lėšų Izraelyje, apie kurias nežinojau, iki šios savaitės, kai lėšos buvo galutinai susigrąžintos ir jis užbaigė mano bylą, įsitikinau, kad Ofer yra mandagus, paslaugus, dėmesingas, operatyvus, organizuotas, pareigingas, rezultatyvus ir efektyvus. Trumpai tariant, Ofer yra profesionalas, puikiai suprantantis, ką reiškia rūpintis klientu. Jis žino, kaip pasiekti rezultatų! Jokių „jeigu“, „bet“ ar „galbūt“: mano, kaip Ofer kliento, patirtis buvo 100 % teigiama, todėl be jokių išlygų rekomenduoju jį ir jo paslaugas.",
+      us1: "Su Ofer susisiekėme 2019 m. pradžioje. Pasirodo, Izraelyje turėjome užmirštų lėšų, apie kurias niekada nežinojome! Jis buvo profesionalus, efektyvus ir labai malonus. Labai rekomenduoju.",
+      us2: "Kompetentingas, kruopštus ir patikimas!",
+      us3: "Labai ačiū už puikų darbą. Patys viso to nebūtume padarę. Rekomenduočiau Jus kiekvienam, kas ieško gero advokato finansiniams, ir ne tik, reikalams.",
+      nl1: "Ofer, ačiū už puikų ir profesionalų Jūsų darbą. Nuo pirmojo kontakto ir per visą greitą procedūrą visada viską aiškinote labai aiškiai, buvote labai atviras ir patikimas. Manau, kad viskas vyko labai sklandžiai, nepaisant milžiniškų biurokratinių pinklių. Tikiuosi, kad galėsite padėti daugeliui žmonių.",
+      fr1: "Sveikiname! Ofer Grunfeld atkakliai ir su išmintingais patarimais lydėjo mus pastaraisiais mėnesiais, kol visi etapai buvo užbaigti.",
+      us4: "Po beveik 40 metų gyvenimo JAV nemaniau, kad Izraelyje dar turime kokių nors lėšų, ir tada atsirado Ofer. Turiu pripažinti, kad iš pradžių abejojau ir uždaviau jam visus įmanomus klausimus. Ofer labai kantriai atsakė į visus mano klausimus ir pateikė visus dokumentus bei nuorodas, ir tai mane visiškai patenkino. Trumpai tariant, Ofer įrodė, kad yra tikras profesionalas, išmanantis, kaip rasti ir susigrąžinti lėšas, apie kurias aš net nežinojau. Jis informavo mus apie kiekvieną žingsnį. Visus savo užmirštus pinigus atgavome po ilgos ir varginančios kovos su nenoriai bendradarbiaujančiomis Izraelio institucijomis.",
+      us5: "Noriu padėkoti Ofer už darbą, kurį jis dėl manęs atliko, surasdamas pinigus, kuriuos seniai pamiršau. Jis sąžiningas ir stropus. Todah Rabah.",
+      au2: "Ofer labai padėjo ir buvo aukščiausio lygio profesionalas. Jis padėjo mums susigrąžinti dideles pinigų sumas, apie kurias nežinojome. Rekomenduojame jo paslaugas.",
+      au3: "Ofer po 30 metų rado mūsų užmirštas lėšas. Tai buvo nuostabu! Jis viską sutvarkė taip profesionaliai, iš tiesų kuo geriausiai atstovavo mūsų interesams ir mūsų vardu bendravo su įvairiomis institucijomis. Jis net kartu su mumis ėjo į kai kurias įstaigas, kad padėtų sutvarkyti dokumentus. Man trūksta žodžių, kad pakankamai rekomenduočiau Ofer.",
+      au4: "Noriu labai padėkoti Ofer už pagalbą gaunant lėšas, kurias pamiršau. Tai buvo sunkus darbas kovojant su užsispyrusia draudimo bendrove, bet kai Ofer yra jūsų pusėje, galite būti tikri, kad pinigai pasieks jūsų banko sąskaitą, net ir tolimojoje Australijoje.",
+      il2: "Ofer Grunfeld, labai ačiū. Jums pavyko padaryti tai, ko nepavyko jokiam kitam advokatui. Džiaugiuosi, kad išrūpinote mano mamai visas jai priklausiusias lėšas. Šaunuolis!",
+      il3: "Šilta rekomendacija iš visai neseniai įgytos asmeninės patirties ieškant užmirštų lėšų. Kiekvienas, kas skaito šį įrašą, tesusisiekia su advokatu Ofer Grunfeld. Jis ir malonus, ir profesionalus, ir matyti, kad žino, ko ir kaip ieškoti. Trumpai ir aiškiai: šiltai rekomenduoju visiems.",
+      au5: "Šiltai rekomenduoju.",
+      za1: "Efektyvios, malonios ir profesionalios teisinės paslaugos. Atgavome lėšas, apie kurias nežinojome. Ačiū, Ofer.",
+      il4: "Ofer, labai ačiū. Gera, kad yra tokių žmonių kaip Jūs: profesionalus, kruopštus ir pasiekiantis rezultatų. Šiltai rekomenduoju, advokatas iš Dievo malonės.",
+      il5: "Brangus Ofer, ačiū už didelę Jūsų pagalbą ieškant prarastų lėšų. Labai šiltai rekomenduoju kreiptis į Jus pagalbos.",
+      il6: "Jei ieškote paslaugumo, profesionalumo, sąžiningumo, rūpesčio ir dorumo, advokatas Ofer Grunfeld yra tinkamas žmogus. Tai žmogus, kuriam rūpi ne tik pinigai, bet pirmiausia žmonės.",
+      gb1: "Jau ne vienerius metus turiu malonumą bendradarbiauti su Ofer. Pirmą kartą Ofer mano gyvenime pasirodė, kai pasiūlė man padėti, nes kelios mano genealoginės paieškos Izraelyje buvo įstrigusios. Nuo to laiko ieškojau, radau ir išsprendžiau sudėtingų genealoginių atvejų. Genealogija yra ir mano užsiėmimas, todėl galiu paliudyti, kad pasaulinis Ofer projektas, kuriuo buvusiems izraeliečiams ieškoma ir susigrąžinama prarastų ir neatsiimtų lėšų Izraelyje, yra svarbus darbas, naudingas visiems."
     }
   },
   faq: {

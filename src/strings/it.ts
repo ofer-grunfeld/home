@@ -75,87 +75,36 @@ const it: Strings = {
       en: "Mostra l’originale in inglese",
       he: "Mostra l’originale in ebraico"
     },
+    from: {
+      il: "Cliente da Israele",
+      au: "Cliente dall’Australia",
+      us: "Cliente dagli USA",
+      nl: "Cliente dai Paesi Bassi",
+      fr: "Cliente dalla Francia",
+      za: "Cliente dal Sudafrica",
+      gb: "Genealogista dal Regno Unito"
+    },
     reviews: {
-      magori: {
-        place: "Israele",
-        text: "Volevo ringraziarLa, Ofer, per il servizio straordinario e veloce nel gestire il denaro di mia nonna. È stato tutto così rapido, e sempre con affidabilità e professionalità. È stata una sorpresa straordinaria, grazie mille."
-      },
-      ulman: {
-        place: "Musk Vale, Victoria, Australia",
-        text: "Nei pochi mesi trascorsi da quando Ofer mi ha contattato in Australia per dei fondi in Israele di cui ignoravo l’esistenza fino a questa settimana, quando il recupero dei fondi si è concluso e lui ha chiuso la mia pratica, ho trovato Ofer educato, cortese, attento, pronto nel rispondere, organizzato, coscienzioso, efficace ed efficiente. In breve, Ofer è un professionista con uno spiccato senso del servizio al cliente. Sa come ottenere risultati! Non ho né se, né ma, né forse: la mia esperienza con Ofer come mio avvocato è stata positiva al 100%, e perciò raccomando senza riserve lui e il suo servizio."
-      },
-      lewis: {
-        place: "Detroit, Michigan, USA",
-        text: "Siamo entrati in contatto con Ofer all’inizio del 2019. A quanto pare avevamo in Israele dei fondi dormienti di cui non avevamo mai saputo nulla! È stato professionale, efficiente e molto cordiale. Lo consiglio vivamente."
-      },
-      kallay: {
-        place: "Seattle, Washington, USA",
-        text: "Competente, scrupoloso e affidabile!"
-      },
-      barnea: {
-        place: "Chicago, Illinois, USA",
-        text: "Grazie infinite per l’ottimo lavoro. Non saremmo riusciti a fare tutto questo da soli. La consiglierei a chiunque cerchi un buon avvocato per questioni finanziarie, e non solo."
-      },
-      windmuller: {
-        place: "Olanda",
-        text: "Ofer, grazie per il Suo ottimo e professionale servizio. Dal primo contatto e per tutta la rapida procedura è sempre stato molto chiaro, molto aperto e affidabile. Mi è sembrato che tutto sia andato molto liscio, nonostante l’enorme groviglio burocratico. Spero che possa aiutare molte persone."
-      },
-      szmidt: {
-        place: "Francia",
-        text: "Congratulazioni! Ofer Grunfeld ci ha accompagnati, con tenacia e consigli avveduti, negli ultimi mesi e fino al completamento dei vari passaggi. Francine e Serge."
-      },
-      benhaim: {
-        place: "Los Angeles, California, USA",
-        text: "Dopo quasi 40 anni negli Stati Uniti non pensavo che ci fossero rimasti dei fondi in Israele, e poi è comparso Ofer. Devo ammettere che all’inizio avevo dei dubbi e gli ho fatto tutte le domande del mondo. Ofer ha risposto a tutte le mie domande con molta pazienza e ha presentato tutti i documenti e le referenze con mia piena soddisfazione. Per farla breve, Ofer ha dimostrato di essere un vero professionista, competente nel trovare e recuperare fondi di cui ignoravo persino l’esistenza. Ci ha tenuti aggiornati a ogni passo. Abbiamo ricevuto tutto il nostro denaro dormiente dopo una lunga e logorante battaglia con le istituzioni israeliane, restie a collaborare. Non c’è niente da perdere, perché non si paga alcun onorario in anticipo. Solo dopo che i fondi saranno stati effettivamente depositati sul vostro conto bancario vi verrà chiesto di pagare."
-      },
-      shacham: {
-        place: "New Jersey, USA",
-        text: "Vorrei ringraziare Ofer per il lavoro che ha fatto per me, trovando del denaro che avevo dimenticato da tempo di avere. È onesto e diligente. Todah Rabah."
-      },
-      hadari: {
-        place: "Australia",
-        text: "Ofer è stato di grande aiuto e di altissima professionalità. Ci ha aiutati a recuperare grosse somme di denaro di cui non conoscevamo l’esistenza. Raccomandiamo i suoi servizi."
-      },
-      zelunzuk: {
-        place: "Australia",
-        text: "Ofer ha trovato dei nostri fondi dormienti dopo 30 anni. È stato incredibile! Ha gestito tutto in modo così professionale, ha davvero rappresentato i nostri interessi nel miglior modo possibile e ha agito per nostro conto con le varie istituzioni. È perfino venuto con noi presso alcuni uffici pubblici per aiutarci con le pratiche. Non potrei raccomandare Ofer più di così."
-      },
-      sherman: {
-        place: "Australia",
-        text: "Vorrei ringraziare tanto Ofer per l’aiuto nell’ottenere dei fondi che avevo dimenticato. È stato un lavoro duro contro una compagnia di assicurazioni ostinata, ma quando Ofer è dalla vostra parte potete avere la certezza che il denaro arriverà sul vostro conto bancario, anche nella lontana Australia."
-      },
-      shenkar: {
-        place: "Israele",
-        text: "Ofer Grunfeld, grazie mille. È riuscito a fare quello che nessun altro avvocato era riuscito a fare. Sono contenta che abbia ottenuto per mia madre tutti i fondi che le spettavano. Complimenti."
-      },
-      zuker: {
-        place: "Israele",
-        text: "Una calorosa raccomandazione, dopo una recente esperienza personale nella ricerca di fondi dormienti. Chiunque legga questo post si metta in contatto con l’avvocato Ofer Grunfeld. È simpatico, è professionale, e si vede che sa cosa cercare e come. In breve, una calorosa raccomandazione a tutti."
-      },
-      snir: {
-        place: "Australia",
-        text: "Lo consiglio caldamente."
-      },
-      behar: {
-        place: "Sudafrica",
-        text: "Servizio legale efficiente, gentile e professionale. Abbiamo recuperato fondi che non sapevamo di avere. Grazie Ofer."
-      },
-      perez: {
-        place: "Israele",
-        text: "Ofer, grazie mille, è un bene che ci siano persone come Lei: professionale, scrupoloso e capace di ottenere risultati. Lo consiglio caldamente, un avvocato davvero eccezionale."
-      },
-      benari: {
-        place: "Israele",
-        text: "Caro Ofer, grazie per il Suo grande aiuto nella ricerca di fondi perduti. Consiglio di cuore di rivolgersi a Lei."
-      },
-      gonen: {
-        place: "Israele",
-        text: "Se cercate disponibilità, professionalità, correttezza, premura e integrità, l’avvocato Ofer Grunfeld è la persona giusta. Qualcuno a cui importa non solo del denaro, ma soprattutto delle persone."
-      },
-      lewin: {
-        place: "Londra, Regno Unito",
-        text: "Ho il piacere di collaborare con Ofer da diversi anni. Ofer è comparso per la prima volta nella mia vita quando si è offerto di aiutarmi a risolvere alcune mie ricerche genealogiche in Israele che si erano arenate. Da allora ho cercato, trovato e risolto casi genealogici difficili. Dato che anch’io mi occupo di genealogia, posso testimoniare che il progetto mondiale di Ofer, trovare e recuperare in Israele fondi perduti e non reclamati per ex israeliani, è un compito importante che porta beneficio a tutti."
-      }
+      il1: "Volevo ringraziarLa, Ofer, per il servizio straordinario e veloce nel gestire il denaro di mia nonna. È stato tutto così rapido, e sempre con affidabilità e professionalità. È stata una sorpresa straordinaria, grazie mille.",
+      au1: "Nei pochi mesi trascorsi da quando Ofer mi ha contattato in Australia per dei fondi in Israele di cui ignoravo l’esistenza fino a questa settimana, quando il recupero dei fondi si è concluso e lui ha chiuso la mia pratica, ho trovato Ofer educato, cortese, attento, pronto nel rispondere, organizzato, coscienzioso, efficace ed efficiente. In breve, Ofer è un professionista con uno spiccato senso del servizio al cliente. Sa come ottenere risultati! Non ho né se, né ma, né forse: la mia esperienza con Ofer come mio avvocato è stata positiva al 100%, e perciò raccomando senza riserve lui e il suo servizio.",
+      us1: "Siamo entrati in contatto con Ofer all’inizio del 2019. A quanto pare avevamo in Israele dei fondi dormienti di cui non avevamo mai saputo nulla! È stato professionale, efficiente e molto cordiale. Lo consiglio vivamente.",
+      us2: "Competente, scrupoloso e affidabile!",
+      us3: "Grazie infinite per l’ottimo lavoro. Non saremmo riusciti a fare tutto questo da soli. La consiglierei a chiunque cerchi un buon avvocato per questioni finanziarie, e non solo.",
+      nl1: "Ofer, grazie per il Suo ottimo e professionale servizio. Dal primo contatto e per tutta la rapida procedura è sempre stato molto chiaro, molto aperto e affidabile. Mi è sembrato che tutto sia andato molto liscio, nonostante l’enorme groviglio burocratico. Spero che possa aiutare molte persone.",
+      fr1: "Congratulazioni! Ofer Grunfeld ci ha accompagnati, con tenacia e consigli avveduti, negli ultimi mesi e fino al completamento dei vari passaggi.",
+      us4: "Dopo quasi 40 anni negli Stati Uniti non pensavo che ci fossero rimasti dei fondi in Israele, e poi è comparso Ofer. Devo ammettere che all’inizio avevo dei dubbi e gli ho fatto tutte le domande del mondo. Ofer ha risposto a tutte le mie domande con molta pazienza e ha presentato tutti i documenti e le referenze con mia piena soddisfazione. Per farla breve, Ofer ha dimostrato di essere un vero professionista, competente nel trovare e recuperare fondi di cui ignoravo persino l’esistenza. Ci ha tenuti aggiornati a ogni passo. Abbiamo ricevuto tutto il nostro denaro dormiente dopo una lunga e logorante battaglia con le istituzioni israeliane, restie a collaborare.",
+      us5: "Vorrei ringraziare Ofer per il lavoro che ha fatto per me, trovando del denaro che avevo dimenticato da tempo di avere. È onesto e diligente. Todah Rabah.",
+      au2: "Ofer è stato di grande aiuto e di altissima professionalità. Ci ha aiutati a recuperare grosse somme di denaro di cui non conoscevamo l’esistenza. Raccomandiamo i suoi servizi.",
+      au3: "Ofer ha trovato dei nostri fondi dormienti dopo 30 anni. È stato incredibile! Ha gestito tutto in modo così professionale, ha davvero rappresentato i nostri interessi nel miglior modo possibile e ha agito per nostro conto con le varie istituzioni. È perfino venuto con noi presso alcuni uffici pubblici per aiutarci con le pratiche. Non potrei raccomandare Ofer più di così.",
+      au4: "Vorrei ringraziare tanto Ofer per l’aiuto nell’ottenere dei fondi che avevo dimenticato. È stato un lavoro duro contro una compagnia di assicurazioni ostinata, ma quando Ofer è dalla vostra parte potete avere la certezza che il denaro arriverà sul vostro conto bancario, anche nella lontana Australia.",
+      il2: "Ofer Grunfeld, grazie mille. È riuscito a fare quello che nessun altro avvocato era riuscito a fare. Sono contenta che abbia ottenuto per mia madre tutti i fondi che le spettavano. Complimenti.",
+      il3: "Una calorosa raccomandazione, dopo una recente esperienza personale nella ricerca di fondi dormienti. Chiunque legga questo post si metta in contatto con l’avvocato Ofer Grunfeld. È simpatico, è professionale, e si vede che sa cosa cercare e come. In breve, una calorosa raccomandazione a tutti.",
+      au5: "Lo consiglio caldamente.",
+      za1: "Servizio legale efficiente, gentile e professionale. Abbiamo recuperato fondi che non sapevamo di avere. Grazie Ofer.",
+      il4: "Ofer, grazie mille, è un bene che ci siano persone come Lei: professionale, scrupoloso e capace di ottenere risultati. Lo consiglio caldamente, un avvocato davvero eccezionale.",
+      il5: "Caro Ofer, grazie per il Suo grande aiuto nella ricerca di fondi perduti. Consiglio di cuore di rivolgersi a Lei.",
+      il6: "Se cercate disponibilità, professionalità, correttezza, premura e integrità, l’avvocato Ofer Grunfeld è la persona giusta. Qualcuno a cui importa non solo del denaro, ma soprattutto delle persone.",
+      gb1: "Ho il piacere di collaborare con Ofer da diversi anni. Ofer è comparso per la prima volta nella mia vita quando si è offerto di aiutarmi a risolvere alcune mie ricerche genealogiche in Israele che si erano arenate. Da allora ho cercato, trovato e risolto casi genealogici difficili. Dato che anch’io mi occupo di genealogia, posso testimoniare che il progetto mondiale di Ofer, trovare e recuperare in Israele fondi perduti e non reclamati per ex israeliani, è un compito importante che porta beneficio a tutti."
     }
   },
   faq: {
