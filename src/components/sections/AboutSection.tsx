@@ -1,38 +1,40 @@
 import React from "react";
+import { motion } from "framer-motion";
 import { useLanguage } from "../LanguageContext";
-import FolderTab from "../FolderTab";
-import portrait from "../../assets/ofer.webp";
+import oferImage from "../../assets/ofer.webp";
 
-export default function AboutSection() {
+export default function AboutSection({ sectionRef }) {
   const { t } = useLanguage();
-  const { about } = t;
-
-  // The last FAQ item is the full "how can I verify this?" answer.
-  const openVerifyAnswer = () => {
-    const answer = document.getElementById("verify") as HTMLDetailsElement | null;
-    if (answer) answer.open = true;
-  };
 
   return (
-    <section id="about" className="about" aria-labelledby="about-name">
-      <div className="wrap about-row">
-        <img className="portrait" src={portrait} width={300} height={452} alt={about.name} />
-        <div className="about-text">
-          <h2 id="about-name">{about.name}</h2>
-          <p className="role">{about.role}</p>
-          <ul className="ledger">
-            {about.facts.map((fact) => (
-              <li key={fact}>{fact}</li>
-            ))}
-          </ul>
+    <section id="about" ref={sectionRef} className="section section-about">
+      <div className="container">
+        <div className="section-head">
+          <h2 className="section-title serif">{t.about.title}</h2>
         </div>
-        <div className="check paper-tab">
-          <FolderTab>
-            <h2>{about.checkTitle}</h2>
-          </FolderTab>
-          <div className="check-body">
-            <p>{about.checkText}</p>
-            <a className="link" href="#verify" onClick={openVerifyAnswer}>{about.checkMore}</a>
+
+        <div className="about-grid">
+          <motion.article
+            className="profile-card surface"
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.45 }}
+          >
+            <div className="profile-visual-wrap">
+              <img src={oferImage} alt={t.about.profile.name} className="profile-image" />
+            </div>
+            <h3 className="serif">{t.about.profile.name}</h3>
+            <p className="profile-role">{t.about.profile.role}</p>
+          </motion.article>
+
+          <div className="about-content">
+            <article className="about-intro surface">
+              <p className="about-long-copy">{t.hero.subtitle}</p>
+            </article>
+            <article className="about-intro surface">
+              <p className="about-long-copy">{t.about.extra}</p>
+            </article>
           </div>
         </div>
       </div>

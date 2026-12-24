@@ -1,18 +1,14 @@
-// Build-time only: scripts/prerender.mjs uses this to write the static HTML of every language.
+// Build-time only: scripts/prerender.mjs uses this to write static HTML for / (he) and /en/ (en).
 import React from "react";
 import { renderToString } from "react-dom/server";
 import App from "./App";
 import { LanguageProvider } from "./components/LanguageContext";
-import type { Language } from "./languages";
-import { strings } from "./seo";
 export { CONTENT_UPDATED } from "./components/LanguageContext";
-export { LANGUAGES, direction, languages, privacyPage } from "./languages";
-export { SITE, alternates, headTags, pageUrl, strings } from "./seo";
-import "./countries";
+export { headTags } from "./seo";
 
-export function render(language: Language) {
+export function render(lang: "he" | "en") {
   return renderToString(
-    <LanguageProvider language={language} strings={strings[language]}>
+    <LanguageProvider initialLanguage={lang}>
       <App />
     </LanguageProvider>
   );

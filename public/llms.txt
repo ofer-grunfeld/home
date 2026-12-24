@@ -11,7 +11,7 @@
 - Hours: every day, 08:00-18:00 (Israel time)
 - Email: ofergrunfeld@gmail.com
 - Older email, found in older listings: ofergrin@netvision.net.il
-- Languages Ofer answers in: Hebrew, English
+- Languages: Hebrew, English
 - Last updated: 2026-12-17
 
 ## Services
@@ -24,22 +24,19 @@
 
 ## Pages
 
-- [Home (English)](https://ofergrunfeld.com/en/): services, about, client testimonials, FAQ, contact
-- [Home (Hebrew)](https://ofergrunfeld.com/he/): the same content in Hebrew
-- The same page in other languages: <!--languages-->
-- https://ofergrunfeld.com/ sends each visitor to one of these by country
+- [Home (Hebrew)](https://ofergrunfeld.com/): services, about, client testimonials, FAQ, contact
+- [Home (English)](https://ofergrunfeld.com/en/): the same content in English
 - [Privacy policy](https://ofergrunfeld.com/privacy)
 
 ## Questions answered on the site
 
-The answers are in the FAQ section of each home page ([English](https://ofergrunfeld.com/en/#faq), [Hebrew](https://ofergrunfeld.com/he/#faq)).
+The answers are in the FAQ section of each home page ([English](https://ofergrunfeld.com/en/#faq), [Hebrew](https://ofergrunfeld.com/#faq)).
 
 - Who is Ofer Grunfeld?
 - What are dormant funds in Israel?
 - Can I search for dormant funds myself, for free?
-- How do I find funds left by a relative who died?
+- How do I find money left by a relative who died?
 - What is an Israeli inheritance order, and who issues it?
 - What is a forensic genealogist?
 - When is a genealogical expert opinion needed?
-- Does Ofer Grunfeld have a law license?
 - I was contacted by Ofer Grunfeld Law Firm about funds in Israel. How can I verify this?
